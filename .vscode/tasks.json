@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Compilar API",
+      "type": "shell",
+      "command": "dotnet",
+      "args": ["build", "${workspaceFolder}/backend/src/FollowMotors.Api/FollowMotors.Api.csproj"],
+      "group": "build",
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "Pruebas unitarias Login",
+      "type": "shell",
+      "command": "dotnet",
+      "args": ["run", "--project", "${workspaceFolder}/backend/tests/FollowMotors.UnitTests"],
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "Iniciar Angular",
+      "type": "shell",
+      "command": "npm",
+      "args": ["start"],
+      "options": { "cwd": "${workspaceFolder}/frontend" },
+      "isBackground": true,
+      "problemMatcher": []
+    }
+  ]
+}

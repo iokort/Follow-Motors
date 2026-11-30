@@ -3,13 +3,9 @@
 **/node_modules/
 **/dist/
 **/.angular/
-**/.vs/
 *.user
-*.suo
 .env
 .env.*
-!.env.example
-appsettings.Production.json
-*.db
-*.sqlite
-coverage/
+!*.example
+.vs/
+.vscode/.history/
