@@ -1,0 +1,61 @@
+/* Estilos nuevos, fieles a la versión final de login del ZIP original. */
+:host { display: block; }
+.pagina-acceso {
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(circle at 18% 18%, rgba(15,103,232,.12), transparent 30%),
+    radial-gradient(circle at 82% 78%, rgba(21,158,234,.08), transparent 30%),
+    linear-gradient(135deg, #f7faff, #eef4fb 55%, #f9fbfd);
+}
+.contenedor-login {
+  width: min(480px, 100%);
+  padding: 28px 34px 34px;
+  background: #fff;
+  border: 1px solid #dfe6ef;
+  border-radius: 22px;
+  box-shadow: 0 26px 70px rgba(24,52,88,.14);
+  text-align: center;
+}
+.marca-login { margin: 0 auto 20px; padding: 8px; }
+.logo { display: block; width: min(330px, 100%); max-height: 190px; object-fit: contain; margin: 0 auto; }
+.marca-subtitulo { color: #0f67e8; font-size: 13px; font-weight: 850; letter-spacing: 1.7px; margin: 7px 0 0; }
+h1 { color: #083a78; margin: 0 0 12px; font-size: 27px; }
+.login-ayuda { color: #708097; margin: 0 0 28px; line-height: 1.45; }
+.campo-login { text-align: left; margin-bottom: 17px; }
+.campo-login label { display: block; margin-bottom: 7px; color: #11233f; font-size: 14px; font-weight: 700; }
+.campo-login input {
+  width: 100%; padding: 15px; border: 2px solid #e0e7ef; border-radius: 10px;
+  background: #fff; color: #152238; font-size: 14px;
+}
+.campo-login input::placeholder { color: #7a8492; }
+.campo-login input:focus { outline: 3px solid rgba(0,162,255,.22); border-color: #0f67e8; }
+.btn-login {
+  width: 100%; padding: 15px; border: none; border-radius: 10px; cursor: pointer;
+  font-weight: 750; background: #0f67e8; color: #fff; margin-bottom: 10px;
+  transition: filter .2s ease, transform .2s ease;
+}
+.btn-login:hover:not(:disabled) { filter: brightness(1.1); transform: translateY(-1px); }
+.btn-login:disabled { opacity: .65; cursor: wait; }
+.mensaje-error {
+  text-align: left; background: #fff0f2; color: #ba2534; padding: 12px;
+  border: 1px solid #f3b6bc; border-radius: 10px; font-size: 14px;
+}
+.cuenta-administrada {
+  margin: 12px 0 0; padding: 12px 14px; border: 1px solid #dfe6ef;
+  border-radius: 10px; color: #708097; background: #f7faff;
+  font-size: 14px; line-height: 1.45;
+}
+@media (max-width: 520px) {
+  .pagina-acceso { padding: 12px; }
+  .contenedor-login { padding: 22px 18px 26px; border-radius: 18px; }
+  .marca-subtitulo { font-size: 11px; }
+}
+
+.btn-login:focus-visible { outline: 3px solid rgba(15,103,232,.3); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { .btn-login { transition: none; } }
+
+.btn-login ion-spinner { width: 16px; height: 16px; vertical-align: middle; margin-right: 6px; }

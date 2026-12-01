@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Depurar API Follow Motors (.NET 10)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "Compilar API",
+      "program": "${workspaceFolder}/backend/src/FollowMotors.Api/bin/Debug/net10.0/FollowMotors.Api.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/backend/src/FollowMotors.Api",
+      "stopAtEntry": false,
+      "env": {
+        "ASPNETCORE_ENVIRONMENT": "Development",
+        "ASPNETCORE_URLS": "http://localhost:5150"
+      },
+      "console": "integratedTerminal"
+    }
+  ]
+}

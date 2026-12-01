@@ -1,0 +1,10 @@
+using FollowMotors.Application.Features.Cliente.Queries.ObtenerPanel;
+namespace FollowMotors.Application.Features.Clientes.Modelos;
+public sealed record FichaClienteDto(Guid Id, long NumeroCliente, string Nombre, string? Correo, string? Telefono, string? CorreoAcceso, bool CuentaActiva, List<UnidadDirectorioDto> Motos);
+public sealed record UnidadDirectorioDto(Guid ClienteId, ulong ModeloId, ulong? VarianteId, bool FechaCompraEditable, MotoClienteDto Moto);
+public sealed record UnidadConsultadaDto(Guid ClienteId, ulong ModeloId, ulong? VarianteId, bool FechaCompraEditable, MotoConsultadaDto Moto);
+public sealed record DatosDirectorioDto(IReadOnlyList<FichaClienteDto> Clientes, IReadOnlyList<UnidadConsultadaDto> Unidades);
+public sealed record TecnicoDto(Guid Id, string Nombre);
+public sealed record EditarClienteDto(string Nombre, string Telefono, string Correo);
+public sealed record EditarMotoDto(string Vin, ulong ModeloId, ulong? VarianteId, DateOnly FechaCompra);
+public sealed record ServicioTallerDto(Guid TecnicoId, DateOnly Fecha, uint Kilometraje, string Descripcion);

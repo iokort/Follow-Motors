@@ -1,0 +1,81 @@
+<main class="contenedor">
+  <div class="marca-panel-cliente">
+    <img src="/images/logoFollowMotors.png" alt="Follow Motors" />
+    <span>AGENDA Y CONTROL DE SERVICIOS</span>
+  </div>
+  <header class="encabezado-cliente">
+    <div>
+      <span class="etiqueta">VERSIÓN EXCLUSIVA PARA MOTOS</span>
+      <h1>Panel del Cliente</h1>
+      <p>Bienvenido, {{ vm.nombre() }}. Consulta tus motos y el seguimiento de sus servicios.</p>
+      @if (vm.datos()) { <span class="numero-cliente">Número de cliente: {{ vm.numeroCliente() }}</span> }
+    </div>
+    <div class="acciones">
+      @if (vm.esPersonal()) { <a routerLink="/inicio">Panel del personal</a> }
+      <button type="button" class="btn-salir" (click)="vm.cerrarSesion()" [disabled]="vm.saliendo()">{{ vm.saliendo() ? 'Saliendo…' : 'Cerrar sesión' }}</button>
+    </div>
+  </header>
+  @if (vm.errorSalida()) { <p class="error" role="alert">{{ vm.errorSalida() }}</p> }
+  <section class="panel aviso-tiempo">
+    <span class="reloj" aria-hidden="true">◷</span>
+    <div><h2>Seguimiento únicamente por tiempo</h2>
+      <p>Los tres servicios obligatorios se calculan a los 3, 6 y 12 meses desde la fecha de compra. El mecánico registra el trabajo y kilometraje informativo; el gerente confirma el servicio. Un atraso no invalida automáticamente la garantía.</p>
+    </div>
+  </section>
+  <section class="panel">
+    <div class="panel-superior">
+      <div><h2>Mis motos registradas</h2><p>Cada motocicleta se identifica por VIN. Consulta su siguiente servicio, fechas y garantía.</p></div>
+      <div class="acciones">
+        @if (vm.datos(); as datos) { <span class="contador">{{ datos.motos.length }} {{ datos.motos.length === 1 ? 'moto' : 'motos' }}</span> }
+        <button class="actualizar" type="button" (click)="vm.cargar()" [disabled]="vm.cargando() || vm.saliendo()">Actualizar</button>
+      </div>
+    </div>
+    @if (vm.cargando() && !vm.datos()) { <p class="vacio" role="status">Consultando tus motocicletas…</p> }
+    @else if (vm.error()) { <p class="vacio error" role="alert">{{ vm.error() }}</p> }
+    @else if (vm.datos(); as datos) {
+      @if (!datos.perfil) { <p class="vacio">Tu cuenta aún no tiene una ficha de cliente vinculada. Contacta al gerente.</p> }
+      @else if (!datos.motos.length) { <p class="vacio">Todavía no tienes motos activas registradas. Contacta al gerente para registrar tu motocicleta.</p> }
+      <div class="lista-unidades">
+        @for (moto of datos.motos; track moto.id) {
+          <article class="unidad-card">
+            <div class="unidad-imagen"><img [src]="vm.foto(moto)" [alt]="moto.modelo + (moto.variante ? ' ' + moto.variante : '')" loading="lazy" /></div>
+            <div class="unidad-info">
+              <div class="unidad-header">
+                <div><span class="etiqueta">SEGUIMIENTO POR TIEMPO</span><h3>{{ moto.modelo }}</h3>
+                  <p>CFMOTO · {{ moto.variante || 'Sin variante registrada' }}</p><p>VIN {{ moto.vin }}</p></div>
+                <span class="estado" [attr.data-estado]="moto.estadoGarantia">{{ vm.garantia(moto.estadoGarantia) }}</span>
+              </div>
+              <div class="detalles-grid">
+                <div><strong>Servicio siguiente</strong><span>{{ moto.proximoServicio?.nombre || (moto.servicios.length ? 'Servicios del plan completados' : 'Sin seguimiento de garantía') }}</span></div>
+                <div><strong>Fecha recomendada</strong><span>{{ moto.proximoServicio ? vm.fecha(moto.proximoServicio.fechaRecomendada) : '—' }}</span></div>
+                <div><strong>Tiempo restante</strong><span>{{ moto.proximoServicio ? vm.tiempo(moto.proximoServicio) : '—' }}</span></div>
+                <div><strong>Tipo de control</strong><span>Únicamente por tiempo</span></div>
+                <div><strong>Fecha de compra</strong><span>{{ vm.fecha(moto.fechaCompra) }}</span></div>
+                <div><strong>Procedencia</strong><span>{{ vm.procedencia(moto) }}</span></div>
+              </div>
+              @if (moto.estadoGarantia !== 'VIGENTE') { <p class="nota">Las fechas son informativas. El estado de garantía lo determina la agencia.</p> }
+              <section class="seguimiento">
+                <h4>Plan de servicios</h4>
+                @for (servicio of moto.servicios; track servicio.numero) {
+                  <div class="servicio">
+                    <div><strong>{{ servicio.nombre }}</strong><small>{{ vm.fecha(servicio.fechaRecomendada) }} · {{ vm.tiempo(servicio) }}</small>@if(servicio.fechaCita){<small>Cita: {{vm.fechaHoraCita(servicio.fechaCita)}}</small>}@if(servicio.fechaRealizada){<small>Realizado: {{vm.fecha(servicio.fechaRealizada)}} · {{servicio.kilometraje}} km</small>}</div>
+                    <span class="estado" [attr.data-estado]="servicio.estado">{{ vm.estadoServicio(servicio) }}</span>
+                  </div>
+                } @empty { <p>Sin expediente de garantía o sin etapas configuradas.</p> }
+              </section>
+              <section class="historial-mini">
+                <h4>Historial de servicios</h4>
+                @for (item of moto.historial; track item.id) {
+                  <p class="historial-item"><strong>✓ {{ item.nombre }}</strong><span>{{ vm.fecha(item.fecha) }} · {{ vm.km(item.kilometraje) }}</span></p>
+                  @if(item.descripcion){<p>{{item.descripcion}}</p>} @if(item.entregadaUtc){<p class="nota">Motocicleta entregada.</p>}
+                } @empty { <p>Sin servicios aprobados registrados todavía.</p> }
+              </section>
+              <p class="nota">Los trabajos aparecen en el historial solo después de la aprobación del gerente.</p>
+            </div>
+          </article>
+        }
+      </div>
+    }
+  </section>
+  <section class="panel proximamente"><span class="etiqueta">PRÓXIMAMENTE</span><h2>Más tipos de unidades</h2><p>ATV, SSV/Racer y UTV/Cuatrimoto se integrarán en versiones posteriores.</p></section>
+</main>

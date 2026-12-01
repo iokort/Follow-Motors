@@ -1,0 +1,90 @@
+USE follow_motors_v4_dev;
+-- V6 reconstruida: respaldo previo. Solo agrega numero_cliente si falta.
+SET @sentencia = IF(EXISTS(SELECT 1 FROM information_schema.columns
+ WHERE table_schema=DATABASE() AND table_name='clientes' AND column_name='numero_cliente'),
+ 'SELECT ''numero_cliente ya existe'' AS estado',
+ 'ALTER TABLE clientes ADD COLUMN numero_cliente BIGINT UNSIGNED NOT NULL AUTO_INCREMENT, ADD UNIQUE KEY uq_clientes_numero_cliente (numero_cliente)');
+PREPARE migracion FROM @sentencia;
+EXECUTE migracion;
+DEALLOCATE PREPARE migracion;
+-- Catalogo fotografico de referencia; no reactiva modelos desactivados.
+-- OPCIONAL: Cargar SOLO despues de validar las denominaciones con el responsable CFMOTO.
+-- No se ejecuta al iniciar la API. No modifica modelos ya existentes.
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('230DUALLITE', '230 DUAL Lite', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('250DUALLITE', '250 DUAL Lite', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('250NKLITE', '250NK Lite', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('250NKFUN', '250NK FUN', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('300NK', '300NK', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('450NK', '450NK', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('675NK', '675NK', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('800NKADVANCED', '800NK Advanced', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('250SRLITE', '250SR Lite', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('250SRFUN', '250SR FUN', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('300SR', '300SR', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('450SR', '450SR', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('450SRS', '450SR S', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('675SRR', '675SR-R', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('450MT', '450MT', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('700MT', '700MT', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('800MTEXPLORE', '800MT Explore', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('800MTX', '800MT-X', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('650GT', '650GT', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('250CLC', '250CL-C', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('450CLC', '450CL-C', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('450CLCBOBBER', '450CL-C BOBBER', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('700CLXSPORT', '700CL-X SPORT', TRUE);
+INSERT IGNORE INTO modelos_cfmoto (codigo, nombre, activo) VALUES ('700CLXHERITAGE', '700CL-X HERITAGE', TRUE);
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'BLANCO', 'BLANCO', TRUE FROM modelos_cfmoto WHERE codigo='250DUALLITE';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'GRIS', 'GRIS', TRUE FROM modelos_cfmoto WHERE codigo='250DUALLITE';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'VERDE', 'VERDE', TRUE FROM modelos_cfmoto WHERE codigo='250DUALLITE';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'AZUL', 'AZUL', TRUE FROM modelos_cfmoto WHERE codigo='250NKLITE';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'RUBYRED', 'RUBY RED', TRUE FROM modelos_cfmoto WHERE codigo='250NKLITE';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'AZUL', 'AZUL', TRUE FROM modelos_cfmoto WHERE codigo='250NKFUN';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'NEGRONARANJA', 'NEGRO NARANJA', TRUE FROM modelos_cfmoto WHERE codigo='250NKFUN';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'AZUL', 'AZUL', TRUE FROM modelos_cfmoto WHERE codigo='300NK';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'NEGRONARANJA', 'NEGRO NARANJA', TRUE FROM modelos_cfmoto WHERE codigo='300NK';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'AZULNEGRA', 'AZUL NEGRA', TRUE FROM modelos_cfmoto WHERE codigo='450NK';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'AZUL', 'AZUL', TRUE FROM modelos_cfmoto WHERE codigo='450NK';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'BLANCANEGRA', 'BLANCA NEGRA', TRUE FROM modelos_cfmoto WHERE codigo='450NK';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'BLANCAAZUL', 'BLANCA AZUL', TRUE FROM modelos_cfmoto WHERE codigo='675NK';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'GRIS', 'GRIS', TRUE FROM modelos_cfmoto WHERE codigo='675NK';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'GRIS', 'GRIS', TRUE FROM modelos_cfmoto WHERE codigo='800NKADVANCED';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'NEGROAZUL', 'NEGRO AZUL', TRUE FROM modelos_cfmoto WHERE codigo='800NKADVANCED';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'AZUL', 'AZUL', TRUE FROM modelos_cfmoto WHERE codigo='250SRLITE';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'ROJA', 'ROJA', TRUE FROM modelos_cfmoto WHERE codigo='250SRLITE';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'BLANCO', 'BLANCO', TRUE FROM modelos_cfmoto WHERE codigo='250SRFUN';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'NEGRO', 'NEGRO', TRUE FROM modelos_cfmoto WHERE codigo='250SRFUN';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'BLANCO', 'BLANCO', TRUE FROM modelos_cfmoto WHERE codigo='300SR';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'NEGRO', 'NEGRO', TRUE FROM modelos_cfmoto WHERE codigo='300SR';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'BLANCO', 'BLANCO', TRUE FROM modelos_cfmoto WHERE codigo='450SR';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'NEGRO', 'NEGRO', TRUE FROM modelos_cfmoto WHERE codigo='450SR';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'BLANCADORADO', 'BLANCA DORADO', TRUE FROM modelos_cfmoto WHERE codigo='450SRS';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'NEGROROJO', 'NEGRO ROJO', TRUE FROM modelos_cfmoto WHERE codigo='450SRS';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'BLANCONEGRO', 'BLANCO NEGRO', TRUE FROM modelos_cfmoto WHERE codigo='675SRR';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'BLANCOROJO', 'BLANCO ROJO', TRUE FROM modelos_cfmoto WHERE codigo='675SRR';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'GRISNEGRO', 'GRIS NEGRO', TRUE FROM modelos_cfmoto WHERE codigo='675SRR';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'AZUL', 'AZUL', TRUE FROM modelos_cfmoto WHERE codigo='450MT';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'GRIS', 'GRIS', TRUE FROM modelos_cfmoto WHERE codigo='450MT';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'BLANCO', 'BLANCO', TRUE FROM modelos_cfmoto WHERE codigo='700MT';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'NEGRO', 'NEGRO', TRUE FROM modelos_cfmoto WHERE codigo='700MT';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'EXPBLANCAAZUL', 'EXP BLANCA AZUL', TRUE FROM modelos_cfmoto WHERE codigo='800MTEXPLORE';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'EXPNEGRO', 'EXP NEGRO', TRUE FROM modelos_cfmoto WHERE codigo='800MTEXPLORE';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'XAZUL', 'X AZUL', TRUE FROM modelos_cfmoto WHERE codigo='800MTX';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'XNEGRO', 'X NEGRO', TRUE FROM modelos_cfmoto WHERE codigo='800MTX';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'NEGRO', 'NEGRO', TRUE FROM modelos_cfmoto WHERE codigo='250CLC';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'ROJO', 'ROJO', TRUE FROM modelos_cfmoto WHERE codigo='250CLC';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'VERDE', 'VERDE', TRUE FROM modelos_cfmoto WHERE codigo='250CLC';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'BLANCONEGRO', 'BLANCO NEGRO', TRUE FROM modelos_cfmoto WHERE codigo='450CLC';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'GRIS', 'GRIS', TRUE FROM modelos_cfmoto WHERE codigo='450CLC';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'NEGRO', 'NEGRO', TRUE FROM modelos_cfmoto WHERE codigo='450CLC';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'ROJO', 'ROJO', TRUE FROM modelos_cfmoto WHERE codigo='450CLC';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'BOBBERBLANCO', 'BOBBER BLANCO', TRUE FROM modelos_cfmoto WHERE codigo='450CLCBOBBER';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'BOBBERNEGRO', 'BOBBER NEGRO', TRUE FROM modelos_cfmoto WHERE codigo='450CLCBOBBER';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'BLANCO', 'BLANCO', TRUE FROM modelos_cfmoto WHERE codigo='700CLXSPORT';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'GRIS', 'GRIS', TRUE FROM modelos_cfmoto WHERE codigo='700CLXSPORT';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'HERITAGEAZUL', 'HERITAGE AZUL', TRUE FROM modelos_cfmoto WHERE codigo='700CLXHERITAGE';
+INSERT IGNORE INTO variantes_cfmoto (modelo_id, codigo, nombre, activo) SELECT id, 'HERITAGENEGRA', 'HERITAGE NEGRA', TRUE FROM modelos_cfmoto WHERE codigo='700CLXHERITAGE';
+
+SELECT COUNT(*) AS modelos_activos FROM modelos_cfmoto WHERE activo=TRUE;
+SELECT codigo,activo FROM roles WHERE codigo IN ('GERENTE','CLIENTE');
+SELECT codigo,activo FROM planes_mantenimiento WHERE codigo='CFMOTO_2026_V1';

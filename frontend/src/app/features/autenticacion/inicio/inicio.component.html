@@ -1,0 +1,12 @@
+<section class="tarjeta-inicio">
+  <span class="sobretitulo">PANEL FOLLOW MOTORS</span>
+  <h1>Bienvenido al sistema</h1>
+  <p>La navegacion lateral muestra las funciones disponibles y los modulos que incorporaremos despues.</p>
+  @if (sesion(); as usuario) {
+    <p><strong>Sesion:</strong> {{ usuario.nombre }} · {{ usuario.roles.join(', ') }}</p>
+    @if (usuario.permisos.includes('clientes.registrar') && usuario.permisos.includes('motocicletas.registrar')) {
+      <a routerLink="/registro">Registrar cliente y motocicleta CFMOTO</a>
+    }
+  }
+  <div class="informacion">El registro permite dar de alta un cliente junto con su primera moto, o asociar otra moto a un cliente existente. Los demas apartados se activaran progresivamente.</div>
+</section>

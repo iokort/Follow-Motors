@@ -1,0 +1,6 @@
+export type TipoServicio = 'GENERAL'|'PRIMER_SERVICIO'|'SEGUNDO_SERVICIO'|'TERCER_SERVICIO'|'MANTENIMIENTO'|'REPARACION'|'CONSULTA';
+export interface NuevaCita {motocicletaId:string|null;marcaExterna:string|null;modeloExterno:string|null;contactoExterno:string|null;telefonoExterno:string|null;inicioLocal:string;duracionMinutos:number;motivo:string;tipoServicio:TipoServicio;}
+export interface TrabajoCita {id:string;estado:"PENDIENTE"|"APROBADO"|"RECHAZADO";mecanico:string;mecanicoId:string;fecha:string;kilometraje:number;descripcion:string;observaciones:string|null;diasAtraso:number;evidenciaHash?:string|null;entregadaUtc?:string|null;}
+export interface Cita {id:string;motocicletaId:string|null;vin:string|null;cliente:string;telefono:string|null;marca:string;modelo:string;inicioLocal:string;duracionMinutos:number;motivo:string;estado:'PROGRAMADA'|'CONFIRMADA'|'CANCELADA'|'REALIZADA';tipoServicio:TipoServicio;puntosCarga:number;trabajo?:TrabajoCita|null;}
+export interface CambiarCita {accion:'CONFIRMAR'|'CANCELAR'|'REPROGRAMAR';estadoEsperado:string;inicioEsperado:string;inicioLocal:string|null;duracionMinutos:number|null;motivo:string|null;tipoServicio:TipoServicio|null;}
+export interface UnidadAgenda {id:string;vin:string;modelo:string;cliente:string;numeroCliente:number;telefono:string|null;proximaEtapa?:number|null;etapaAgendada?:boolean;}
