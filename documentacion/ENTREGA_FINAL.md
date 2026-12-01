@@ -9,7 +9,7 @@ Aplicación web adaptable a móviles para administrar el seguimiento de servicio
 - [Tablero Scrum](https://iokort.atlassian.net/jira/software/projects/SCRUM/boards/1)
 - [Seguimiento documental y trazabilidad (SCRUM-35)](https://iokort.atlassian.net/browse/SCRUM-35)
 - [Backlog del proyecto](https://iokort.atlassian.net/browse/SCRUM)
-- [Aplicación web](https://iokort.com/followmtrs)
+- [Aplicación web](https://iokort.com/followmtrs/login)
 
 La cronología organiza el trabajo en cinco ventanas de una semana, no cinco sprints cerrados en Jira. Las agendas de las ceremonias se reconstruyen como planeación y los enlaces corresponden a evidencia verificable. No se modifican las fechas de los commits, de las incidencias o de los sprints.
 
@@ -53,3 +53,11 @@ Se utiliza una rama de cambios acotados, un Pull Request con descripción y traz
 - Víctor Fernando Olivares Heredia: Angular/Ionic, MVVM, servicios, vistas y navegación.
 
 Las historias, sus estimaciones y asignaciones se mantienen en Jira. Los documentos de planeación y stakeholders se entregan aparte; el diagrama EER se incorpora a los entregables técnicos.
+
+## Alcance y cierre de V9.3 — 01/12/2026
+
+- 40 incidencias SCRUM en Finalizado, incluidas 7 historias con 47 puntos estimados. Cierre del alcance académico: las incidencias limitadas o excluidas conservan su disposición expresa; no equivale a aceptación formal de todos los criterios. Sprint 0 se cerró el 01/12 en la fecha real; los otros sprints planificados no constituyen sprints ejecutados. Se preservan sus fechas originales. 
+- Los tickets y PR históricos de GitHub se cerraron según su disposición. Integraciones supersedidas y actualizaciones de dependencias no adoptadas se cerraron sin fusionarlas; no se certifica su implementación. El código validado permanece intacto.
+- Perfiles operativos: DIRECTOR (supervisión y reportes), GERENTE (clientes, motos, agenda, validaciones y estadísticas), MECANICO (trabajos, evidencia, entrega y estadísticas propias), CLIENTE (consulta de su expediente). ASESOR, VENDEDOR y CAJA existen en el catálogo de roles sin paneles operativos independientes en esta versión.
+- RF-06: comunicación manual por WhatsApp mediante mensajes editables y apertura del enlace externo; no hay automatización de envíos ni recordatorios programados.
+- [URL oficial de la aplicación](https://iokort.com/followmtrs/login): inicio de sesión público comprobado el 01/12. La pantalla informa que el gerente crea las cuentas de cliente al registrar una motocicleta. No se acreditan pruebas de sesión autenticada en producción ni aceptación formal.
