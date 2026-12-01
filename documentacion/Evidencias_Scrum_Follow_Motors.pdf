@@ -1,703 +1,3022 @@
-%PDF-1.7
-% ASCII PDF
+%PDF-1.4
+%---- ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R /ViewerPreferences << /DisplayDocTitle true >> >>
+<<
+/F1 2 0 R /F2 3 0 R /F3 24 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Count 7 /Kids [6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R] >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+<<
+/Border [ 0 0 0 ] /Contents () /Dest [ 17 0 R /Fit ] /Rect [ 48 525.6 564 588.6 ] /Subtype /Link /Type /Annot
+>>
 endobj
 5 0 obj
-<< /Title (Evidencias Scrum - Follow Motors V9.3) /Author (Equipo Follow Motors) >>
+<<
+/Border [ 0 0 0 ] /Contents () /Dest [ 23 0 R /Fit ] /Rect [ 48 455.6 564 518.6 ] /Subtype /Link /Type /Annot
+>>
 endobj
 6 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 13 0 R /Annots [14 0 R 15 0 R 16 0 R 17 0 R 18 0 R] >>
+<<
+/Border [ 0 0 0 ] /Contents () /Dest [ 27 0 R /Fit ] /Rect [ 48 385.6 564 448.6 ] /Subtype /Link /Type /Annot
+>>
 endobj
 7 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 19 0 R /Annots [20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R] >>
+<<
+/Border [ 0 0 0 ] /Contents () /Dest [ 49 0 R /Fit ] /Rect [ 48 315.6 564 378.6 ] /Subtype /Link /Type /Annot
+>>
 endobj
 8 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 27 0 R /Annots [28 0 R 29 0 R 30 0 R 31 0 R 32 0 R] >>
+<<
+/Border [ 0 0 0 ] /Contents () /Dest [ 66 0 R /Fit ] /Rect [ 48 245.6 564 308.6 ] /Subtype /Link /Type /Annot
+>>
 endobj
 9 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 33 0 R /Annots [34 0 R 35 0 R 36 0 R 37 0 R 38 0 R 39 0 R 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R] >>
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R ] /Contents 76 0 R /MediaBox [ 0 0 612 792 ] /Parent 75 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 10 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 46 0 R /Annots [47 0 R 48 0 R 49 0 R 50 0 R 51 0 R 52 0 R 53 0 R] >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-35)
+>> /Border [ 0 0 0 ] /Rect [ 48 646.52 202.8768 659 ] /Subtype /Link /Type /Annot
+>>
 endobj
 11 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 54 0 R /Annots [55 0 R 56 0 R 57 0 R 58 0 R 59 0 R] >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://github.com/iokort/Follow-Motors/blob/main/documentacion/ENTREGA_FINAL.md)
+>> /Border [ 0 0 0 ] /Rect [ 211.5504 646.52 294.22 659 ] /Subtype /Link /Type /Annot
+>>
 endobj
 12 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 60 0 R /Annots [61 0 R 62 0 R 63 0 R 64 0 R 65 0 R 66 0 R 67 0 R 68 0 R] >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-36)
+>> /Border [ 0 0 0 ] /Rect [ 48 523.7 142.7648 536.9 ] /Subtype /Link /Type /Annot
+>>
 endobj
 13 0 obj
-<< /Length 3577 >>
-stream
-0 0.141 0.353 rg 0 781 612 11 re f
-0 0.616 0.506 rg 0 781 153 11 re f
-BT /F2 10.5 Tf 0 0.141 0.353 rg 1 0 0 1 48 746 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj ET
-BT /F2 10.5 Tf 0 0.616 0.506 rg 1 0 0 1 48 725 Tm (FOLLOW MOTORS V9.3  /  TRABAJO FINAL) Tj ET
-BT /F2 10.5 Tf 0 0.616 0.506 rg 1 0 0 1 475 725 Tm (DSM1SM-25ERS) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 711 m 564 711 l S
-BT /F2 24 Tf 0 0.141 0.353 rg 1 0 0 1 48 678 Tm (2. Evidencias de seguimiento) Tj ET
-BT /F2 24 Tf 0 0.141 0.353 rg 1 0 0 1 48 650 Tm (\341gil \(Scrum\)) Tj ET
-BT /F1 11.5 Tf 0.29 0.36 0.43 rg 1 0 0 1 48 621 Tm (Periodo: 28 de octubre al 1 de diciembre de 2026.) Tj ET
-BT /F1 11.5 Tf 0.29 0.36 0.43 rg 1 0 0 1 48 603 Tm (Docente: Oth\363n Guzm\341n Docurro) Tj ET
-BT /F1 11 Tf 0.29 0.36 0.43 rg 1 0 0 1 48 584 Tm (Registro consolidado: 1 de diciembre de 2026.) Tj ET
-0.944 0.973 0.966 rg 0.83 0.89 0.9 RG 0.7 w 48 490 516 62 re B
-0 0.141 0.353 rg 59 501 42 40 re f
-BT /F2 16 Tf 1 1 1 rg 1 0 0 1 71 515 Tm (01) Tj ET
-BT /F2 14.5 Tf 0 0.141 0.353 rg 1 0 0 1 113 528 Tm (Daily Scrum) Tj ET
-BT /F1 11 Tf 0.29 0.36 0.43 rg 1 0 0 1 113 509 Tm (Agendas de seguimiento semanal.) Tj ET
-0 0.616 0.506 rg 516 507 34 28 re f
-BT /F2 15 Tf 1 1 1 rg 1 0 0 1 525 516 Tm (>) Tj ET
-0.944 0.973 0.966 rg 0.83 0.89 0.9 RG 0.7 w 48 414 516 62 re B
-0 0.141 0.353 rg 59 425 42 40 re f
-BT /F2 16 Tf 1 1 1 rg 1 0 0 1 71 439 Tm (02) Tj ET
-BT /F2 14.5 Tf 0 0.141 0.353 rg 1 0 0 1 113 452 Tm (Sprint Planning) Tj ET
-BT /F1 11 Tf 0.29 0.36 0.43 rg 1 0 0 1 113 433 Tm (Objetivos y distribuci\363n de actividades.) Tj ET
-0 0.616 0.506 rg 516 431 34 28 re f
-BT /F2 15 Tf 1 1 1 rg 1 0 0 1 525 440 Tm (>) Tj ET
-0.944 0.973 0.966 rg 0.83 0.89 0.9 RG 0.7 w 48 338 516 62 re B
-0 0.141 0.353 rg 59 349 42 40 re f
-BT /F2 16 Tf 1 1 1 rg 1 0 0 1 71 363 Tm (03) Tj ET
-BT /F2 14.5 Tf 0 0.141 0.353 rg 1 0 0 1 113 376 Tm (Sprint Reviews) Tj ET
-BT /F1 11 Tf 0.29 0.36 0.43 rg 1 0 0 1 113 357 Tm (Temas de revisi\363n y evidencia disponible.) Tj ET
-0 0.616 0.506 rg 516 355 34 28 re f
-BT /F2 15 Tf 1 1 1 rg 1 0 0 1 525 364 Tm (>) Tj ET
-0.944 0.973 0.966 rg 0.83 0.89 0.9 RG 0.7 w 48 262 516 62 re B
-0 0.141 0.353 rg 59 273 42 40 re f
-BT /F2 16 Tf 1 1 1 rg 1 0 0 1 71 287 Tm (04) Tj ET
-BT /F2 14.5 Tf 0 0.141 0.353 rg 1 0 0 1 113 300 Tm (Sprint Retrospective) Tj ET
-BT /F1 11 Tf 0.29 0.36 0.43 rg 1 0 0 1 113 281 Tm (Propuestas de mejora por periodo.) Tj ET
-0 0.616 0.506 rg 516 279 34 28 re f
-BT /F2 15 Tf 1 1 1 rg 1 0 0 1 525 288 Tm (>) Tj ET
-0.944 0.973 0.966 rg 0.83 0.89 0.9 RG 0.7 w 48 186 516 62 re B
-0 0.141 0.353 rg 59 197 42 40 re f
-BT /F2 16 Tf 1 1 1 rg 1 0 0 1 71 211 Tm (05) Tj ET
-BT /F2 14.5 Tf 0 0.141 0.353 rg 1 0 0 1 113 224 Tm (User Stories estimadas y asignadas) Tj ET
-BT /F1 11 Tf 0.29 0.36 0.43 rg 1 0 0 1 113 205 Tm (Historias estimadas y asignadas.) Tj ET
-0 0.616 0.506 rg 516 203 34 28 re f
-BT /F2 15 Tf 1 1 1 rg 1 0 0 1 525 212 Tm (>) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 139 m 564 139 l S
-BT /F2 10.5 Tf 0 0.616 0.506 rg 1 0 0 1 48 117 Tm (INTEGRANTES) Tj ET
-BT /F1 11 Tf 0 0.141 0.353 rg 1 0 0 1 48 100 Tm (Kurt Cobain V\341zquez S\341nchez) Tj ET
-BT /F1 11 Tf 0 0.141 0.353 rg 1 0 0 1 48 83 Tm (Gael Lora Hern\341ndez) Tj ET
-BT /F1 11 Tf 0 0.141 0.353 rg 1 0 0 1 310 100 Tm (Aaron Trejo Hern\341ndez) Tj ET
-BT /F1 11 Tf 0 0.141 0.353 rg 1 0 0 1 310 83 Tm (V\355ctor Fernando Olivares Heredia) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 58 m 564 58 l S
-BT /F1 10 Tf 0.29 0.36 0.43 rg 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj ET
-BT /F1 10 Tf 0.29 0.36 0.43 rg 1 0 0 1 510 40 Tm (1 / 7) Tj ET
-endstream
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-38)
+>> /Border [ 0 0 0 ] /Rect [ 48 418.7 142.7648 431.9 ] /Subtype /Link /Type /Annot
+>>
 endobj
 14 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 490 564 552] /Border [0 0 0] /H /I /Dest [7 0 R /Fit] >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-39)
+>> /Border [ 0 0 0 ] /Rect [ 48 313.7 142.7648 326.9 ] /Subtype /Link /Type /Annot
+>>
 endobj
 15 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 414 564 476] /Border [0 0 0] /H /I /Dest [8 0 R /Fit] >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-40)
+>> /Border [ 0 0 0 ] /Rect [ 48 208.7 142.7648 221.9 ] /Subtype /Link /Type /Annot
+>>
 endobj
 16 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 338 564 400] /Border [0 0 0] /H /I /Dest [9 0 R /Fit] >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-37)
+>> /Border [ 0 0 0 ] /Rect [ 48 103.7 142.7648 116.9 ] /Subtype /Link /Type /Annot
+>>
 endobj
 17 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 262 564 324] /Border [0 0 0] /H /I /Dest [11 0 R /Fit] >>
+<<
+/Annots [ 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 15 0 R 16 0 R ] /Contents 77 0 R /MediaBox [ 0 0 612 792 ] /Parent 75 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 18 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 186 564 248] /Border [0 0 0] /H /I /Dest [12 0 R /Fit] >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-36)
+>> /Border [ 0 0 0 ] /Rect [ 48 543.9 142.7648 557.1 ] /Subtype /Link /Type /Annot
+>>
 endobj
 19 0 obj
-<< /Length 5575 >>
-stream
-0 0.141 0.353 rg 0 781 612 11 re f
-0 0.616 0.506 rg 0 781 153 11 re f
-BT /F2 10.5 Tf 0 0.141 0.353 rg 1 0 0 1 48 746 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj ET
-BT /F2 10.5 Tf 0 0.616 0.506 rg 1 0 0 1 48 725 Tm (FOLLOW MOTORS V9.3  /  TRABAJO FINAL) Tj ET
-BT /F2 10.5 Tf 0 0.616 0.506 rg 1 0 0 1 475 725 Tm (DSM1SM-25ERS) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 711 m 564 711 l S
-BT /F2 19 Tf 0 0.141 0.353 rg 1 0 0 1 48 689 Tm (Daily Scrum) Tj ET
-BT /F1 10.5 Tf 0 0.616 0.506 rg 1 0 0 1 48 661 Tm (Seguimiento en Jira \(SCRUM-35\)) Tj ET
-0 0.616 0.506 RG 0.7 w 48 659.5 m 215.536 659.5 l S
-BT /F1 10.5 Tf 0 0.141 0.353 rg 1 0 0 1 215.536 661 Tm ( \267 ) Tj ET
-BT /F1 10.5 Tf 0 0.616 0.506 rg 1 0 0 1 227.259 661 Tm (Entrega final V9.3) Tj ET
-0 0.616 0.506 RG 0.7 w 227.259 659.5 m 320.193 659.5 l S
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 634.93 Tm (Agendas previstas del seguimiento semanal \(21:00\22621:15, hora de M\351xico\).) Tj ET
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 607.525 Tm (Semana 1 \(28/10\22603/11\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 598.525 m 564 598.525 l S
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 582.525 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 61 582.525 Tm (30/10 \227 Alinear alcance y requisitos; revisar reglas, perfiles, entidades y pantallas.) Tj ET
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 566.12 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 61 566.12 Tm (01/11 \227 Definir arquitectura por capas, contratos y flujo de datos.) Tj ET
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 549.715 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 61 549.715 Tm (03/11 \227 Preparar integraci\363n, convenciones de nombres y estructura inicial.) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 533.31 Tm (Registro SCRUM-36) Tj ET
-0 0.616 0.506 RG 0.7 w 48 531.81 m 152.202 531.81 l S
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 505.905 Tm (Semana 2 \(04/11\22610/11\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 496.905 m 564 496.905 l S
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 480.905 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 61 480.905 Tm (06/11 \227 Revisar infraestructura, esquema e interfaz integrados.) Tj ET
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 464.5 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 61 464.5 Tm (08/11 \227 Revisar separaci\363n de responsabilidades y consistencia de m\363dulos.) Tj ET
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 448.095 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 61 448.095 Tm (10/11 \227 Preparar refinamiento de requisitos y dependencias de datos.) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 431.69 Tm (Registro SCRUM-38) Tj ET
-0 0.616 0.506 RG 0.7 w 48 430.19 m 152.202 430.19 l S
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 404.285 Tm (Semana 3 \(11/11\22617/11\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 395.285 m 564 395.285 l S
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 379.285 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 61 379.285 Tm (13/11 \227 Priorizar casos de uso y revisar relaciones y roles.) Tj ET
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 362.88 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 61 362.88 Tm (15/11 \227 Contrastar \351picas, historias, CRC y modelo EER.) Tj ET
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 346.475 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 61 346.475 Tm (17/11 \227 Preparar validaciones, permisos e interfaces.) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 330.07 Tm (Registro SCRUM-39) Tj ET
-0 0.616 0.506 RG 0.7 w 48 328.57 m 152.202 328.57 l S
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 302.665 Tm (Semana 4 \(18/11\22624/11\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 293.665 m 564 293.665 l S
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 277.665 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 61 277.665 Tm (20/11 \227 Alinear componentes y servicios con formularios.) Tj ET
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 261.26 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 61 261.26 Tm (22/11 \227 Revisar navegaci\363n, permisos y consultas por perfil.) Tj ET
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 244.855 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 61 244.855 Tm (24/11 \227 Preparar integraci\363n de m\363dulos y criterios de aceptaci\363n.) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 228.45 Tm (Registro SCRUM-40) Tj ET
-0 0.616 0.506 RG 0.7 w 48 226.95 m 152.202 226.95 l S
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 201.045 Tm (Semana 5 \(25/11\22601/12\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 192.045 m 564 192.045 l S
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 176.045 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 61 176.045 Tm (27/11 \227 Revisar backlog, capas y archivos pendientes de integraci\363n.) Tj ET
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 159.64 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 61 159.64 Tm (29/11 \227 Comparar aportes V9.3 y prevenir sobrescrituras.) Tj ET
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 143.235 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 61 143.235 Tm (01/12 \227 Comprobar integraci\363n, login, compilaciones, MySQL y cierre documental.) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 126.83 Tm (Registro SCRUM-37) Tj ET
-0 0.616 0.506 RG 0.7 w 48 125.33 m 152.202 125.33 l S
-0.83 0.89 0.9 RG 0.7 w 48 58 m 564 58 l S
-BT /F1 10 Tf 0.29 0.36 0.43 rg 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj ET
-BT /F1 10 Tf 0.29 0.36 0.43 rg 1 0 0 1 510 40 Tm (2 / 7) Tj ET
-endstream
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-38)
+>> /Border [ 0 0 0 ] /Rect [ 48 441.9 142.7648 455.1 ] /Subtype /Link /Type /Annot
+>>
 endobj
 20 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 658 215.536 673.5] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-35) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-39)
+>> /Border [ 0 0 0 ] /Rect [ 48 325.3 142.7648 338.5 ] /Subtype /Link /Type /Annot
+>>
 endobj
 21 0 obj
-<< /Type /Annot /Subtype /Link /Rect [227.259 658 320.193 673.5] /Border [0 0 0] /H /I /A << /S /URI /URI (https://github.com/iokort/Follow-Motors/blob/main/documentacion/ENTREGA_FINAL.md) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-40)
+>> /Border [ 0 0 0 ] /Rect [ 48 223.3 142.7648 236.5 ] /Subtype /Link /Type /Annot
+>>
 endobj
 22 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 530.31 152.202 546.06] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-36) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-37)
+>> /Border [ 0 0 0 ] /Rect [ 48 121.3 142.7648 134.5 ] /Subtype /Link /Type /Annot
+>>
 endobj
 23 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 428.69 152.202 444.44] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-38) /NewWindow true >> >>
+<<
+/Annots [ 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R ] /Contents 78 0 R /MediaBox [ 0 0 612 792 ] /Parent 75 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 24 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 327.07 152.202 342.82] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-39) /NewWindow true >> >>
+<<
+/BaseFont /Symbol /Name /F3 /Subtype /Type1 /Type /Font
+>>
 endobj
 25 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 225.45 152.202 241.2] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-40) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://github.com/iokort/Follow-Motors/commit/e98a0e3d8a76ee7163839f289b5d056895bb4a0e)
+>> /Border [ 0 0 0 ] /Rect [ 63 262.025 535.032 276.625 ] /Subtype /Link /Type /Annot
+>>
 endobj
 26 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 123.83 152.202 139.58] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-37) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-36)
+>> /Border [ 0 0 0 ] /Rect [ 48 243.1 142.7648 256.3 ] /Subtype /Link /Type /Annot
+>>
 endobj
 27 0 obj
-<< /Length 4473 >>
-stream
-0 0.141 0.353 rg 0 781 612 11 re f
-0 0.616 0.506 rg 0 781 153 11 re f
-BT /F2 10.5 Tf 0 0.141 0.353 rg 1 0 0 1 48 746 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj ET
-BT /F2 10.5 Tf 0 0.616 0.506 rg 1 0 0 1 48 725 Tm (FOLLOW MOTORS V9.3  /  TRABAJO FINAL) Tj ET
-BT /F2 10.5 Tf 0 0.616 0.506 rg 1 0 0 1 475 725 Tm (DSM1SM-25ERS) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 711 m 564 711 l S
-BT /F2 19 Tf 0 0.141 0.353 rg 1 0 0 1 48 689 Tm (Sprint Planning) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 661 Tm (Objetivos y distribuci\363n prevista de actividades por periodo.) Tj ET
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 633.595 Tm (Semana 1 \(28/10\22603/11\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 624.595 m 564 624.595 l S
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 608.595 Tm (Delimitar seguimiento de servicios, roles, requisitos, capas, entidades y navegaci\363n.) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 588.19 Tm (Distribuci\363n prevista: Kurt: alcance, casos de uso y contratos; Gael: recursos HTTP y roles; Aar\363n:) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 573.785 Tm (modelo conceptual y persistencia; V\355ctor: navegaci\363n y pantallas.) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 553.38 Tm (Registro SCRUM-36) Tj ET
-0 0.616 0.506 RG 0.7 w 48 551.88 m 152.202 551.88 l S
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 525.975 Tm (Semana 2 \(04/11\22610/11\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 516.975 m 564 516.975 l S
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 500.975 Tm (Integrar infraestructura .NET, MySQL y frontend Angular/MVVM.) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 480.57 Tm (Distribuci\363n prevista: Kurt: Domain/Application y contratos; Gael: API, endpoints y configuraci\363n;) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 466.165 Tm (Aar\363n: esquema MySQL V3 y repositorios; V\355ctor: Angular/MVVM y navegaci\363n.) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 445.76 Tm (Registro SCRUM-38) Tj ET
-0 0.616 0.506 RG 0.7 w 48 444.26 m 152.202 444.26 l S
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 418.355 Tm (Semana 3 \(11/11\22617/11\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 409.355 m 564 409.355 l S
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 393.355 Tm (Consolidar requisitos de expediente, agenda, mantenimiento y garant\355as y su correspondencia con) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 378.95 Tm (MySQL.) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 358.545 Tm (Distribuci\363n prevista: Kurt: reglas y casos de uso; Gael: contratos y autorizaci\363n API; Aar\363n:) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 344.14 Tm (claves, restricciones y EER; V\355ctor: flujos de captura y consulta.) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 323.735 Tm (Registro SCRUM-39) Tj ET
-0 0.616 0.506 RG 0.7 w 48 322.235 m 152.202 322.235 l S
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 296.33 Tm (Semana 4 \(18/11\22624/11\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 287.33 m 564 287.33 l S
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 271.33 Tm (Alinear pantallas, servicios, DTO, validaciones y perfiles del sistema.) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 250.925 Tm (Distribuci\363n prevista: Kurt: handlers y validadores; Gael: contratos API\226frontend; Aar\363n:) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 236.52 Tm (repositorios y consultas; V\355ctor: vistas Ionic, ViewModels y experiencia de usuario.) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 216.115 Tm (Registro SCRUM-40) Tj ET
-0 0.616 0.506 RG 0.7 w 48 214.615 m 152.202 214.615 l S
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 188.71 Tm (Semana 5 \(25/11\22601/12\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 179.71 m 564 179.71 l S
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 163.71 Tm (Consolidar c\363digo final, backlog y evidencia t\351cnica.) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 143.305 Tm (Distribuci\363n prevista: Kurt: Application/Domain y coordinaci\363n CI; Gael: controllers, DTO y API;) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 128.9 Tm (Aar\363n: Infrastructure/MySQL; V\355ctor: frontend Angular/Ionic/MVVM.) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 108.495 Tm (Registro SCRUM-37) Tj ET
-0 0.616 0.506 RG 0.7 w 48 106.995 m 152.202 106.995 l S
-0.83 0.89 0.9 RG 0.7 w 48 58 m 564 58 l S
-BT /F1 10 Tf 0.29 0.36 0.43 rg 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj ET
-BT /F1 10 Tf 0.29 0.36 0.43 rg 1 0 0 1 510 40 Tm (3 / 7) Tj ET
-endstream
+<<
+/Annots [ 25 0 R 26 0 R ] /Contents 79 0 R /MediaBox [ 0 0 612 792 ] /Parent 75 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 28 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 550.38 152.202 566.13] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-36) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://github.com/iokort/Follow-Motors/pull/7)
+>> /Border [ 0 0 0 ] /Rect [ 63 307.225 281.24 321.825 ] /Subtype /Link /Type /Annot
+>>
 endobj
 29 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 442.76 152.202 458.51] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-38) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://github.com/iokort/Follow-Motors/pull/39)
+>> /Border [ 0 0 0 ] /Rect [ 63 287.625 287.356 302.225 ] /Subtype /Link /Type /Annot
+>>
 endobj
 30 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 320.735 152.202 336.485] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-39) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://github.com/iokort/Follow-Motors/pull/42)
+>> /Border [ 0 0 0 ] /Rect [ 63 268.025 287.356 282.625 ] /Subtype /Link /Type /Annot
+>>
 endobj
 31 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 213.115 152.202 228.865] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-40) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://github.com/iokort/Follow-Motors/pull/47)
+>> /Border [ 0 0 0 ] /Rect [ 63 248.425 287.356 263.025 ] /Subtype /Link /Type /Annot
+>>
 endobj
 32 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 105.495 152.202 121.245] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-37) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-38)
+>> /Border [ 0 0 0 ] /Rect [ 48 229.5 142.7648 242.7 ] /Subtype /Link /Type /Annot
+>>
 endobj
 33 0 obj
-<< /Length 5353 >>
-stream
-0 0.141 0.353 rg 0 781 612 11 re f
-0 0.616 0.506 rg 0 781 153 11 re f
-BT /F2 10.5 Tf 0 0.141 0.353 rg 1 0 0 1 48 746 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj ET
-BT /F2 10.5 Tf 0 0.616 0.506 rg 1 0 0 1 48 725 Tm (FOLLOW MOTORS V9.3  /  TRABAJO FINAL) Tj ET
-BT /F2 10.5 Tf 0 0.616 0.506 rg 1 0 0 1 475 725 Tm (DSM1SM-25ERS) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 711 m 564 711 l S
-BT /F2 19 Tf 0 0.141 0.353 rg 1 0 0 1 48 689 Tm (Sprint Reviews) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 661 Tm (Revisi\363n de incremento prevista y referencias documentales disponibles.) Tj ET
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 633.595 Tm (Semana 1 \(28/10\22603/11\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 624.595 m 564 624.595 l S
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 608.595 Tm (Tema de revisi\363n: 03/11: comprobar alcance, necesidades de interesados y arquitectura prevista.) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 588.19 Tm (Evidencia: Documentos de planeaci\363n y stakeholders del 30/10. Referencia de continuidad t\351cnica:) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 573.785 Tm (primer commit del 04/11, sobre reglas y arquitectura.) Tj ET
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 553.38 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 61 553.38 Tm (https://github.com/iokort/Follow-Motors/commit/e98a0e3d8a76ee7163839f289b5d056895bb4a0) Tj ET
-0 0.616 0.506 RG 0.7 w 61 551.88 m 562.808 551.88 l S
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 61 538.975 Tm (e) Tj ET
-0 0.616 0.506 RG 0.7 w 61 537.475 m 66.892 537.475 l S
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 522.57 Tm (Registro SCRUM-36) Tj ET
-0 0.616 0.506 RG 0.7 w 48 521.07 m 152.202 521.07 l S
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 495.165 Tm (Semana 2 \(04/11\22610/11\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 486.165 m 564 486.165 l S
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 470.165 Tm (Tema de revisi\363n: 10/11: observar repositorio, esquema versionado y estructura frontend.) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 449.76 Tm (Evidencia: 24 commits registrados el 04\22605/11. PR #7, #39, #41, #42 y #47: infraestructura,) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 435.355 Tm (esquema, frontend y documentaci\363n.) Tj ET
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 414.95 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 61 414.95 Tm (https://github.com/iokort/Follow-Motors/pull/7) Tj ET
-0 0.616 0.506 RG 0.7 w 61 413.45 m 311.413 413.45 l S
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 398.545 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 61 398.545 Tm (https://github.com/iokort/Follow-Motors/pull/39) Tj ET
-0 0.616 0.506 RG 0.7 w 61 397.045 m 317.523 397.045 l S
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 382.14 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 61 382.14 Tm (https://github.com/iokort/Follow-Motors/pull/42) Tj ET
-0 0.616 0.506 RG 0.7 w 61 380.64 m 317.523 380.64 l S
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 365.735 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 61 365.735 Tm (https://github.com/iokort/Follow-Motors/pull/47) Tj ET
-0 0.616 0.506 RG 0.7 w 61 364.235 m 317.523 364.235 l S
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 349.33 Tm (Registro SCRUM-38) Tj ET
-0 0.616 0.506 RG 0.7 w 48 347.83 m 152.202 347.83 l S
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 321.925 Tm (Semana 3 \(11/11\22617/11\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 312.925 m 564 312.925 l S
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 296.925 Tm (Tema de revisi\363n: 17/11: revisar requisitos refinados, reglas y modelo relacional.) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 276.52 Tm (Evidencia: 6 commits del 15/11; PR #54 y #55: cuatro \351picas, doce historias de la documentaci\363n, 88) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 262.115 Tm (CRC y esquema MySQL/EER.) Tj ET
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 241.71 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 61 241.71 Tm (https://github.com/iokort/Follow-Motors/pull/54) Tj ET
-0 0.616 0.506 RG 0.7 w 61 240.21 m 317.523 240.21 l S
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 225.305 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 61 225.305 Tm (https://github.com/iokort/Follow-Motors/pull/55) Tj ET
-0 0.616 0.506 RG 0.7 w 61 223.805 m 317.523 223.805 l S
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 208.9 Tm (Registro SCRUM-39) Tj ET
-0 0.616 0.506 RG 0.7 w 48 207.4 m 152.202 207.4 l S
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 181.495 Tm (Semana 4 \(18/11\22624/11\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 172.495 m 564 172.495 l S
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 156.495 Tm (Tema de revisi\363n: 24/11: contrastar navegaci\363n, estructura de vista y contratos de datos.) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 136.09 Tm (Evidencia: Documento acad\351mico de dise\361o de interfaces \227 Unidad III, del 21/11, incluido en la) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 121.685 Tm (entrega.) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 101.28 Tm (Registro SCRUM-40) Tj ET
-0 0.616 0.506 RG 0.7 w 48 99.78 m 152.202 99.78 l S
-0.83 0.89 0.9 RG 0.7 w 48 58 m 564 58 l S
-BT /F1 10 Tf 0.29 0.36 0.43 rg 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj ET
-BT /F1 10 Tf 0.29 0.36 0.43 rg 1 0 0 1 510 40 Tm (4 / 7) Tj ET
-endstream
+<<
+/Annots [ 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R ] /Contents 80 0 R /MediaBox [ 0 0 612 792 ] /Parent 75 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 34 0 obj
-<< /Type /Annot /Subtype /Link /Rect [61 550.38 562.808 566.13] /Border [0 0 0] /H /I /A << /S /URI /URI (https://github.com/iokort/Follow-Motors/commit/e98a0e3d8a76ee7163839f289b5d056895bb4a0e) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://github.com/iokort/Follow-Motors/pull/54)
+>> /Border [ 0 0 0 ] /Rect [ 63 307.225 287.356 321.825 ] /Subtype /Link /Type /Annot
+>>
 endobj
 35 0 obj
-<< /Type /Annot /Subtype /Link /Rect [61 535.975 66.892 551.725] /Border [0 0 0] /H /I /A << /S /URI /URI (https://github.com/iokort/Follow-Motors/commit/e98a0e3d8a76ee7163839f289b5d056895bb4a0e) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://github.com/iokort/Follow-Motors/pull/55)
+>> /Border [ 0 0 0 ] /Rect [ 63 287.625 287.356 302.225 ] /Subtype /Link /Type /Annot
+>>
 endobj
 36 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 519.57 152.202 535.32] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-36) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-39)
+>> /Border [ 0 0 0 ] /Rect [ 48 268.7 142.7648 281.9 ] /Subtype /Link /Type /Annot
+>>
 endobj
 37 0 obj
-<< /Type /Annot /Subtype /Link /Rect [61 411.95 311.413 427.7] /Border [0 0 0] /H /I /A << /S /URI /URI (https://github.com/iokort/Follow-Motors/pull/7) /NewWindow true >> >>
+<<
+/Annots [ 34 0 R 35 0 R 36 0 R ] /Contents 81 0 R /MediaBox [ 0 0 612 792 ] /Parent 75 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 38 0 obj
-<< /Type /Annot /Subtype /Link /Rect [61 395.545 317.523 411.295] /Border [0 0 0] /H /I /A << /S /URI /URI (https://github.com/iokort/Follow-Motors/pull/39) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-40)
+>> /Border [ 0 0 0 ] /Rect [ 48 307.9 142.7648 321.1 ] /Subtype /Link /Type /Annot
+>>
 endobj
 39 0 obj
-<< /Type /Annot /Subtype /Link /Rect [61 379.14 317.523 394.89] /Border [0 0 0] /H /I /A << /S /URI /URI (https://github.com/iokort/Follow-Motors/pull/42) /NewWindow true >> >>
+<<
+/Annots [ 38 0 R ] /Contents 82 0 R /MediaBox [ 0 0 612 792 ] /Parent 75 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 40 0 obj
-<< /Type /Annot /Subtype /Link /Rect [61 362.735 317.523 378.485] /Border [0 0 0] /H /I /A << /S /URI /URI (https://github.com/iokort/Follow-Motors/pull/47) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://github.com/iokort/Follow-Motors/pull/59)
+>> /Border [ 0 0 0 ] /Rect [ 63 278.025 287.356 292.625 ] /Subtype /Link /Type /Annot
+>>
 endobj
 41 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 346.33 152.202 362.08] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-38) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://github.com/iokort/Follow-Motors/pull/60)
+>> /Border [ 0 0 0 ] /Rect [ 63 258.425 287.356 273.025 ] /Subtype /Link /Type /Annot
+>>
 endobj
 42 0 obj
-<< /Type /Annot /Subtype /Link /Rect [61 238.71 317.523 254.46] /Border [0 0 0] /H /I /A << /S /URI /URI (https://github.com/iokort/Follow-Motors/pull/54) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://github.com/iokort/Follow-Motors/pull/61)
+>> /Border [ 0 0 0 ] /Rect [ 63 238.825 287.356 253.425 ] /Subtype /Link /Type /Annot
+>>
 endobj
 43 0 obj
-<< /Type /Annot /Subtype /Link /Rect [61 222.305 317.523 238.055] /Border [0 0 0] /H /I /A << /S /URI /URI (https://github.com/iokort/Follow-Motors/pull/55) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://github.com/iokort/Follow-Motors/pull/58)
+>> /Border [ 0 0 0 ] /Rect [ 63 219.225 287.356 233.825 ] /Subtype /Link /Type /Annot
+>>
 endobj
 44 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 205.9 152.202 221.65] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-39) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://github.com/iokort/Follow-Motors/pull/64)
+>> /Border [ 0 0 0 ] /Rect [ 63 199.625 287.356 214.225 ] /Subtype /Link /Type /Annot
+>>
 endobj
 45 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 98.28 152.202 114.03] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-40) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://github.com/iokort/Follow-Motors/actions/runs/46655479469)
+>> /Border [ 0 0 0 ] /Rect [ 63 180.025 384.585 194.625 ] /Subtype /Link /Type /Annot
+>>
 endobj
 46 0 obj
-<< /Length 3037 >>
-stream
-0 0.141 0.353 rg 0 781 612 11 re f
-0 0.616 0.506 rg 0 781 153 11 re f
-BT /F2 10.5 Tf 0 0.141 0.353 rg 1 0 0 1 48 746 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj ET
-BT /F2 10.5 Tf 0 0.616 0.506 rg 1 0 0 1 48 725 Tm (FOLLOW MOTORS V9.3  /  TRABAJO FINAL) Tj ET
-BT /F2 10.5 Tf 0 0.616 0.506 rg 1 0 0 1 475 725 Tm (DSM1SM-25ERS) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 711 m 564 711 l S
-BT /F2 19 Tf 0 0.141 0.353 rg 1 0 0 1 48 689 Tm (Sprint Reviews \227 continuaci\363n) Tj ET
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 654 Tm (Semana 5 \(25/11\22601/12\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 645 m 564 645 l S
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 629 Tm (Tema de revisi\363n: 01/12: comprobar PR fusionados y CI 172; revisar cobertura funcional restante) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 614.595 Tm (frente al Charter.) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 594.19 Tm (Evidencia: 42 commits al corte original del 01/12, 35 incidencias creadas 25\22626/11, aportes) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 579.785 Tm (#59/#60/#61, integraci\363n #58 y correcci\363n #64; CI 172 aprobada. Alcance de verificaci\363n:) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 565.38 Tm (integraci\363n y pruebas automatizadas.) Tj ET
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 544.975 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 61 544.975 Tm (https://github.com/iokort/Follow-Motors/pull/59) Tj ET
-0 0.616 0.506 RG 0.7 w 61 543.475 m 317.523 543.475 l S
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 528.57 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 61 528.57 Tm (https://github.com/iokort/Follow-Motors/pull/60) Tj ET
-0 0.616 0.506 RG 0.7 w 61 527.07 m 317.523 527.07 l S
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 512.165 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 61 512.165 Tm (https://github.com/iokort/Follow-Motors/pull/61) Tj ET
-0 0.616 0.506 RG 0.7 w 61 510.665 m 317.523 510.665 l S
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 495.76 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 61 495.76 Tm (https://github.com/iokort/Follow-Motors/pull/58) Tj ET
-0 0.616 0.506 RG 0.7 w 61 494.26 m 317.523 494.26 l S
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 479.355 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 61 479.355 Tm (https://github.com/iokort/Follow-Motors/pull/64) Tj ET
-0 0.616 0.506 RG 0.7 w 61 477.855 m 317.523 477.855 l S
-BT /F2 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 462.95 Tm (\225) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 61 462.95 Tm (https://github.com/iokort/Follow-Motors/actions/runs/46655479469) Tj ET
-0 0.616 0.506 RG 0.7 w 61 461.45 m 420.962 461.45 l S
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 446.545 Tm (Registro SCRUM-37) Tj ET
-0 0.616 0.506 RG 0.7 w 48 445.045 m 152.202 445.045 l S
-0.83 0.89 0.9 RG 0.7 w 48 58 m 564 58 l S
-BT /F1 10 Tf 0.29 0.36 0.43 rg 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj ET
-BT /F1 10 Tf 0.29 0.36 0.43 rg 1 0 0 1 510 40 Tm (5 / 7) Tj ET
-endstream
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-37)
+>> /Border [ 0 0 0 ] /Rect [ 48 161.1 142.7648 174.3 ] /Subtype /Link /Type /Annot
+>>
 endobj
 47 0 obj
-<< /Type /Annot /Subtype /Link /Rect [61 541.975 317.523 557.725] /Border [0 0 0] /H /I /A << /S /URI /URI (https://github.com/iokort/Follow-Motors/pull/59) /NewWindow true >> >>
+<<
+/Annots [ 40 0 R 41 0 R 42 0 R 43 0 R 44 0 R 45 0 R 46 0 R ] /Contents 83 0 R /MediaBox [ 0 0 612 792 ] /Parent 75 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 48 0 obj
-<< /Type /Annot /Subtype /Link /Rect [61 525.57 317.523 541.32] /Border [0 0 0] /H /I /A << /S /URI /URI (https://github.com/iokort/Follow-Motors/pull/60) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-36)
+>> /Border [ 0 0 0 ] /Rect [ 48 297.9 142.7648 311.1 ] /Subtype /Link /Type /Annot
+>>
 endobj
 49 0 obj
-<< /Type /Annot /Subtype /Link /Rect [61 509.165 317.523 524.915] /Border [0 0 0] /H /I /A << /S /URI /URI (https://github.com/iokort/Follow-Motors/pull/61) /NewWindow true >> >>
+<<
+/Annots [ 48 0 R ] /Contents 84 0 R /MediaBox [ 0 0 612 792 ] /Parent 75 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 50 0 obj
-<< /Type /Annot /Subtype /Link /Rect [61 492.76 317.523 508.51] /Border [0 0 0] /H /I /A << /S /URI /URI (https://github.com/iokort/Follow-Motors/pull/58) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-38)
+>> /Border [ 0 0 0 ] /Rect [ 48 357.7 142.7648 370.9 ] /Subtype /Link /Type /Annot
+>>
 endobj
 51 0 obj
-<< /Type /Annot /Subtype /Link /Rect [61 476.355 317.523 492.105] /Border [0 0 0] /H /I /A << /S /URI /URI (https://github.com/iokort/Follow-Motors/pull/64) /NewWindow true >> >>
+<<
+/Annots [ 50 0 R ] /Contents 85 0 R /MediaBox [ 0 0 612 792 ] /Parent 75 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 52 0 obj
-<< /Type /Annot /Subtype /Link /Rect [61 459.95 420.962 475.7] /Border [0 0 0] /H /I /A << /S /URI /URI (https://github.com/iokort/Follow-Motors/actions/runs/46655479469) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-39)
+>> /Border [ 0 0 0 ] /Rect [ 48 357.7 142.7648 370.9 ] /Subtype /Link /Type /Annot
+>>
 endobj
 53 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 443.545 152.202 459.295] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-37) /NewWindow true >> >>
+<<
+/Annots [ 52 0 R ] /Contents 86 0 R /MediaBox [ 0 0 612 792 ] /Parent 75 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 54 0 obj
-<< /Length 2984 >>
-stream
-0 0.141 0.353 rg 0 781 612 11 re f
-0 0.616 0.506 rg 0 781 153 11 re f
-BT /F2 10.5 Tf 0 0.141 0.353 rg 1 0 0 1 48 746 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj ET
-BT /F2 10.5 Tf 0 0.616 0.506 rg 1 0 0 1 48 725 Tm (FOLLOW MOTORS V9.3  /  TRABAJO FINAL) Tj ET
-BT /F2 10.5 Tf 0 0.616 0.506 rg 1 0 0 1 475 725 Tm (DSM1SM-25ERS) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 711 m 564 711 l S
-BT /F2 19 Tf 0 0.141 0.353 rg 1 0 0 1 48 689 Tm (Sprint Retrospective) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 661 Tm (Propuestas de mejora por periodo de seguimiento.) Tj ET
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 633.595 Tm (Semana 1 \(28/10\22603/11\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 624.595 m 564 624.595 l S
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 608.595 Tm (Separar hip\363tesis de dise\361o de requisitos definitivos; mantener un registro com\372n de decisiones.) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 588.19 Tm (Registro SCRUM-36) Tj ET
-0 0.616 0.506 RG 0.7 w 48 586.69 m 152.202 586.69 l S
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 560.785 Tm (Semana 2 \(04/11\22610/11\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 551.785 m 564 551.785 l S
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 535.785 Tm (Usar ramas revisables y comprobar los \341rboles antes de fusionar.) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 515.38 Tm (Registro SCRUM-38) Tj ET
-0 0.616 0.506 RG 0.7 w 48 513.88 m 152.202 513.88 l S
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 487.975 Tm (Semana 3 \(11/11\22617/11\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 478.975 m 564 478.975 l S
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 462.975 Tm (Mantener trazabilidad historia\226regla\226endpoint\226tabla\226prueba.) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 442.57 Tm (Registro SCRUM-39) Tj ET
-0 0.616 0.506 RG 0.7 w 48 441.07 m 152.202 441.07 l S
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 415.165 Tm (Semana 4 \(18/11\22624/11\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 406.165 m 564 406.165 l S
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 390.165 Tm (Acordar nombres de payload y rutas; verificar correspondencia con formularios.) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 369.76 Tm (Registro SCRUM-40) Tj ET
-0 0.616 0.506 RG 0.7 w 48 368.26 m 152.202 368.26 l S
-BT /F2 13.2 Tf 0 0.616 0.506 rg 1 0 0 1 48 342.355 Tm (Semana 5 \(25/11\22601/12\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 333.355 m 564 333.355 l S
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 317.355 Tm (Confirmar hashes/\341rbol, ejecutar CI en cada PR y vincular resultados con Jira; registrar) Tj ET
-BT /F1 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 302.95 Tm (revisiones reales.) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 282.545 Tm (Registro SCRUM-37) Tj ET
-0 0.616 0.506 RG 0.7 w 48 281.045 m 152.202 281.045 l S
-0.83 0.89 0.9 RG 0.7 w 48 58 m 564 58 l S
-BT /F1 10 Tf 0.29 0.36 0.43 rg 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj ET
-BT /F1 10 Tf 0.29 0.36 0.43 rg 1 0 0 1 510 40 Tm (6 / 7) Tj ET
-endstream
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-40)
+>> /Border [ 0 0 0 ] /Rect [ 48 386.9 142.7648 400.1 ] /Subtype /Link /Type /Annot
+>>
 endobj
 55 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 585.19 152.202 600.94] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-36) /NewWindow true >> >>
+<<
+/Annots [ 54 0 R ] /Contents 87 0 R /MediaBox [ 0 0 612 792 ] /Parent 75 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 56 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 512.38 152.202 528.13] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-38) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-37)
+>> /Border [ 0 0 0 ] /Rect [ 48 265.1 142.7648 278.3 ] /Subtype /Link /Type /Annot
+>>
 endobj
 57 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 439.57 152.202 455.32] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-39) /NewWindow true >> >>
+<<
+/Annots [ 56 0 R ] /Contents 88 0 R /MediaBox [ 0 0 612 792 ] /Parent 75 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 58 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 366.76 152.202 382.51] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-40) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/issues/?jql=project%20%3D%20SCRUM%20AND%20issuetype%20%3D%20Story%20ORDER%20BY%20key%20ASC)
+>> /Border [ 0 0 0 ] /Rect [ 48 646.625 241.787 661.225 ] /Subtype /Link /Type /Annot
+>>
 endobj
 59 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 279.545 152.202 295.295] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-37) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-2)
+>> /Border [ 0 0 0 ] /Rect [ 54 580.925 100.461 593.425 ] /Subtype /Link /Type /Annot
+>>
 endobj
 60 0 obj
-<< /Length 6958 >>
-stream
-0 0.141 0.353 rg 0 781 612 11 re f
-0 0.616 0.506 rg 0 781 153 11 re f
-BT /F2 10.5 Tf 0 0.141 0.353 rg 1 0 0 1 48 746 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj ET
-BT /F2 10.5 Tf 0 0.616 0.506 rg 1 0 0 1 48 725 Tm (FOLLOW MOTORS V9.3  /  TRABAJO FINAL) Tj ET
-BT /F2 10.5 Tf 0 0.616 0.506 rg 1 0 0 1 475 725 Tm (DSM1SM-25ERS) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 711 m 564 711 l S
-BT /F2 19 Tf 0 0.141 0.353 rg 1 0 0 1 48 689 Tm (User Stories) Tj ET
-BT /F1 10.75 Tf 0 0.616 0.506 rg 1 0 0 1 48 661 Tm (Historias estimadas y asignadas en Jira) Tj ET
-0 0.616 0.506 RG 0.7 w 48 659.5 m 255.968 659.5 l S
-0 0.141 0.353 rg 0.83 0.89 0.9 RG 0.7 w 48 598.595 516 42 re B
-BT /F2 10.3 Tf 1 1 1 rg 1 0 0 1 54 626.595 Tm (Historia) Tj ET
-0.83 0.89 0.9 RG 0.7 w 116 598.595 m 116 640.595 l S
-BT /F2 10.3 Tf 1 1 1 rg 1 0 0 1 122 626.595 Tm (Descripci\363n) Tj ET
-0.83 0.89 0.9 RG 0.7 w 311 598.595 m 311 640.595 l S
-BT /F2 10.3 Tf 1 1 1 rg 1 0 0 1 317 626.595 Tm (Responsable) Tj ET
-0.83 0.89 0.9 RG 0.7 w 438 598.595 m 438 640.595 l S
-BT /F2 10.3 Tf 1 1 1 rg 1 0 0 1 444 626.595 Tm (Story) Tj ET
-BT /F2 10.3 Tf 1 1 1 rg 1 0 0 1 444 613.095 Tm (Points) Tj ET
-0.83 0.89 0.9 RG 0.7 w 500 598.595 m 500 640.595 l S
-BT /F2 10.3 Tf 1 1 1 rg 1 0 0 1 506 626.595 Tm (Estado) Tj ET
-1 1 1 rg 0.83 0.89 0.9 RG 0.7 w 48 556.595 516 42 re B
-BT /F1 10.3 Tf 0 0.616 0.506 rg 1 0 0 1 54 584.595 Tm (SCRUM-2) Tj ET
-0.83 0.89 0.9 RG 0.7 w 116 556.595 m 116 598.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 122 584.595 Tm (Base t\351cnica \227 integrar GitHub main) Tj ET
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 122 571.095 Tm (con ZIP V9.3 Ionic/SOLID) Tj ET
-0.83 0.89 0.9 RG 0.7 w 311 556.595 m 311 598.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 317 584.595 Tm (Kurt Cobain V\341zquez) Tj ET
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 317 571.095 Tm (S\341nchez) Tj ET
-0.83 0.89 0.9 RG 0.7 w 438 556.595 m 438 598.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 444 584.595 Tm (5) Tj ET
-0.83 0.89 0.9 RG 0.7 w 500 556.595 m 500 598.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 506 584.595 Tm (Finalizado) Tj ET
-0.944 0.973 0.966 rg 0.83 0.89 0.9 RG 0.7 w 48 514.595 516 42 re B
-BT /F1 10.3 Tf 0 0.616 0.506 rg 1 0 0 1 54 542.595 Tm (SCRUM-5) Tj ET
-0.83 0.89 0.9 RG 0.7 w 116 514.595 m 116 556.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 122 542.595 Tm (RF-01 \227 Autenticaci\363n y permisos) Tj ET
-0.83 0.89 0.9 RG 0.7 w 311 514.595 m 311 556.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 317 542.595 Tm (Kurt Cobain V\341zquez) Tj ET
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 317 529.095 Tm (S\341nchez) Tj ET
-0.83 0.89 0.9 RG 0.7 w 438 514.595 m 438 556.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 444 542.595 Tm (8) Tj ET
-0.83 0.89 0.9 RG 0.7 w 500 514.595 m 500 556.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 506 542.595 Tm (Finalizado) Tj ET
-1 1 1 rg 0.83 0.89 0.9 RG 0.7 w 48 472.595 516 42 re B
-BT /F1 10.3 Tf 0 0.616 0.506 rg 1 0 0 1 54 500.595 Tm (SCRUM-6) Tj ET
-0.83 0.89 0.9 RG 0.7 w 116 472.595 m 116 514.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 122 500.595 Tm (RF-02 \227 Gesti\363n de clientes y) Tj ET
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 122 487.095 Tm (motocicletas) Tj ET
-0.83 0.89 0.9 RG 0.7 w 311 472.595 m 311 514.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 317 500.595 Tm (Gael Lora Hern\341ndez) Tj ET
-0.83 0.89 0.9 RG 0.7 w 438 472.595 m 438 514.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 444 500.595 Tm (8) Tj ET
-0.83 0.89 0.9 RG 0.7 w 500 472.595 m 500 514.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 506 500.595 Tm (Finalizado) Tj ET
-0.944 0.973 0.966 rg 0.83 0.89 0.9 RG 0.7 w 48 430.595 516 42 re B
-BT /F1 10.3 Tf 0 0.616 0.506 rg 1 0 0 1 54 458.595 Tm (SCRUM-7) Tj ET
-0.83 0.89 0.9 RG 0.7 w 116 430.595 m 116 472.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 122 458.595 Tm (RF-03 \227 Gesti\363n de citas) Tj ET
-0.83 0.89 0.9 RG 0.7 w 311 430.595 m 311 472.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 317 458.595 Tm (V\355ctor Fernando) Tj ET
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 317 445.095 Tm (Olivares Heredia) Tj ET
-0.83 0.89 0.9 RG 0.7 w 438 430.595 m 438 472.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 444 458.595 Tm (8) Tj ET
-0.83 0.89 0.9 RG 0.7 w 500 430.595 m 500 472.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 506 458.595 Tm (Finalizado) Tj ET
-1 1 1 rg 0.83 0.89 0.9 RG 0.7 w 48 388.595 516 42 re B
-BT /F1 10.3 Tf 0 0.616 0.506 rg 1 0 0 1 54 416.595 Tm (SCRUM-8) Tj ET
-0.83 0.89 0.9 RG 0.7 w 116 388.595 m 116 430.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 122 416.595 Tm (RF-04 \227 Garant\355as y mantenimiento) Tj ET
-0.83 0.89 0.9 RG 0.7 w 311 388.595 m 311 430.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 317 416.595 Tm (Kurt Cobain V\341zquez) Tj ET
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 317 403.095 Tm (S\341nchez) Tj ET
-0.83 0.89 0.9 RG 0.7 w 438 388.595 m 438 430.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 444 416.595 Tm (8) Tj ET
-0.83 0.89 0.9 RG 0.7 w 500 388.595 m 500 430.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 506 416.595 Tm (Finalizado) Tj ET
-0.944 0.973 0.966 rg 0.83 0.89 0.9 RG 0.7 w 48 346.595 516 42 re B
-BT /F1 10.3 Tf 0 0.616 0.506 rg 1 0 0 1 54 374.595 Tm (SCRUM-9) Tj ET
-0.83 0.89 0.9 RG 0.7 w 116 346.595 m 116 388.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 122 374.595 Tm (RF-05 \227 Reportes administrativos) Tj ET
-0.83 0.89 0.9 RG 0.7 w 311 346.595 m 311 388.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 317 374.595 Tm (V\355ctor Fernando) Tj ET
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 317 361.095 Tm (Olivares Heredia) Tj ET
-0.83 0.89 0.9 RG 0.7 w 438 346.595 m 438 388.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 444 374.595 Tm (5) Tj ET
-0.83 0.89 0.9 RG 0.7 w 500 346.595 m 500 388.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 506 374.595 Tm (Finalizado) Tj ET
-1 1 1 rg 0.83 0.89 0.9 RG 0.7 w 48 304.595 516 42 re B
-BT /F1 10.3 Tf 0 0.616 0.506 rg 1 0 0 1 54 332.595 Tm (SCRUM-10) Tj ET
-0.83 0.89 0.9 RG 0.7 w 116 304.595 m 116 346.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 122 332.595 Tm (RF-06 \227 Comunicaci\363n manual por) Tj ET
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 122 319.095 Tm (WhatsApp \(V9.3\)) Tj ET
-0.83 0.89 0.9 RG 0.7 w 311 304.595 m 311 346.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 317 332.595 Tm (Kurt Cobain V\341zquez) Tj ET
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 317 319.095 Tm (S\341nchez) Tj ET
-0.83 0.89 0.9 RG 0.7 w 438 304.595 m 438 346.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 444 332.595 Tm (5) Tj ET
-0.83 0.89 0.9 RG 0.7 w 500 304.595 m 500 346.595 l S
-BT /F1 10.3 Tf 0 0.141 0.353 rg 1 0 0 1 506 332.595 Tm (Finalizado) Tj ET
-BT /F2 10.75 Tf 0 0.141 0.353 rg 1 0 0 1 48 292.595 Tm (Total: 7 historias \267 47 puntos estimados.) Tj ET
-0.83 0.89 0.9 RG 0.7 w 48 58 m 564 58 l S
-BT /F1 10 Tf 0.29 0.36 0.43 rg 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj ET
-BT /F1 10 Tf 0.29 0.36 0.43 rg 1 0 0 1 510 40 Tm (7 / 7) Tj ET
-endstream
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-5)
+>> /Border [ 0 0 0 ] /Rect [ 54 541.925 100.461 554.425 ] /Subtype /Link /Type /Annot
+>>
 endobj
 61 0 obj
-<< /Type /Annot /Subtype /Link /Rect [48 658 255.968 673.75] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/issues/?jql=project%20%3D%20SCRUM%20AND%20issuetype%20%3D%20Story%20ORDER%20BY%20key%20ASC) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-6)
+>> /Border [ 0 0 0 ] /Rect [ 54 502.925 100.461 515.425 ] /Subtype /Link /Type /Annot
+>>
 endobj
 62 0 obj
-<< /Type /Annot /Subtype /Link /Rect [53 581.595 112 595.595] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-2) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-7)
+>> /Border [ 0 0 0 ] /Rect [ 54 463.925 100.461 476.425 ] /Subtype /Link /Type /Annot
+>>
 endobj
 63 0 obj
-<< /Type /Annot /Subtype /Link /Rect [53 539.595 112 553.595] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-5) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-8)
+>> /Border [ 0 0 0 ] /Rect [ 54 424.925 100.461 437.425 ] /Subtype /Link /Type /Annot
+>>
 endobj
 64 0 obj
-<< /Type /Annot /Subtype /Link /Rect [53 497.595 112 511.595] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-6) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-9)
+>> /Border [ 0 0 0 ] /Rect [ 54 385.925 100.461 398.425 ] /Subtype /Link /Type /Annot
+>>
 endobj
 65 0 obj
-<< /Type /Annot /Subtype /Link /Rect [53 455.595 112 469.595] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-7) /NewWindow true >> >>
+<<
+/A <<
+/NewWindow true /S /URI /Type /Action /URI (https://iokort.atlassian.net/browse/SCRUM-10)
+>> /Border [ 0 0 0 ] /Rect [ 54 346.925 106.1322 359.425 ] /Subtype /Link /Type /Annot
+>>
 endobj
 66 0 obj
-<< /Type /Annot /Subtype /Link /Rect [53 413.595 112 427.595] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-8) /NewWindow true >> >>
+<<
+/Annots [ 58 0 R 59 0 R 60 0 R 61 0 R 62 0 R 63 0 R 64 0 R 65 0 R ] /Contents 89 0 R /MediaBox [ 0 0 612 792 ] /Parent 75 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 67 0 obj
-<< /Type /Annot /Subtype /Link /Rect [53 371.595 112 385.595] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-9) /NewWindow true >> >>
+<<
+/Outlines 69 0 R /PageMode /UseNone /Pages 75 0 R /Type /Catalog
+>>
 endobj
 68 0 obj
-<< /Type /Annot /Subtype /Link /Rect [53 329.595 112 343.595] /Border [0 0 0] /H /I /A << /S /URI /URI (https://iokort.atlassian.net/browse/SCRUM-10) /NewWindow true >> >>
+<<
+/Author (Equipo Follow Motors) /CreationDate (D:20261201120244-06'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261201120244-06'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Evidencias Scrum - Follow Motors V9.3) /Trapped /False
+>>
+endobj
+69 0 obj
+<<
+/Count 5 /First 70 0 R /Last 74 0 R /Type /Outlines
+>>
+endobj
+70 0 obj
+<<
+/Dest [ 17 0 R /Fit ] /Next 71 0 R /Parent 69 0 R /Title (Daily Scrum)
+>>
+endobj
+71 0 obj
+<<
+/Dest [ 23 0 R /Fit ] /Next 72 0 R /Parent 69 0 R /Prev 70 0 R /Title (Sprint Planning)
+>>
+endobj
+72 0 obj
+<<
+/Dest [ 27 0 R /Fit ] /Next 73 0 R /Parent 69 0 R /Prev 71 0 R /Title (Sprint Reviews)
+>>
+endobj
+73 0 obj
+<<
+/Dest [ 49 0 R /Fit ] /Next 74 0 R /Parent 69 0 R /Prev 72 0 R /Title (Sprint Retrospective)
+>>
+endobj
+74 0 obj
+<<
+/Dest [ 66 0 R /Fit ] /Parent 69 0 R /Prev 73 0 R /Title (User Stories)
+>>
+endobj
+75 0 obj
+<<
+/Count 14 /Kids [ 9 0 R 17 0 R 23 0 R 27 0 R 33 0 R 37 0 R 39 0 R 47 0 R 49 0 R 51 0 R 
+  53 0 R 55 0 R 57 0 R 66 0 R ] /Type /Pages
+>>
+endobj
+76 0 obj
+<<
+/Length 7071
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .141176 .352941 rg
+n 0 781 612 11 re f*
+0 .615686 .505882 rg
+n 0 781 153 11 re f*
+0 .141176 .352941 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 48 744 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj T* ET
+0 .615686 .505882 rg
+BT 1 0 0 1 48 724 Tm (TRABAJO FINAL  /  FOLLOW MOTORS V9.3) Tj T* ET
+BT 1 0 0 1 482.3205 724 Tm (DSM1SM-25ERS) Tj T* ET
+.835294 .890196 .898039 RG
+n 48 710 m 564 710 l S
+n 48 58 m 564 58 l S
+.321569 .396078 .482353 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj T* ET
+BT 1 0 0 1 524.53 40 Tm (P\341gina 1) Tj T* ET
+Q
+q
+1 0 0 1 48 667 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 4 Tm /F2 23 Tf 27 TL (2. Evidencias de seguimiento \341gil \(Scrum\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 642.4 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11 Tf 14.6 TL (Periodo de referencia: 28 de octubre al 1 de diciembre de 2026.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 621.8 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11 Tf 14.6 TL (Docente: Oth\363n Guzm\341n Docurro) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 602.6 cm
+q
+.321569 .396078 .482353 rg
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro consolidado: 1 de diciembre de 2026.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 591.6 cm
+Q
+q
+1 0 0 1 48 521.6 cm
+.94902 .968627 .964706 rg
+.835294 .890196 .898039 RG
+n
+8 4 m
+508 4 l
+512.4224 4 516 7.5776 516 12 c
+516 59 l
+516 63.4224 512.4224 67 508 67 c
+8 67 l
+3.5776 67 0 63.4224 0 59 c
+0 12 l
+0 7.5776 3.5776 4 8 4 c
+h
+B*
+0 .141176 .352941 rg
+n
+19 15 m
+46 15 l
+49.8696 15 53 18.1304 53 22 c
+53 49 l
+53 52.8696 49.8696 56 46 56 c
+19 56 l
+15.1304 56 12 52.8696 12 49 c
+12 22 l
+12 18.1304 15.1304 15 19 15 c
+h
+f*
+1 1 1 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 23.604 29 Tm (01) Tj T* ET
+0 .141176 .352941 rg
+BT /F2 14.5 Tf 17.4 TL ET
+BT 1 0 0 1 66 41 Tm (Daily Scrum \(Dailys\)) Tj T* ET
+.321569 .396078 .482353 rg
+BT /F1 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 66 22 Tm (Agendas semanales de seguimiento.) Tj T* ET
+0 .615686 .505882 rg
+n
+501 35.5 m
+501 43.78427 494.2843 50.5 486 50.5 c
+477.7157 50.5 471 43.78427 471 35.5 c
+471 27.21573 477.7157 20.5 486 20.5 c
+494.2843 20.5 501 27.21573 501 35.5 c
+f*
+1 1 1 RG
+1.7 w
+n 481 35.5 m 491 35.5 l S
+n 487 39.5 m 491 35.5 l S
+n 487 31.5 m 491 35.5 l S
+Q
+q
+1 0 0 1 48 451.6 cm
+.94902 .968627 .964706 rg
+.835294 .890196 .898039 RG
+n
+8 4 m
+508 4 l
+512.4224 4 516 7.5776 516 12 c
+516 59 l
+516 63.4224 512.4224 67 508 67 c
+8 67 l
+3.5776 67 0 63.4224 0 59 c
+0 12 l
+0 7.5776 3.5776 4 8 4 c
+h
+B*
+0 .141176 .352941 rg
+n
+19 15 m
+46 15 l
+49.8696 15 53 18.1304 53 22 c
+53 49 l
+53 52.8696 49.8696 56 46 56 c
+19 56 l
+15.1304 56 12 52.8696 12 49 c
+12 22 l
+12 18.1304 15.1304 15 19 15 c
+h
+f*
+1 1 1 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 23.604 29 Tm (02) Tj T* ET
+0 .141176 .352941 rg
+BT /F2 14.5 Tf 17.4 TL ET
+BT 1 0 0 1 66 41 Tm (Sprint Planning) Tj T* ET
+.321569 .396078 .482353 rg
+BT /F1 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 66 22 Tm (Objetivos y distribuci\363n de actividades.) Tj T* ET
+0 .615686 .505882 rg
+n
+501 35.5 m
+501 43.78427 494.2843 50.5 486 50.5 c
+477.7157 50.5 471 43.78427 471 35.5 c
+471 27.21573 477.7157 20.5 486 20.5 c
+494.2843 20.5 501 27.21573 501 35.5 c
+f*
+1 1 1 RG
+1.7 w
+n 481 35.5 m 491 35.5 l S
+n 487 39.5 m 491 35.5 l S
+n 487 31.5 m 491 35.5 l S
+Q
+q
+1 0 0 1 48 381.6 cm
+.94902 .968627 .964706 rg
+.835294 .890196 .898039 RG
+n
+8 4 m
+508 4 l
+512.4224 4 516 7.5776 516 12 c
+516 59 l
+516 63.4224 512.4224 67 508 67 c
+8 67 l
+3.5776 67 0 63.4224 0 59 c
+0 12 l
+0 7.5776 3.5776 4 8 4 c
+h
+B*
+0 .141176 .352941 rg
+n
+19 15 m
+46 15 l
+49.8696 15 53 18.1304 53 22 c
+53 49 l
+53 52.8696 49.8696 56 46 56 c
+19 56 l
+15.1304 56 12 52.8696 12 49 c
+12 22 l
+12 18.1304 15.1304 15 19 15 c
+h
+f*
+1 1 1 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 23.604 29 Tm (03) Tj T* ET
+0 .141176 .352941 rg
+BT /F2 14.5 Tf 17.4 TL ET
+BT 1 0 0 1 66 41 Tm (Sprint Reviews) Tj T* ET
+.321569 .396078 .482353 rg
+BT /F1 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 66 22 Tm (Incrementos, retroalimentaci\363n y referencias.) Tj T* ET
+0 .615686 .505882 rg
+n
+501 35.5 m
+501 43.78427 494.2843 50.5 486 50.5 c
+477.7157 50.5 471 43.78427 471 35.5 c
+471 27.21573 477.7157 20.5 486 20.5 c
+494.2843 20.5 501 27.21573 501 35.5 c
+f*
+1 1 1 RG
+1.7 w
+n 481 35.5 m 491 35.5 l S
+n 487 39.5 m 491 35.5 l S
+n 487 31.5 m 491 35.5 l S
+Q
+q
+1 0 0 1 48 311.6 cm
+.94902 .968627 .964706 rg
+.835294 .890196 .898039 RG
+n
+8 4 m
+508 4 l
+512.4224 4 516 7.5776 516 12 c
+516 59 l
+516 63.4224 512.4224 67 508 67 c
+8 67 l
+3.5776 67 0 63.4224 0 59 c
+0 12 l
+0 7.5776 3.5776 4 8 4 c
+h
+B*
+0 .141176 .352941 rg
+n
+19 15 m
+46 15 l
+49.8696 15 53 18.1304 53 22 c
+53 49 l
+53 52.8696 49.8696 56 46 56 c
+19 56 l
+15.1304 56 12 52.8696 12 49 c
+12 22 l
+12 18.1304 15.1304 15 19 15 c
+h
+f*
+1 1 1 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 23.604 29 Tm (04) Tj T* ET
+0 .141176 .352941 rg
+BT /F2 14.5 Tf 17.4 TL ET
+BT 1 0 0 1 66 41 Tm (Sprint Retrospective) Tj T* ET
+.321569 .396078 .482353 rg
+BT /F1 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 66 22 Tm (Aciertos, oportunidades, acciones y responsables.) Tj T* ET
+0 .615686 .505882 rg
+n
+501 35.5 m
+501 43.78427 494.2843 50.5 486 50.5 c
+477.7157 50.5 471 43.78427 471 35.5 c
+471 27.21573 477.7157 20.5 486 20.5 c
+494.2843 20.5 501 27.21573 501 35.5 c
+f*
+1 1 1 RG
+1.7 w
+n 481 35.5 m 491 35.5 l S
+n 487 39.5 m 491 35.5 l S
+n 487 31.5 m 491 35.5 l S
+Q
+q
+1 0 0 1 48 241.6 cm
+.94902 .968627 .964706 rg
+.835294 .890196 .898039 RG
+n
+8 4 m
+508 4 l
+512.4224 4 516 7.5776 516 12 c
+516 59 l
+516 63.4224 512.4224 67 508 67 c
+8 67 l
+3.5776 67 0 63.4224 0 59 c
+0 12 l
+0 7.5776 3.5776 4 8 4 c
+h
+B*
+0 .141176 .352941 rg
+n
+19 15 m
+46 15 l
+49.8696 15 53 18.1304 53 22 c
+53 49 l
+53 52.8696 49.8696 56 46 56 c
+19 56 l
+15.1304 56 12 52.8696 12 49 c
+12 22 l
+12 18.1304 15.1304 15 19 15 c
+h
+f*
+1 1 1 rg
+BT /F2 16 Tf 19.2 TL ET
+BT 1 0 0 1 23.604 29 Tm (05) Tj T* ET
+0 .141176 .352941 rg
+BT /F2 14.5 Tf 17.4 TL ET
+BT 1 0 0 1 66 41 Tm (User Stories estimadas y asignadas) Tj T* ET
+.321569 .396078 .482353 rg
+BT /F1 10.8 Tf 12.96 TL ET
+BT 1 0 0 1 66 22 Tm (7 historias \267 47 Story Points \267 responsables en Jira.) Tj T* ET
+0 .615686 .505882 rg
+n
+501 35.5 m
+501 43.78427 494.2843 50.5 486 50.5 c
+477.7157 50.5 471 43.78427 471 35.5 c
+471 27.21573 477.7157 20.5 486 20.5 c
+494.2843 20.5 501 27.21573 501 35.5 c
+f*
+1 1 1 RG
+1.7 w
+n 481 35.5 m 491 35.5 l S
+n 487 39.5 m 491 35.5 l S
+n 487 31.5 m 491 35.5 l S
+Q
+q
+1 0 0 1 48 234.6 cm
+Q
+q
+1 0 0 1 48 224.6 cm
+.835294 .890196 .898039 RG
+n 0 6 m 516 6 l S
+Q
+q
+1 0 0 1 48 211.6 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (INTEGRANTES) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 176.4 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 14.6 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11 Tf 14.6 TL (Kurt Cobain V\341zquez S\341nchez) Tj T* ET
+Q
+Q
+q
+1 0 0 1 258 14.6 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11 Tf 14.6 TL (Aaron Trejo Hern\341ndez) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11 Tf 14.6 TL (Gael Lora Hern\341ndez) Tj T* ET
+Q
+Q
+q
+1 0 0 1 258 0 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11 Tf 14.6 TL (V\355ctor Fernando Olivares Heredia) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+ 
+endstream
+endobj
+77 0 obj
+<<
+/Length 6289
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .141176 .352941 rg
+n 0 781 612 11 re f*
+0 .615686 .505882 rg
+n 0 781 153 11 re f*
+0 .141176 .352941 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 48 744 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj T* ET
+0 .615686 .505882 rg
+BT 1 0 0 1 48 724 Tm (TRABAJO FINAL  /  FOLLOW MOTORS V9.3) Tj T* ET
+BT 1 0 0 1 482.3205 724 Tm (DSM1SM-25ERS) Tj T* ET
+.835294 .890196 .898039 RG
+n 48 710 m 564 710 l S
+n 48 58 m 564 58 l S
+.321569 .396078 .482353 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj T* ET
+BT 1 0 0 1 524.53 40 Tm (P\341gina 2) Tj T* ET
+Q
+q
+1 0 0 1 48 694 cm
+Q
+q
+1 0 0 1 48 670 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL (Daily Scrum) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 645.8 cm
+q
+0 .498039 .439216 RG
+n 0 1.5 m 154.8768 1.5 l S
+n 163.5504 1.5 m 246.22 1.5 l S
+BT 1 0 0 1 0 2.8 Tm 13.2 TL /F1 10.4 Tf 0 .498039 .439216 rg (Seguimiento en Jira \(SCRUM-35\)) Tj .321569 .396078 .482353 rg ( \267 ) Tj 0 .498039 .439216 rg (Entrega final V9.3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 627.2 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11 Tf 14.6 TL (Agendas previstas del seguimiento semanal \(21:00\22621:15, hora de M\351xico\).) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 603.2 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 1 \(28/10\22603/11\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 579.6 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (30/10 \227 Alinear alcance y requisitos; revisar reglas, perfiles, entidades y pantallas.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 560 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (01/11 \227 Definir arquitectura por capas, contratos y flujo de datos.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 540.4 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (03/11 \227 Preparar integraci\363n, convenciones de nombres y estructura inicial.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 522.2 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-36) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 498.2 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 2 \(04/11\22610/11\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 474.6 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (06/11 \227 Revisar infraestructura, esquema e interfaz integrados.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 455 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (08/11 \227 Revisar separaci\363n de responsabilidades y consistencia de m\363dulos.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 435.4 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (10/11 \227 Preparar refinamiento de requisitos y dependencias de datos.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 417.2 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-38) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 393.2 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 3 \(11/11\22617/11\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 369.6 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (13/11 \227 Priorizar casos de uso y revisar relaciones y roles.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 350 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (15/11 \227 Contrastar \351picas, historias, CRC y modelo EER.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 330.4 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (17/11 \227 Preparar validaciones, permisos e interfaces.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 312.2 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-39) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 288.2 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 4 \(18/11\22624/11\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 264.6 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (20/11 \227 Alinear componentes y servicios con formularios.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 245 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (22/11 \227 Revisar navegaci\363n, permisos y consultas por perfil.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 225.4 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (24/11 \227 Preparar integraci\363n de m\363dulos y criterios de aceptaci\363n.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 207.2 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-40) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 183.2 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 5 \(25/11\22601/12\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 159.6 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (27/11 \227 Revisar backlog, capas y archivos pendientes de integraci\363n.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 140 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (29/11 \227 Comparar aportes V9.3 y prevenir sobrescrituras.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 120.4 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (01/12 \227 Comprobar integraci\363n, login, compilaciones, MySQL y cierre documental.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 102.2 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-37) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+78 0 obj
+<<
+/Length 4797
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .141176 .352941 rg
+n 0 781 612 11 re f*
+0 .615686 .505882 rg
+n 0 781 153 11 re f*
+0 .141176 .352941 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 48 744 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj T* ET
+0 .615686 .505882 rg
+BT 1 0 0 1 48 724 Tm (TRABAJO FINAL  /  FOLLOW MOTORS V9.3) Tj T* ET
+BT 1 0 0 1 482.3205 724 Tm (DSM1SM-25ERS) Tj T* ET
+.835294 .890196 .898039 RG
+n 48 710 m 564 710 l S
+n 48 58 m 564 58 l S
+.321569 .396078 .482353 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj T* ET
+BT 1 0 0 1 524.53 40 Tm (P\341gina 3) Tj T* ET
+Q
+q
+1 0 0 1 48 694 cm
+Q
+q
+1 0 0 1 48 670 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL (Sprint Planning) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 644.4 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11 Tf 14.6 TL (Objetivos y distribuci\363n prevista de actividades por periodo.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 620.4 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 1 \(28/10\22603/11\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 596.8 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11 Tf 14.6 TL (Delimitar seguimiento de servicios, roles, requisitos, capas, entidades y navegaci\363n.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 561.6 cm
+q
+BT 1 0 0 1 0 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Distribuci\363n prevista:) Tj /F1 11 Tf ( Kurt: alcance, casos de uso y contratos; Gael: recursos HTTP y roles; Aar\363n:) Tj T* (modelo conceptual y persistencia; V\355ctor: navegaci\363n y pantallas.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 542.4 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-36) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 518.4 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 2 \(04/11\22610/11\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 494.8 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11 Tf 14.6 TL (Integrar infraestructura .NET, MySQL y frontend Angular/MVVM.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 459.6 cm
+q
+BT 1 0 0 1 0 18.2 Tm -0.054909 Tw 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Distribuci\363n prevista:) Tj /F1 11 Tf ( Kurt: Domain/Application y contratos; Gael: API, endpoints y configuraci\363n; Aar\363n:) Tj T* 0 Tw (esquema MySQL V3 y repositorios; V\355ctor: Angular/MVVM y navegaci\363n.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 440.4 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-38) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 416.4 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 3 \(11/11\22617/11\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 378.2 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 18.2 Tm /F1 11 Tf 14.6 TL (Consolidar requisitos de expediente, agenda, mantenimiento y garant\355as y su correspondencia con) Tj T* (MySQL.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 343 cm
+q
+BT 1 0 0 1 0 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Distribuci\363n prevista:) Tj /F1 11 Tf ( Kurt: reglas y casos de uso; Gael: contratos y autorizaci\363n API; Aar\363n: claves,) Tj T* (restricciones y EER; V\355ctor: flujos de captura y consulta.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 323.8 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-39) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 299.8 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 4 \(18/11\22624/11\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 276.2 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11 Tf 14.6 TL (Alinear pantallas, servicios, DTO, validaciones y perfiles del sistema.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 241 cm
+q
+BT 1 0 0 1 0 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Distribuci\363n prevista:) Tj /F1 11 Tf ( Kurt: handlers y validadores; Gael: contratos API\226frontend; Aar\363n: repositorios y) Tj T* (consultas; V\355ctor: vistas Ionic, ViewModels y experiencia de usuario.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 221.8 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-40) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 197.8 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 5 \(25/11\22601/12\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 174.2 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F1 11 Tf 14.6 TL (Consolidar c\363digo final, backlog y evidencia t\351cnica.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 139 cm
+q
+BT 1 0 0 1 0 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Distribuci\363n prevista:) Tj /F1 11 Tf ( Kurt: Application/Domain y coordinaci\363n CI; Gael: controllers, DTO y API; Aar\363n:) Tj T* (Infrastructure/MySQL; V\355ctor: frontend Angular/Ionic/MVVM.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 119.8 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-37) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+79 0 obj
+<<
+/Length 4574
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .141176 .352941 rg
+n 0 781 612 11 re f*
+0 .615686 .505882 rg
+n 0 781 153 11 re f*
+0 .141176 .352941 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 48 744 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj T* ET
+0 .615686 .505882 rg
+BT 1 0 0 1 48 724 Tm (TRABAJO FINAL  /  FOLLOW MOTORS V9.3) Tj T* ET
+BT 1 0 0 1 482.3205 724 Tm (DSM1SM-25ERS) Tj T* ET
+.835294 .890196 .898039 RG
+n 48 710 m 564 710 l S
+n 48 58 m 564 58 l S
+.321569 .396078 .482353 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj T* ET
+BT 1 0 0 1 524.53 40 Tm (P\341gina 4) Tj T* ET
+Q
+q
+1 0 0 1 48 694 cm
+Q
+q
+1 0 0 1 48 670 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL (Sprint Reviews) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 629.8 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 18.2 Tm /F1 11 Tf 14.6 TL (Revisi\363n documental del incremento: resultados, retroalimentaci\363n t\351cnica y criterios de revisi\363n por) Tj T* (periodo.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 605.8 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 1 \(28/10\22603/11\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 582.2 cm
+q
+BT 1 0 0 1 0 3.6 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Tema previsto \(03/11\):) Tj /F1 11 Tf ( contrastar el alcance, los interesados y la arquitectura planteada.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 517.8 cm
+q
+BT 1 0 0 1 0 47.4 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Resultado documental:) Tj /F1 11 Tf ( la planificaci\363n integral V5 del 30/10 define el portal web y el seguimiento) Tj T* (posventa, con 22 historias y 145 puntos preliminares. Establece la relaci\363n US ) Tj /F3 11 Tf 14.6 TL (\256) Tj /F1 11 Tf 14.6 TL ( requisito ) Tj /F3 11 Tf 14.6 TL (\256) Tj /F1 11 Tf 14.6 TL ( pantalla ) Tj /F3 11 Tf 14.6 TL (\256) Tj /F1 11 Tf 14.6 TL T* (endpoint ) Tj /F3 11 Tf 14.6 TL (\256) Tj /F1 11 Tf 14.6 TL ( prueba. El an\341lisis de stakeholders complementa las necesidades de direcci\363n, gerencia,) Tj T* (personal y clientes. El commit del 04/11 retoma reglas y arquitectura como continuidad t\351cnica.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 497.2 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F2 11 Tf 14.6 TL (Retroalimentaci\363n t\351cnica del incremento:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 447.4 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 32.8 Tm /F1 11 Tf 14.6 TL (El alcance inicial mezclaba navegaci\363n p\372blica con portales privados. Conviene distinguir los m\363dulos) Tj T* (que realmente corresponden a la operaci\363n del taller de las funcionalidades exploratorias, para no) Tj T* (aumentar el esfuerzo sin beneficio directo.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 398.6 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 32.8 Tm /F1 11 Tf 14.6 TL (Los permisos deben convertirse en criterios observables: el cliente consulta sus datos, el gerente) Tj T* (administra los expedientes y el personal recibe \372nicamente las acciones de su perfil. La interfaz no) Tj T* (sustituye la autorizaci\363n de API.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 349.8 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 32.8 Tm /F1 11 Tf 14.6 TL (Los 145 puntos corresponden a una estimaci\363n inicial. Es necesario refinar el backlog al pasar de) Tj T* (dise\361o a implementaci\363n, manteniendo la relaci\363n entre las historias originales y los requisitos) Tj T* (definitivos.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 315.6 cm
+q
+BT 1 0 0 1 0 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Criterio de revisi\363n:) Tj /F1 11 Tf ( alcance priorizado, actores y l\355mites definidos, y requisitos vinculados a casos de) Tj T* (uso. Referencia de continuidad: SCRUM-1 y planificaci\363n del 30/10.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 280.4 cm
+q
+BT 1 0 0 1 0 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Referencias:) Tj /F1 11 Tf ( Documentos de planeaci\363n y stakeholders del 30/10. Referencia de continuidad t\351cnica:) Tj T* (primer commit del 04/11, sobre reglas y arquitectura.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 259.8 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 15 2.225 m 487.032 2.225 l S
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (https://github.com/iokort/Follow-Motors/commit/e98a0e3d8a76ee7163839f289b5d056895bb4a0e) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 241.6 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-36) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+80 0 obj
+<<
+/Length 4828
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .141176 .352941 rg
+n 0 781 612 11 re f*
+0 .615686 .505882 rg
+n 0 781 153 11 re f*
+0 .141176 .352941 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 48 744 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj T* ET
+0 .615686 .505882 rg
+BT 1 0 0 1 48 724 Tm (TRABAJO FINAL  /  FOLLOW MOTORS V9.3) Tj T* ET
+BT 1 0 0 1 482.3205 724 Tm (DSM1SM-25ERS) Tj T* ET
+.835294 .890196 .898039 RG
+n 48 710 m 564 710 l S
+n 48 58 m 564 58 l S
+.321569 .396078 .482353 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj T* ET
+BT 1 0 0 1 524.53 40 Tm (P\341gina 5) Tj T* ET
+Q
+q
+1 0 0 1 48 675 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Sprint Reviews) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 651 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 2 \(04/11\22610/11\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 627.4 cm
+q
+BT 1 0 0 1 0 3.6 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Tema previsto \(10/11\):) Tj /F1 11 Tf ( revisar infraestructura, esquema MySQL y estructura frontend.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 548.4 cm
+q
+BT 1 0 0 1 0 62 Tm -0.1505 Tw 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Resultado t\351cnico documentado:) Tj /F1 11 Tf ( el PR #7 integr\363 la base .NET 10, API de salud, MySQL de desarrollo,) Tj T* 0 Tw (pruebas JS y CI; el PR #39 a\361adi\363 el esquema MySQL V3 con claves, cat\341logos y servicios de 3, 6 y 12) Tj T* (meses. El PR #41 conserv\363 los 68 archivos de la interfaz original y corrigi\363 el car\341cter accidental anterior) Tj T* (al DOCTYPE. El PR #42 a\361adi\363 Angular 22, TypeScript y MVVM mediante un adaptador, sin sustituir la) Tj T* (interfaz. El PR #47 organiz\363 historias, \351picas y CRC.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 527.8 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F2 11 Tf 14.6 TL (Retroalimentaci\363n t\351cnica del incremento:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 478 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 32.8 Tm /F1 11 Tf 14.6 TL (La integraci\363n gradual protegi\363 la contribuci\363n previa del frontend y el esquema de datos. Es) Tj T* (importante revisar el diff de una rama antes de fusionarla, en especial cuando modifica carpetas) Tj T* (compartidas.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 429.2 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 32.8 Tm /F1 11 Tf 14.6 TL (Para evitar confusi\363n entre una pantalla de demostraci\363n y un m\363dulo operativo, cada vista debe) Tj T* -0.102333 Tw (conectarse a su servicio y contrato HTTP. Angular y MVVM establecieron la base de organizaci\363n para) Tj T* 0 Tw (esa evoluci\363n.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 395 cm
+q
+BT 1 0 0 1 0 18.2 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 18.2 Tm /F1 11 Tf 14.6 TL (El esquema debe utilizar sus restricciones y relaciones de manera consistente con los casos de uso;) Tj T* (cat\341logos y periodos de servicios requieren una \372nica fuente de definici\363n.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 360.8 cm
+q
+BT 1 0 0 1 0 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Criterio de revisi\363n:) Tj /F1 11 Tf ( estructura integrada, compilaciones de los proyectos y scripts versionados, sin) Tj T* (sobrescrituras de otras capas.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 325.6 cm
+q
+BT 1 0 0 1 0 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Referencias:) Tj /F1 11 Tf ( 24 commits registrados el 04\22605/11. PR #7, #39, #41, #42 y #47: infraestructura, esquema,) Tj T* (frontend y documentaci\363n.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 305 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 15 2.225 m 233.24 2.225 l S
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (https://github.com/iokort/Follow-Motors/pull/7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 285.4 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 15 2.225 m 239.356 2.225 l S
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (https://github.com/iokort/Follow-Motors/pull/39) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 265.8 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 15 2.225 m 239.356 2.225 l S
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (https://github.com/iokort/Follow-Motors/pull/42) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 246.2 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 15 2.225 m 239.356 2.225 l S
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (https://github.com/iokort/Follow-Motors/pull/47) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 228 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-38) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+81 0 obj
+<<
+/Length 4302
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .141176 .352941 rg
+n 0 781 612 11 re f*
+0 .615686 .505882 rg
+n 0 781 153 11 re f*
+0 .141176 .352941 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 48 744 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj T* ET
+0 .615686 .505882 rg
+BT 1 0 0 1 48 724 Tm (TRABAJO FINAL  /  FOLLOW MOTORS V9.3) Tj T* ET
+BT 1 0 0 1 482.3205 724 Tm (DSM1SM-25ERS) Tj T* ET
+.835294 .890196 .898039 RG
+n 48 710 m 564 710 l S
+n 48 58 m 564 58 l S
+.321569 .396078 .482353 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj T* ET
+BT 1 0 0 1 524.53 40 Tm (P\341gina 6) Tj T* ET
+Q
+q
+1 0 0 1 48 675 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Sprint Reviews) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 651 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 3 \(11/11\22617/11\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 627.4 cm
+q
+BT 1 0 0 1 0 3.6 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Tema previsto \(17/11\):) Tj /F1 11 Tf ( contrastar requisitos, reglas operativas y modelo relacional.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 563 cm
+q
+BT 1 0 0 1 0 47.4 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Resultado t\351cnico documentado:) Tj /F1 11 Tf ( el PR #54 organiz\363 cuatro \351picas, doce historias y 88 tarjetas CRC,) Tj T* (con reglas de negocio y escenarios de aceptaci\363n. El PR #55 incorpor\363 el esquema relacional de 20) Tj T* (tablas y 32 claves for\341neas, scripts para el EER y el diagrama Mermaid. La estructura permite relacionar) Tj T* (usuarios, expedientes, motocicletas, citas, servicios y garant\355as.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 542.4 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F2 11 Tf 14.6 TL (Retroalimentaci\363n t\351cnica del incremento:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 492.6 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 32.8 Tm /F1 11 Tf 14.6 TL (La definici\363n de reglas y CRC facilita asignar responsabilidades a clases, pero los artefactos deben) Tj T* (mantenerse alineados con la versi\363n que se entrega; una historia de alcance anterior no debe) Tj T* (presentarse como una funci\363n disponible si fue sustituida.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 443.8 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 32.8 Tm /F1 11 Tf 14.6 TL -0.108071 Tw (El expediente debe evitar duplicar la informaci\363n de motocicletas y servicios. Las claves y restricciones) Tj T* 0 Tw (del modelo deben impedir registros hu\351rfanos; la aplicaci\363n debe validar condiciones y estados antes) Tj T* (de persistir.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 395 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 32.8 Tm /F1 11 Tf 14.6 TL (Los casos negativos deben incluir duplicidad, permisos insuficientes, citas incompatibles y garant\355as) Tj T* (con servicios pendientes. El modelo es una buena base para los casos de uso, pero comprobar la) Tj T* (estructura no sustituye la comprobaci\363n del flujo completo.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 360.8 cm
+q
+BT 1 0 0 1 0 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Criterio de revisi\363n:) Tj /F1 11 Tf ( cada regla funcional tiene una entidad o relaci\363n pertinente y una condici\363n de) Tj T* (aceptaci\363n verificable.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 325.6 cm
+q
+BT 1 0 0 1 0 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Referencias:) Tj /F1 11 Tf ( 6 commits del 15/11; PR #54 y #55: cuatro \351picas, doce historias de la documentaci\363n, 88) Tj T* (CRC y esquema MySQL/EER.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 305 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 15 2.225 m 239.356 2.225 l S
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (https://github.com/iokort/Follow-Motors/pull/54) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 285.4 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 15 2.225 m 239.356 2.225 l S
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (https://github.com/iokort/Follow-Motors/pull/55) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 267.2 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-39) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+82 0 obj
+<<
+/Length 3742
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .141176 .352941 rg
+n 0 781 612 11 re f*
+0 .615686 .505882 rg
+n 0 781 153 11 re f*
+0 .141176 .352941 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 48 744 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj T* ET
+0 .615686 .505882 rg
+BT 1 0 0 1 48 724 Tm (TRABAJO FINAL  /  FOLLOW MOTORS V9.3) Tj T* ET
+BT 1 0 0 1 482.3205 724 Tm (DSM1SM-25ERS) Tj T* ET
+.835294 .890196 .898039 RG
+n 48 710 m 564 710 l S
+n 48 58 m 564 58 l S
+.321569 .396078 .482353 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj T* ET
+BT 1 0 0 1 524.53 40 Tm (P\341gina 7) Tj T* ET
+Q
+q
+1 0 0 1 48 675 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Sprint Reviews) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 651 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 4 \(18/11\22624/11\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 627.4 cm
+q
+BT 1 0 0 1 0 3.6 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Tema previsto \(24/11\):) Tj /F1 11 Tf ( revisar navegaci\363n, dise\361o de interfaces y contratos de datos.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 563 cm
+q
+BT 1 0 0 1 0 47.4 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Resultado documental:) Tj /F1 11 Tf ( el documento acad\351mico de Unidad III del 21/11 re\372ne perfiles, wireframes,) Tj T* (mockups, modelos de navegaci\363n, criterios de usabilidad, responsividad, accesibilidad y mensajes de) Tj T* (interacci\363n. Distingue los escenarios de escritorio, tableta y tel\351fono y propone retroalimentaci\363n para) Tj T* (confirmaciones, errores, advertencias y validaciones.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 542.4 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F2 11 Tf 14.6 TL (Retroalimentaci\363n t\351cnica del incremento:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 492.6 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 32.8 Tm /F1 11 Tf 14.6 TL (Los flujos de recepci\363n requieren formularios eficientes y b\372squeda de expedientes; el portal del) Tj T* (cliente debe priorizar la consulta de motocicletas, historial y garant\355as, evitando controles) Tj T* (administrativos que no corresponden a su perfil.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 443.8 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 32.8 Tm /F1 11 Tf 14.6 TL -0.146333 Tw (Los mensajes de estado deben indicar qu\351 ocurri\363 y c\363mo continuar, no depender \372nicamente de color) Tj T* 0 Tw (ni mostrar detalles internos de la API. Las validaciones del formulario deben coincidir con las del) Tj T* (servidor.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 395 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 32.8 Tm /F1 11 Tf 14.6 TL -0.067214 Tw (El dise\361o responsivo debe conservar el contenido \372til y las acciones principales en tama\361os reducidos.) Tj T* 0 Tw (Conviene comprobar contraste, etiquetas, foco, desplazamiento y navegaci\363n con teclado como) Tj T* (criterios de evaluaci\363n.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 360.8 cm
+q
+BT 1 0 0 1 0 18.2 Tm -0.151167 Tw 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Criterio de revisi\363n:) Tj /F1 11 Tf ( navegaci\363n por perfil, formularios consistentes, mensajes claros y dise\361o adaptable,) Tj T* 0 Tw (con casos de evaluaci\363n definidos.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 325.6 cm
+q
+BT 1 0 0 1 0 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Referencias:) Tj /F1 11 Tf ( Documento acad\351mico de dise\361o de interfaces \227 Unidad III, del 21/11, incluido en la) Tj T* (entrega.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 306.4 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-40) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+83 0 obj
+<<
+/Length 5677
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .141176 .352941 rg
+n 0 781 612 11 re f*
+0 .615686 .505882 rg
+n 0 781 153 11 re f*
+0 .141176 .352941 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 48 744 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj T* ET
+0 .615686 .505882 rg
+BT 1 0 0 1 48 724 Tm (TRABAJO FINAL  /  FOLLOW MOTORS V9.3) Tj T* ET
+BT 1 0 0 1 482.3205 724 Tm (DSM1SM-25ERS) Tj T* ET
+.835294 .890196 .898039 RG
+n 48 710 m 564 710 l S
+n 48 58 m 564 58 l S
+.321569 .396078 .482353 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj T* ET
+BT 1 0 0 1 524.53 40 Tm (P\341gina 8) Tj T* ET
+Q
+q
+1 0 0 1 48 675 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Sprint Reviews) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 651 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 5 \(25/11\22601/12\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 627.4 cm
+q
+BT 1 0 0 1 0 3.6 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Tema previsto \(01/12\):) Tj /F1 11 Tf ( revisar integraci\363n V9.3, compilaciones, pruebas, requisitos y entrega t\351cnica.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 533.8 cm
+q
+BT 1 0 0 1 0 76.6 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Resultado t\351cnico documentado:) Tj /F1 11 Tf ( el PR #58 integr\363 los 311 archivos de V9.3 verificados por hash y) Tj T* (conserv\363 los aportes disponibles. Los PR #59, #60 y #61 registran contribuciones de frontend y datos. El) Tj T* (PR #64 corrigi\363 un defecto concreto: el validador de inicio de sesi\363n rechazaba espacios exteriores del) Tj T* (correo mientras el handler los recortaba. GitHub Actions, ejecuci\363n 172, aprob\363 compilaciones .NET 10 y) Tj T* (Angular/Ionic, pruebas de dominio/aplicaci\363n, 28 pruebas Node, verificaci\363n de arquitectura, instalaci\363n) Tj T* (MySQL y prueba transaccional y HTTP.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 513.2 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F2 11 Tf 14.6 TL (Retroalimentaci\363n t\351cnica del incremento:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 463.4 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 32.8 Tm /F1 11 Tf 14.6 TL (La comparaci\363n de archivos y la CI permitieron identificar discrepancias y validar una correcci\363n) Tj T* (m\355nima sin redise\361ar el proyecto. El caso del correo demuestra la importancia de que la normalizaci\363n) Tj T* (sea coherente con la validaci\363n.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 414.6 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 32.8 Tm /F1 11 Tf 14.6 TL (Los cuatro perfiles y los m\363dulos de clientes, motos, agenda, taller, garant\355as y reportes est\341n) Tj T* (vinculados a los requisitos V9.3. El alcance de WhatsApp corresponde a mensajes editables y) Tj T* (apertura manual del enlace.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 380.4 cm
+q
+BT 1 0 0 1 0 18.2 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .141176 .352941 rg
+BT 1 0 0 1 15 18.2 Tm /F1 11 Tf 14.6 TL (Separar compilaci\363n, pruebas automatizadas y demostraci\363n en producci\363n mejora la claridad de las) Tj T* (evidencias. La validaci\363n funcional debe utilizar datos y perfiles autorizados de cada m\363dulo.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 346.2 cm
+q
+BT 1 0 0 1 0 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Criterio de revisi\363n:) Tj /F1 11 Tf ( versi\363n integrada en main, CI aprobada, referencias de historias y entregables) Tj T* (t\351cnicos identificados; alcance de las pruebas documentado.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 296.4 cm
+q
+BT 1 0 0 1 0 32.8 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Referencias:) Tj /F1 11 Tf ( 42 commits al corte original del 01/12, 35 incidencias creadas 25\22626/11, aportes) Tj T* (#59/#60/#61, integraci\363n #58 y correcci\363n #64; CI 172 aprobada. Alcance de verificaci\363n: integraci\363n y) Tj T* (pruebas automatizadas.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 275.8 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 15 2.225 m 239.356 2.225 l S
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (https://github.com/iokort/Follow-Motors/pull/59) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 256.2 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 15 2.225 m 239.356 2.225 l S
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (https://github.com/iokort/Follow-Motors/pull/60) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 236.6 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 15 2.225 m 239.356 2.225 l S
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (https://github.com/iokort/Follow-Motors/pull/61) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 217 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 15 2.225 m 239.356 2.225 l S
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (https://github.com/iokort/Follow-Motors/pull/58) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 197.4 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 15 2.225 m 239.356 2.225 l S
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (https://github.com/iokort/Follow-Motors/pull/64) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 177.8 cm
+q
+BT 1 0 0 1 0 3.6 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 15 2.225 m 336.585 2.225 l S
+BT 1 0 0 1 15 3.6 Tm /F1 11 Tf 14.6 TL (https://github.com/iokort/Follow-Motors/actions/runs/46655479469) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 159.6 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-37) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+84 0 obj
+<<
+/Length 3811
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .141176 .352941 rg
+n 0 781 612 11 re f*
+0 .615686 .505882 rg
+n 0 781 153 11 re f*
+0 .141176 .352941 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 48 744 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj T* ET
+0 .615686 .505882 rg
+BT 1 0 0 1 48 724 Tm (TRABAJO FINAL  /  FOLLOW MOTORS V9.3) Tj T* ET
+BT 1 0 0 1 482.3205 724 Tm (DSM1SM-25ERS) Tj T* ET
+.835294 .890196 .898039 RG
+n 48 710 m 564 710 l S
+n 48 58 m 564 58 l S
+.321569 .396078 .482353 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj T* ET
+BT 1 0 0 1 524.53 40 Tm (P\341gina 9) Tj T* ET
+Q
+q
+1 0 0 1 48 694 cm
+Q
+q
+1 0 0 1 48 670 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL (Sprint Retrospective) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 629.8 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 18.2 Tm /F1 11 Tf 14.6 TL (An\341lisis del proceso de trabajo: aciertos, oportunidades de mejora, acciones propuestas, responsables y) Tj T* (criterios de seguimiento.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 605.8 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 1 \(28/10\22603/11\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 553 cm
+q
+BT 1 0 0 1 0 32.8 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Qu\351 funcion\363:) Tj /F1 11 Tf ( disponer de una planeaci\363n integral y un an\341lisis de interesados permiti\363 definir el) Tj T* (problema antes de construir pantallas; las historias preliminares ayudaron a identificar dependencias) Tj T* (entre agenda, expedientes y servicios.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 503.2 cm
+q
+BT 1 0 0 1 0 32.8 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Qu\351 se puede mejorar:) Tj /F1 11 Tf ( el alcance inicial era amplio y la estimaci\363n todav\355a depend\355a de supuestos) Tj T* (sobre operaci\363n, permisos y tecnolog\355a. Si cada integrante interpretaba una historia de manera distinta,) Tj T* (pod\355a implementar contratos incompatibles o funciones fuera del alcance.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 482.6 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F2 11 Tf 14.6 TL (Acciones de mejora:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 432.8 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+BT 1 0 0 1 15 32.8 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Kurt y Aar\363n:) Tj /F1 11 Tf ( revisar los requisitos por prioridad, asociar cada historia con su criterio de aceptaci\363n y) Tj T* (registrar las decisiones de alcance en Jira. Criterio: cada RF tiene una historia identificable y una) Tj T* (referencia documental.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 384 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+BT 1 0 0 1 15 32.8 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Gael y V\355ctor:) Tj /F1 11 Tf ( alinear rutas de API, acceso por perfil y navegaci\363n antes de implementar cada) Tj T* (formulario. Criterio: las rutas y acciones de cada perfil se pueden representar en una matriz de) Tj T* (permisos sin ambig\374edad.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 349.8 cm
+q
+BT 1 0 0 1 0 18.2 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+BT 1 0 0 1 15 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Equipo:) Tj /F1 11 Tf ( mantener una versi\363n de referencia para los documentos y anotar los cambios en GitHub) Tj T* (mediante PR. Criterio: el Charter, las historias y la versi\363n t\351cnica utilizan la misma nomenclatura.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 315.6 cm
+q
+BT 1 0 0 1 0 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Aprendizaje:) Tj /F1 11 Tf ( priorizar un flujo peque\361o y verificable de posventa es m\341s \372til que abarcar todas las ideas) Tj T* (iniciales; la planificaci\363n debe evolucionar con el alcance.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 296.4 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-36) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+85 0 obj
+<<
+/Length 3502
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .141176 .352941 rg
+n 0 781 612 11 re f*
+0 .615686 .505882 rg
+n 0 781 153 11 re f*
+0 .141176 .352941 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 48 744 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj T* ET
+0 .615686 .505882 rg
+BT 1 0 0 1 48 724 Tm (TRABAJO FINAL  /  FOLLOW MOTORS V9.3) Tj T* ET
+BT 1 0 0 1 482.3205 724 Tm (DSM1SM-25ERS) Tj T* ET
+.835294 .890196 .898039 RG
+n 48 710 m 564 710 l S
+n 48 58 m 564 58 l S
+.321569 .396078 .482353 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj T* ET
+BT 1 0 0 1 518.97 40 Tm (P\341gina 10) Tj T* ET
+Q
+q
+1 0 0 1 48 675 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Sprint Retrospective) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 651 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 2 \(04/11\22610/11\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 598.2 cm
+q
+BT 1 0 0 1 0 32.8 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Qu\351 funcion\363:) Tj /F1 11 Tf ( los PR #39, #41 y #42 muestran una integraci\363n por incrementos: primero estructura de) Tj T* (datos, despu\351s interfaz preservada y finalmente el entorno Angular. Esto facilita comparar las) Tj T* (aportaciones y reduce el riesgo de perder archivos.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 548.4 cm
+q
+BT 1 0 0 1 0 32.8 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Qu\351 se puede mejorar:) Tj /F1 11 Tf ( hab\355a contribuciones en ramas distintas, con tecnolog\355as y estructuras todav\355a) Tj T* (en transici\363n. Fusionar una rama con archivos desactualizados pod\355a reintroducir c\363digo que ya se hab\355a) Tj T* (sustituido. El adaptador inicial de Angular exig\355a distinguir la migraci\363n del comportamiento original.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 527.8 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F2 11 Tf 14.6 TL (Acciones de mejora:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 478 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+BT 1 0 0 1 15 32.8 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Equipo:) Tj /F1 11 Tf ( actualizar cada rama desde la referencia acordada y revisar nombre, cantidad y contenido de) Tj T* (los archivos modificados antes de abrir el PR. Criterio: un PR de frontend no reemplaza archivos de) Tj T* (backend o database sin justificaci\363n.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 443.8 cm
+q
+BT 1 0 0 1 0 18.2 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+BT 1 0 0 1 15 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Aar\363n:) Tj /F1 11 Tf ( conservar el SQL de instalaci\363n y verificaci\363n como artefactos versionados. Criterio: el) Tj T* (esquema puede recrearse en una base de prueba y comprobar sus restricciones.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 409.6 cm
+q
+BT 1 0 0 1 0 18.2 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+BT 1 0 0 1 15 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Gael, Kurt y V\355ctor:) Tj /F1 11 Tf ( acordar las rutas y modelos de datos que comparten API, casos de uso y vistas.) Tj T* (Criterio: cada formulario usa un contrato expl\355cito, y su servicio puede probarse por separado.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 375.4 cm
+q
+BT 1 0 0 1 0 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Aprendizaje:) Tj /F1 11 Tf ( integrar por capas y verificar el diff aporta m\341s seguridad que reemplazar carpetas) Tj T* (completas al final del desarrollo.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 356.2 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-38) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+86 0 obj
+<<
+/Length 3621
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .141176 .352941 rg
+n 0 781 612 11 re f*
+0 .615686 .505882 rg
+n 0 781 153 11 re f*
+0 .141176 .352941 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 48 744 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj T* ET
+0 .615686 .505882 rg
+BT 1 0 0 1 48 724 Tm (TRABAJO FINAL  /  FOLLOW MOTORS V9.3) Tj T* ET
+BT 1 0 0 1 482.3205 724 Tm (DSM1SM-25ERS) Tj T* ET
+.835294 .890196 .898039 RG
+n 48 710 m 564 710 l S
+n 48 58 m 564 58 l S
+.321569 .396078 .482353 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj T* ET
+BT 1 0 0 1 518.97 40 Tm (P\341gina 11) Tj T* ET
+Q
+q
+1 0 0 1 48 675 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Sprint Retrospective) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 651 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 3 \(11/11\22617/11\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 598.2 cm
+q
+BT 1 0 0 1 0 32.8 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Qu\351 funcion\363:) Tj /F1 11 Tf ( dividir el problema en cuatro \351picas y vincularlo con CRC y un modelo relacional hizo) Tj T* (visibles las dependencias entre las capas. El EER redujo la ambig\374edad de las relaciones antes de) Tj T* (integrar consultas y comandos.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 548.4 cm
+q
+BT 1 0 0 1 0 32.8 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Qu\351 se puede mejorar:) Tj /F1 11 Tf ( la documentaci\363n funcional se refin\363 mientras avanzaba el modelo. Si se) Tj T* (mantienen varias versiones sin identificar la referencia vigente, pueden surgir diferencias entre historias,) Tj T* (nombres de entidades, claves y reglas implementadas.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 527.8 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F2 11 Tf 14.6 TL (Acciones de mejora:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 492.6 cm
+q
+BT 1 0 0 1 0 18.2 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+BT 1 0 0 1 15 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Aar\363n y Kurt:) Tj /F1 11 Tf ( construir la trazabilidad historia ) Tj /F3 11 Tf 14.6 TL (\256) Tj /F1 11 Tf 14.6 TL ( regla ) Tj /F3 11 Tf 14.6 TL (\256) Tj /F1 11 Tf 14.6 TL ( entidad ) Tj /F3 11 Tf 14.6 TL (\256) Tj /F1 11 Tf 14.6 TL ( caso de uso ) Tj /F3 11 Tf 14.6 TL (\256) Tj /F1 11 Tf 14.6 TL ( prueba con los) Tj T* (RF-01 a RF-06. Criterio: un requisito puede localizarse desde Jira hasta el c\363digo y el esquema.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 458.4 cm
+q
+BT 1 0 0 1 0 18.2 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+BT 1 0 0 1 15 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Gael:) Tj /F1 11 Tf ( revisar que DTO y endpoints expresen las reglas sin exponer detalles de persistencia. Criterio:) Tj T* (controllers delegan a casos de uso y no contienen SQL.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 409.6 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+BT 1 0 0 1 15 32.8 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (V\355ctor y Kurt:) Tj /F1 11 Tf ( incluir condiciones de validaci\363n y mensajes de error en el criterio de cada pantalla, no) Tj T* (\372nicamente el camino exitoso. Criterio: el dise\361o contempla campos inv\341lidos, accesos no autorizados) Tj T* (y datos inexistentes.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 375.4 cm
+q
+BT 1 0 0 1 0 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Aprendizaje:) Tj /F1 11 Tf ( documentar una regla una sola vez y trazarla a sus implementaciones disminuye) Tj T* (contradicciones entre el an\341lisis, la base de datos y las interfaces.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 356.2 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-39) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+87 0 obj
+<<
+/Length 3421
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .141176 .352941 rg
+n 0 781 612 11 re f*
+0 .615686 .505882 rg
+n 0 781 153 11 re f*
+0 .141176 .352941 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 48 744 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj T* ET
+0 .615686 .505882 rg
+BT 1 0 0 1 48 724 Tm (TRABAJO FINAL  /  FOLLOW MOTORS V9.3) Tj T* ET
+BT 1 0 0 1 482.3205 724 Tm (DSM1SM-25ERS) Tj T* ET
+.835294 .890196 .898039 RG
+n 48 710 m 564 710 l S
+n 48 58 m 564 58 l S
+.321569 .396078 .482353 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj T* ET
+BT 1 0 0 1 518.97 40 Tm (P\341gina 12) Tj T* ET
+Q
+q
+1 0 0 1 48 675 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Sprint Retrospective) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 651 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 4 \(18/11\22624/11\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 612.8 cm
+q
+BT 1 0 0 1 0 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Qu\351 funcion\363:) Tj /F1 11 Tf ( los prototipos permitieron anticipar la distribuci\363n de la informaci\363n seg\372n el tipo de) Tj T* (usuario; la gu\355a de estilo y los ejemplos de mensajes ayudan a mantener una interacci\363n consistente.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 563 cm
+q
+BT 1 0 0 1 0 32.8 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Qu\351 se puede mejorar:) Tj /F1 11 Tf ( dise\361ar una pantalla sin coordinar su DTO, los campos obligatorios y los) Tj T* (permisos puede generar volver a trabajar en varias capas. La apariencia responsiva tampoco garantiza) Tj T* (que las tareas sean f\341ciles de completar con datos reales.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 542.4 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F2 11 Tf 14.6 TL (Acciones de mejora:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 507.2 cm
+q
+BT 1 0 0 1 0 18.2 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+BT 1 0 0 1 15 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (V\355ctor y Gael:) Tj /F1 11 Tf ( contrastar cada pantalla con su servicio HTTP y estructura del DTO. Criterio: los) Tj T* (nombres, tipos y requisitos de los campos coinciden en formulario y contrato.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 473 cm
+q
+BT 1 0 0 1 0 18.2 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+BT 1 0 0 1 15 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Kurt:) Tj /F1 11 Tf ( definir la respuesta de validaci\363n y los errores de negocio; V\355ctor los presenta con instrucciones) Tj T* (comprensibles. Criterio: una operaci\363n rechazada explica el dato o condici\363n que se debe corregir.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 438.8 cm
+q
+BT 1 0 0 1 0 18.2 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+BT 1 0 0 1 15 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Equipo:) Tj /F1 11 Tf ( utilizar una lista com\372n de revisi\363n de interfaz \(resoluci\363n m\363vil y escritorio, foco, etiquetas,) Tj T* (contraste, carga, error y estados vac\355os\). Criterio: las pruebas se registran por flujo y perfil.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 404.6 cm
+q
+BT 1 0 0 1 0 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Aprendizaje:) Tj /F1 11 Tf ( la interfaz y los casos de uso deben avanzar como un mismo flujo de interacci\363n. Revisar) Tj T* (los contratos antes de desarrollar reduce ajustes tard\355os y mejora la consistencia.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 385.4 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-40) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+88 0 obj
+<<
+/Length 4198
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .141176 .352941 rg
+n 0 781 612 11 re f*
+0 .615686 .505882 rg
+n 0 781 153 11 re f*
+0 .141176 .352941 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 48 744 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj T* ET
+0 .615686 .505882 rg
+BT 1 0 0 1 48 724 Tm (TRABAJO FINAL  /  FOLLOW MOTORS V9.3) Tj T* ET
+BT 1 0 0 1 482.3205 724 Tm (DSM1SM-25ERS) Tj T* ET
+.835294 .890196 .898039 RG
+n 48 710 m 564 710 l S
+n 48 58 m 564 58 l S
+.321569 .396078 .482353 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj T* ET
+BT 1 0 0 1 518.97 40 Tm (P\341gina 13) Tj T* ET
+Q
+q
+1 0 0 1 48 675 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 4 Tm /F2 15 Tf 19 TL (Sprint Retrospective) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 651 cm
+q
+0 .615686 .505882 rg
+BT 1 0 0 1 0 4 Tm /F2 14 Tf 18 TL (Semana 5 \(25/11\22601/12\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 598.2 cm
+q
+BT 1 0 0 1 0 32.8 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Qu\351 funcion\363:) Tj /F1 11 Tf ( el control de integridad de archivos, los PR de integraci\363n y la CI permitieron recuperar la) Tj T* (referencia V9.3 y localizar el defecto de validaci\363n del correo. Mantener el cambio acotado preserv\363 la) Tj T* (arquitectura y redujo el riesgo de regresiones.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 533.8 cm
+q
+BT 1 0 0 1 0 47.4 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Qu\351 se puede mejorar:) Tj /F1 11 Tf ( los aportes distribuidos en paquetes y ramas requieren una comprobaci\363n) Tj T* -0.039812 Tw (temprana de que cada integrante subi\363 los archivos previstos. La evidencia de compilaci\363n y la prueba de) Tj T* 0 Tw (una ruta HTTP no cubren por s\355 solas todos los casos de cada perfil. La vinculaci\363n de PR con historias) Tj T* (debe formar parte del flujo desde el inicio.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 513.2 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F2 11 Tf 14.6 TL (Acciones de mejora:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 463.4 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+BT 1 0 0 1 15 32.8 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Kurt y equipo:) Tj /F1 11 Tf ( validar el inventario de archivos y comparar los cambios antes de cada fusi\363n; ejecutar) Tj T* (la CI y revisar su resultado. Criterio: rama principal contiene los archivos acordados y las) Tj T* (comprobaciones automatizadas est\341n aprobadas.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 429.2 cm
+q
+BT 1 0 0 1 0 18.2 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+BT 1 0 0 1 15 18.2 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Gael y Aar\363n:) Tj /F1 11 Tf ( comprobar la configuraci\363n de API y persistencia del entorno de demostraci\363n. Criterio:) Tj T* (endpoints responden con el estado esperado y utilizan datos de prueba autorizados.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 380.4 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+BT 1 0 0 1 15 32.8 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (V\355ctor y Kurt:) Tj /F1 11 Tf ( revisar la interacci\363n UI\226API por perfil, incluyendo inicio/cierre de sesi\363n, registro,) Tj T* -0.070692 Tw (agenda, validaci\363n del taller y consulta. Criterio: registrar resultado y evidencia por escenario, incluidos) Tj T* 0 Tw (los negativos.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 331.6 cm
+q
+BT 1 0 0 1 0 32.8 Tm /F1 10 Tf 12 TL 0 .141176 .352941 rg (\177) Tj ET
+BT 1 0 0 1 15 32.8 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Aar\363n:) Tj /F1 11 Tf ( enlazar cada historia con el PR, resultado de prueba y documentaci\363n de cierre. Criterio: un) Tj T* (evaluador puede navegar del backlog al incremento y a su evidencia sin depender de explicaciones) Tj T* (adicionales.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 282.8 cm
+q
+BT 1 0 0 1 0 32.8 Tm 14.6 TL /F2 11 Tf 0 .141176 .352941 rg (Aprendizaje:) Tj /F1 11 Tf ( la calidad mejora cuando integraci\363n, pruebas y documentaci\363n se realizan de manera) Tj T* -0.128786 Tw (continua; centralizar la revisi\363n en los resultados verificables evita perder aportaciones y facilita explicar el) Tj T* 0 Tw (c\363digo.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 263.6 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.5 m 94.7648 1.5 l S
+BT 1 0 0 1 0 2.8 Tm /F1 10.4 Tf 13.2 TL (Registro SCRUM-37) Tj T* ET
+Q
+Q
+ 
+endstream
+endobj
+89 0 obj
+<<
+/Length 6976
+>>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+0 .141176 .352941 rg
+n 0 781 612 11 re f*
+0 .615686 .505882 rg
+n 0 781 153 11 re f*
+0 .141176 .352941 rg
+BT /F2 10.5 Tf 12.6 TL ET
+BT 1 0 0 1 48 744 Tm (UNIVERSIDAD TECNOL\323GICA DE SAN JUAN DEL R\315O) Tj T* ET
+0 .615686 .505882 rg
+BT 1 0 0 1 48 724 Tm (TRABAJO FINAL  /  FOLLOW MOTORS V9.3) Tj T* ET
+BT 1 0 0 1 482.3205 724 Tm (DSM1SM-25ERS) Tj T* ET
+.835294 .890196 .898039 RG
+n 48 710 m 564 710 l S
+n 48 58 m 564 58 l S
+.321569 .396078 .482353 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 48 40 Tm (Follow Motors \267 Evidencias de seguimiento \341gil) Tj T* ET
+BT 1 0 0 1 518.97 40 Tm (P\341gina 14) Tj T* ET
+Q
+q
+1 0 0 1 48 694 cm
+Q
+q
+1 0 0 1 48 670 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL (User Stories) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 644.4 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 2.225 m 193.787 2.225 l S
+BT 1 0 0 1 0 3.6 Tm /F1 11 Tf 14.6 TL (Historias estimadas y asignadas en Jira) Tj T* ET
+Q
+Q
+q
+1 0 0 1 48 326.4 cm
+q
+0 .141176 .352941 rg
+n 0 312 516 -39 re f*
+1 1 1 rg
+n 0 273 516 -39 re f*
+.94902 .968627 .964706 rg
+n 0 234 516 -39 re f*
+1 1 1 rg
+n 0 195 516 -39 re f*
+.94902 .968627 .964706 rg
+n 0 156 516 -39 re f*
+1 1 1 rg
+n 0 117 516 -39 re f*
+.94902 .968627 .964706 rg
+n 0 78 516 -39 re f*
+1 1 1 rg
+n 0 39 516 -39 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 292.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.3 Tm /F2 10.2 Tf 12.5 TL (Historia) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75 292.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.3 Tm /F2 10.2 Tf 12.5 TL (Descripci\363n) Tj T* ET
+Q
+Q
+q
+1 0 0 1 267 292.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.3 Tm /F2 10.2 Tf 12.5 TL (Responsable) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 280 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 14.8 Tm /F2 10.2 Tf 12.5 TL (Story) Tj T* (Points) Tj T* ET
+Q
+Q
+q
+1 0 0 1 457 292.5 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2.3 Tm /F2 10.2 Tf 12.5 TL (Estado) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 253.5 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.025 m 46.461 1.025 l S
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (SCRUM-2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75 241 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 14.8 Tm /F1 10.2 Tf 12.5 TL (Base t\351cnica \227 integrar GitHub main) Tj T* (con ZIP V9.3 Ionic/SOLID) Tj T* ET
+Q
+Q
+q
+1 0 0 1 267 241 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 14.8 Tm /F1 10.2 Tf 12.5 TL (Kurt Cobain V\341zquez) Tj T* (S\341nchez) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 253.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 457 253.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (Finalizado) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 214.5 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.025 m 46.461 1.025 l S
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (SCRUM-5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75 214.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (RF-01 \227 Autenticaci\363n y permisos) Tj T* ET
+Q
+Q
+q
+1 0 0 1 267 202 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 14.8 Tm /F1 10.2 Tf 12.5 TL (Kurt Cobain V\341zquez) Tj T* (S\341nchez) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 214.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 457 214.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (Finalizado) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 175.5 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.025 m 46.461 1.025 l S
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (SCRUM-6) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75 163 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 14.8 Tm /F1 10.2 Tf 12.5 TL (RF-02 \227 Gesti\363n de clientes y) Tj T* (motocicletas) Tj T* ET
+Q
+Q
+q
+1 0 0 1 267 175.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (Gael Lora Hern\341ndez) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 175.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 457 175.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (Finalizado) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 136.5 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.025 m 46.461 1.025 l S
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (SCRUM-7) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75 136.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (RF-03 \227 Gesti\363n de citas) Tj T* ET
+Q
+Q
+q
+1 0 0 1 267 124 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 14.8 Tm /F1 10.2 Tf 12.5 TL (V\355ctor Fernando Olivares) Tj T* (Heredia) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 136.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 457 136.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (Finalizado) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 97.5 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.025 m 46.461 1.025 l S
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (SCRUM-8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75 97.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (RF-04 \227 Garant\355as y mantenimiento) Tj T* ET
+Q
+Q
+q
+1 0 0 1 267 85 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 14.8 Tm /F1 10.2 Tf 12.5 TL (Kurt Cobain V\341zquez) Tj T* (S\341nchez) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 97.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (8) Tj T* ET
+Q
+Q
+q
+1 0 0 1 457 97.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (Finalizado) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 58.5 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.025 m 46.461 1.025 l S
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (SCRUM-9) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75 58.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (RF-05 \227 Reportes administrativos) Tj T* ET
+Q
+Q
+q
+1 0 0 1 267 46 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 14.8 Tm /F1 10.2 Tf 12.5 TL (V\355ctor Fernando Olivares) Tj T* (Heredia) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 58.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 457 58.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (Finalizado) Tj T* ET
+Q
+Q
+q
+1 0 0 1 6 19.5 cm
+q
+0 .498039 .439216 rg
+0 .498039 .439216 RG
+n 0 1.025 m 52.1322 1.025 l S
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (SCRUM-10) Tj T* ET
+Q
+Q
+q
+1 0 0 1 75 7 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 14.8 Tm /F1 10.2 Tf 12.5 TL (RF-06 \227 Comunicaci\363n manual por) Tj T* (WhatsApp \(V9.3\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 267 7 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 14.8 Tm /F1 10.2 Tf 12.5 TL (Kurt Cobain V\341zquez) Tj T* (S\341nchez) Tj T* ET
+Q
+Q
+q
+1 0 0 1 395 19.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 457 19.5 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 2.3 Tm /F1 10.2 Tf 12.5 TL (Finalizado) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.835294 .890196 .898039 RG
+.5 w
+n 0 312 m 516 312 l S
+n 0 0 m 516 0 l S
+n 0 0 m 0 312 l S
+n 516 0 m 516 312 l S
+n 0 273 m 516 273 l S
+n 0 234 m 516 234 l S
+n 0 195 m 516 195 l S
+n 0 156 m 516 156 l S
+n 0 117 m 516 117 l S
+n 0 78 m 516 78 l S
+n 0 39 m 516 39 l S
+n 69 0 m 69 312 l S
+n 261 0 m 261 312 l S
+n 389 0 m 389 312 l S
+n 451 0 m 451 312 l S
+Q
+Q
+Q
+q
+1 0 0 1 48 317.4 cm
+Q
+q
+1 0 0 1 48 302.8 cm
+q
+0 .141176 .352941 rg
+BT 1 0 0 1 0 3.6 Tm /F2 11 Tf 14.6 TL (Total: 7 historias \267 47 puntos estimados.) Tj T* ET
+Q
+Q
+ 
+endstream
 endobj
 xref
-0 69
+0 90
 0000000000 65535 f 
-0000000021 00000 n 
-0000000117 00000 n 
-0000000213 00000 n 
-0000000310 00000 n 
-0000000412 00000 n 
-0000000511 00000 n 
-0000000693 00000 n 
-0000000889 00000 n 
-0000001071 00000 n 
-0000001302 00000 n 
-0000001499 00000 n 
-0000001682 00000 n 
-0000001886 00000 n 
-0000005515 00000 n 
-0000005629 00000 n 
-0000005743 00000 n 
-0000005857 00000 n 
-0000005972 00000 n 
-0000006087 00000 n 
-0000011714 00000 n 
-0000011900 00000 n 
-0000012127 00000 n 
-0000012317 00000 n 
-0000012507 00000 n 
-0000012697 00000 n 
-0000012886 00000 n 
-0000013076 00000 n 
-0000017601 00000 n 
-0000017791 00000 n 
-0000017981 00000 n 
-0000018173 00000 n 
-0000018365 00000 n 
-0000018557 00000 n 
-0000023962 00000 n 
-0000024195 00000 n 
-0000024429 00000 n 
-0000024619 00000 n 
-0000024810 00000 n 
-0000025005 00000 n 
-0000025198 00000 n 
-0000025393 00000 n 
-0000025583 00000 n 
-0000025776 00000 n 
-0000025971 00000 n 
-0000026160 00000 n 
-0000026349 00000 n 
-0000029438 00000 n 
-0000029633 00000 n 
-0000029826 00000 n 
-0000030021 00000 n 
-0000030214 00000 n 
-0000030409 00000 n 
-0000030618 00000 n 
-0000030810 00000 n 
-0000033846 00000 n 
-0000034036 00000 n 
-0000034226 00000 n 
-0000034416 00000 n 
-0000034606 00000 n 
-0000034798 00000 n 
-0000041808 00000 n 
-0000042070 00000 n 
-0000042257 00000 n 
-0000042444 00000 n 
-0000042631 00000 n 
-0000042818 00000 n 
-0000043005 00000 n 
-0000043192 00000 n 
+0000000061 00000 n 
+0000000113 00000 n 
+0000000220 00000 n 
+0000000332 00000 n 
+0000000463 00000 n 
+0000000594 00000 n 
+0000000725 00000 n 
+0000000856 00000 n 
+0000000987 00000 n 
+0000001224 00000 n 
+0000001424 00000 n 
+0000001664 00000 n 
+0000001865 00000 n 
+0000002066 00000 n 
+0000002267 00000 n 
+0000002468 00000 n 
+0000002669 00000 n 
+0000002926 00000 n 
+0000003127 00000 n 
+0000003328 00000 n 
+0000003529 00000 n 
+0000003730 00000 n 
+0000003931 00000 n 
+0000004174 00000 n 
+0000004252 00000 n 
+0000004499 00000 n 
+0000004700 00000 n 
+0000004922 00000 n 
+0000005127 00000 n 
+0000005334 00000 n 
+0000005541 00000 n 
+0000005748 00000 n 
+0000005949 00000 n 
+0000006192 00000 n 
+0000006399 00000 n 
+0000006606 00000 n 
+0000006807 00000 n 
+0000007036 00000 n 
+0000007237 00000 n 
+0000007452 00000 n 
+0000007659 00000 n 
+0000007866 00000 n 
+0000008073 00000 n 
+0000008280 00000 n 
+0000008487 00000 n 
+0000008711 00000 n 
+0000008912 00000 n 
+0000009169 00000 n 
+0000009370 00000 n 
+0000009585 00000 n 
+0000009786 00000 n 
+0000010001 00000 n 
+0000010202 00000 n 
+0000010417 00000 n 
+0000010618 00000 n 
+0000010833 00000 n 
+0000011034 00000 n 
+0000011249 00000 n 
+0000011528 00000 n 
+0000011731 00000 n 
+0000011934 00000 n 
+0000012137 00000 n 
+0000012340 00000 n 
+0000012543 00000 n 
+0000012746 00000 n 
+0000012951 00000 n 
+0000013215 00000 n 
+0000013302 00000 n 
+0000013614 00000 n 
+0000013688 00000 n 
+0000013781 00000 n 
+0000013891 00000 n 
+0000014000 00000 n 
+0000014115 00000 n 
+0000014209 00000 n 
+0000014364 00000 n 
+0000021487 00000 n 
+0000027828 00000 n 
+0000032677 00000 n 
+0000037303 00000 n 
+0000042183 00000 n 
+0000046537 00000 n 
+0000050331 00000 n 
+0000056060 00000 n 
+0000059923 00000 n 
+0000063477 00000 n 
+0000067150 00000 n 
+0000070623 00000 n 
+0000074873 00000 n 
 trailer
-<< /Size 69 /Root 1 0 R /Info 5 0 R >>
+<<
+/ID 
+[<e61f2a2b2a1367e489c22d77fc40ad98><e61f2a2b2a1367e489c22d77fc40ad98>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 68 0 R
+/Root 67 0 R
+/Size 90
+>>
 startxref
-43380
+81901
 %%EOF
