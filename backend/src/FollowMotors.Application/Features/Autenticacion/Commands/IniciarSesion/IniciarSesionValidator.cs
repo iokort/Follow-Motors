@@ -7,10 +7,11 @@ public sealed class IniciarSesionValidator : IValidador<IniciarSesionCommand>
 {
     public void Validar(IniciarSesionCommand solicitud)
     {
-        if (string.IsNullOrWhiteSpace(solicitud.Correo) ||
-            solicitud.Correo.Length > 254 ||
-            !MailAddress.TryCreate(solicitud.Correo, out var correo) ||
-            !string.Equals(correo.Address, solicitud.Correo, StringComparison.OrdinalIgnoreCase))
+        var correoNormalizado = solicitud.Correo?.Trim();
+        if (string.IsNullOrWhiteSpace(correoNormalizado) ||
+            correoNormalizado.Length > 254 ||
+            !MailAddress.TryCreate(correoNormalizado, out var correo) ||
+            !string.Equals(correo.Address, correoNormalizado, StringComparison.OrdinalIgnoreCase))
             throw new ExcepcionValidacion("Introduce un correo electrónico válido.");
 
         if (string.IsNullOrWhiteSpace(solicitud.Contrasena) || solicitud.Contrasena.Length > 256)
