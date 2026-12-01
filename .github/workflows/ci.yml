@@ -64,16 +64,20 @@ jobs:
           dotnet run --no-build --no-launch-profile --configuration Release --project backend/src/FollowMotors.Api/FollowMotors.Api.csproj > "$RUNNER_TEMP/api.log" 2>&1 &
           api_pid=$!
           trap 'kill "$api_pid" 2>/dev/null || true; cat "$RUNNER_TEMP/api.log"' EXIT
-          curl --fail --silent --show-error --retry 30 --retry-connrefused --retry-delay 2 \
-            --cookie-jar "$RUNNER_TEMP/cookies.txt" http://127.0.0.1:5150/api/auth/csrf > "$RUNNER_TEMP/csrf.json"
+          curl --ipv4 --fail-with-body --silent --show-error --retry 30 --retry-connrefused --retry-delay 2 \
+            --cookie-jar "$RUNNER_TEMP/cookies.txt" http://localhost:5150/api/auth/csrf > "$RUNNER_TEMP/csrf.json"
           token="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["token"])' "$RUNNER_TEMP/csrf.json")"
           test -n "$token"
-          status="$(curl --silent --show-error --output "$RUNNER_TEMP/login.json" --write-out '%{http_code}' \
+          status="$(curl --ipv4 --silent --show-error --output "$RUNNER_TEMP/login.json" --write-out '%{http_code}' \
             --cookie "$RUNNER_TEMP/cookies.txt" --header "X-CSRF-TOKEN: $token" \
             --header 'Content-Type: application/json' \
             --data '{"correo":"inexistente@followmotors.test","contrasena":"PruebaCI123!"}' \
-            http://127.0.0.1:5150/api/auth/login)"
-          test "$status" = 401
+            http://localhost:5150/api/auth/login)"
+          if [ "$status" != 401 ]; then
+            echo "Respuesta inesperada: HTTP $status"
+            cat "$RUNNER_TEMP/login.json"
+            exit 1
+          fi
 
   frontend:
     name: Frontend / JavaScript
