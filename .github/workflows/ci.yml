@@ -1,0 +1,99 @@
+name: CI Follow Motors
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main, develop]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  api:
+    name: API / .NET 10 y MySQL
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_ROOT_PASSWORD: root-ci-desechable
+        ports:
+          - 3306/tcp
+        options: >-
+          --health-cmd="mysqladmin ping -h 127.0.0.1 --silent"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '10.0.x'
+      - name: Compilar API y capas
+        run: dotnet build backend/src/FollowMotors.Api/FollowMotors.Api.csproj --configuration Release
+      - name: Ejecutar pruebas de dominio y aplicación
+        run: dotnet run --project backend/tests/FollowMotors.UnitTests/FollowMotors.UnitTests.csproj --configuration Release
+      - name: Verificar arquitectura
+        run: python3 scripts/verificar_arquitectura.py
+      - name: Instalar y probar MySQL desechable
+        env:
+          MYSQL_CONTAINER: ${{ job.services.mysql.id }}
+        run: |
+          set -euo pipefail
+          mysql_ci() {
+            docker exec -i "$MYSQL_CONTAINER" sh -c 'MYSQL_PWD="$MYSQL_ROOT_PASSWORD" mysql -uroot "$@"' sh "$@"
+          }
+          mysql_ci < database/sql/INSTALAR_TODO.sql
+          mysql_ci < database/sql/06_verificacion.sql
+          mysql_ci < database/sql/07_pruebas_temporales_rollback.sql
+          test "$(mysql_ci -Nse "SELECT COUNT(*) FROM information_schema.tables WHERE table_schema='follow_motors_v4_dev' AND table_type='BASE TABLE'")" = 20
+          test "$(mysql_ci -Nse 'SELECT COUNT(*) FROM follow_motors_v4_dev.usuarios')" = 0
+          mysql_ci <<'SQL'
+          CREATE USER 'followmotors_ci'@'%' IDENTIFIED BY 'mysql-ci-desechable';
+          GRANT SELECT, INSERT, UPDATE, DELETE ON follow_motors_v4_dev.* TO 'followmotors_ci'@'%';
+          SQL
+      - name: Probar API HTTP y conexión MySQL
+        env:
+          ASPNETCORE_ENVIRONMENT: Development
+          ASPNETCORE_URLS: http://127.0.0.1:5150
+          ConnectionStrings__FollowMotors: Server=127.0.0.1;Port=${{ job.services.mysql.ports[3306] }};Database=follow_motors_v4_dev;User ID=followmotors_ci;Password=mysql-ci-desechable;
+        run: |
+          set -euo pipefail
+          dotnet run --no-build --no-launch-profile --configuration Release --project backend/src/FollowMotors.Api/FollowMotors.Api.csproj > "$RUNNER_TEMP/api.log" 2>&1 &
+          api_pid=$!
+          trap 'kill "$api_pid" 2>/dev/null || true; cat "$RUNNER_TEMP/api.log"' EXIT
+          curl --ipv4 --fail-with-body --silent --show-error --retry 30 --retry-connrefused --retry-delay 2 \
+            --cookie-jar "$RUNNER_TEMP/cookies.txt" http://localhost:5150/api/auth/csrf > "$RUNNER_TEMP/csrf.json"
+          token="$(python3 -c 'import json,sys; print(json.load(open(sys.argv[1]))["token"])' "$RUNNER_TEMP/csrf.json")"
+          test -n "$token"
+          status="$(curl --ipv4 --silent --show-error --output "$RUNNER_TEMP/login.json" --write-out '%{http_code}' \
+            --cookie "$RUNNER_TEMP/cookies.txt" --header "X-CSRF-TOKEN: $token" \
+            --header 'Content-Type: application/json' \
+            --data '{"correo":"inexistente@followmotors.test","contrasena":"PruebaCI123!"}' \
+            http://localhost:5150/api/auth/login)"
+          if [ "$status" != 401 ]; then
+            echo "Respuesta inesperada: HTTP $status"
+            cat "$RUNNER_TEMP/login.json"
+            exit 1
+          fi
+
+  frontend:
+    name: Frontend / JavaScript
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Instalar Angular e Ionic
+        run: npm install --no-audit --no-fund
+      - name: Ejecutar pruebas
+        run: npm test
+      - name: Compilar frontend
+        run: npm run build
