@@ -1,6 +1,6 @@
 # Follow Motors — V9.3 Ionic y SOLID
 
-**Entrega final:** [Documentación técnica, estrategia de ramas y cronología del proyecto](documentacion/ENTREGA_FINAL.md) · [Seguimiento en Jira (SCRUM-35)](https://iokort.atlassian.net/browse/SCRUM-35) · [Sitio web](https://iokort.com/followmtrs).
+**Entrega final:** [Documentación técnica, estrategia de ramas y cronología del proyecto](documentacion/ENTREGA_FINAL.md) · [Seguimiento en Jira (SCRUM-35)](https://iokort.atlassian.net/browse/SCRUM-35) · [Sitio web](https://iokort.com/followmtrs/login).
 
 Limpieza incremental sobre V9 y centrado de la foto del cliente. Lee [AUDITORIA_V9_1_PULIDA.md](documentacion/AUDITORIA_V9_1_PULIDA.md). Conserva evidencias, entregas y estadísticas de los cuatro perfiles. Si V9 ya funciona, no necesitas ejecutar nuevas migraciones.
 
@@ -62,3 +62,7 @@ La consola solicita nombre y contraseña oculta. Ver instrucciones en el documen
 ## Estado de verificación
 
 La versión V9.3 se integró en main mediante [PR #58](https://github.com/iokort/Follow-Motors/pull/58) y [PR #64](https://github.com/iokort/Follow-Motors/pull/64). La [ejecución 172 de GitHub Actions](https://github.com/iokort/Follow-Motors/actions/runs/46655479469) del 1 de diciembre de 2026 aprobó las compilaciones .NET 10 y Angular/Ionic, pruebas de dominio y aplicación, 28 pruebas Node, verificación de arquitectura, instalación del esquema MySQL de 20 tablas, prueba transaccional y comprobación HTTP. La validación automatizada no sustituye las pruebas funcionales completas con datos y perfiles autorizados.
+
+## Cierre de la entrega académica
+
+Al 1 de diciembre de 2026 las 40 incidencias de Jira están en Finalizado, con disposiciones documentadas según implementación, alcance limitado o cierre administrativo. Sprint 0 cerrado en la fecha real de cierre. El [acceso web publicado](https://iokort.com/followmtrs/login) abre la pantalla de inicio de sesión. La comprobación pública no implica la aceptación funcional de las sesiones privadas. Los cuatro perfiles operativos son director, gerente, mecánico y cliente; la comunicación por WhatsApp se inicia manualmente desde la aplicación y no incluye envío automático. La versión se entrega como web adaptable, no como APK.
