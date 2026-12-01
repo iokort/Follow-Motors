@@ -1,0 +1,75 @@
+<main class="pagina"><header class="cabecera"><div><span class="etiqueta">ADMINISTRACIÓN DE CITAS · TALLER</span><h1>Agenda de Servicios y Reparaciones</h1><p>Programa y administra visitas. Las horas corresponden a San Juan del Río, México.</p></div><a class="btn" routerLink="/clientes">Clientes y cuentas</a></header>
+  <div class="resumen"><article><span>Programadas (intervalo)</span><strong>{{vm.pendientes()}}</strong></article><article><span>Confirmadas (intervalo)</span><strong>{{vm.confirmadas()}}</strong></article><article><span>Hoy (si está en intervalo)</span><strong>{{vm.citasHoy()}}</strong></article><article><span>Realizadas (intervalo)</span><strong>{{vm.realizadas()}}</strong></article></div>
+  @if(vm.exito()){<p class="aviso exito" role="status">{{vm.exito()}}</p>}
+  <div class="layout-agenda">
+    @if(vm.puedeCrear()||vm.reprogramando()){
+      <section class="panel"><span class="etiqueta">{{vm.reprogramando()?'MODIFICACIÓN':'NUEVO REGISTRO'}}</span><h2>{{vm.reprogramando()?'Reprogramar cita':'Nueva cita'}}</h2>
+      @if(vm.errorFormulario()){<p class="aviso error" role="alert">{{vm.errorFormulario()}}</p>}
+      <form (ngSubmit)="vm.guardar()" #form="ngForm"><fieldset [disabled]="vm.guardando()">
+        @if(vm.reprogramando();as c){<p class="nota">{{c.cliente}} · {{c.marca}} {{c.modelo}}. Reprogramar vuelve a estado PROGRAMADA.</p>}
+        @else{<div class="tabs"><button type="button" [class.activo]="vm.tipo()==='CFMOTO'" (click)="vm.cambiarTipo('CFMOTO')">CFMOTO registrada</button><button type="button" [class.activo]="vm.tipo()==='EXTERNA'" (click)="vm.cambiarTipo('EXTERNA')">Otra marca</button></div>
+          @if(vm.tipo()==='CFMOTO'){
+            <div class="autocompletar" (focusout)="vm.cerrarSiSale($event)">
+              <label for="buscar-moto">Buscar por VIN, cliente o modelo</label>
+              <input id="buscar-moto" type="search" name="buscar" autocomplete="off" role="combobox" aria-autocomplete="list"
+                [attr.aria-expanded]="vm.mostrarSugerencias()" [attr.aria-controls]="vm.mostrarSugerencias()?'sugerencias-moto':null"
+                [attr.aria-activedescendant]="vm.mostrarSugerencias()&&vm.indiceSugerencia()>=0?'sugerencia-'+vm.indiceSugerencia():null"
+                [ngModel]="vm.terminoMoto()" (ngModelChange)="vm.buscarMoto($event)" (focus)="vm.sugerenciasAbiertas.set(true)" (keydown)="vm.tecladoMoto($event)"
+                placeholder="Escribe un nombre, FM, VIN o modelo…">
+              @if(vm.mostrarSugerencias()){
+                <div class="sugerencias" id="sugerencias-moto" role="listbox" aria-label="Motocicletas coincidentes">
+                  @for(x of vm.opcionesMoto();track x.id;let i=$index){
+                    <button type="button" role="option" [id]="'sugerencia-'+i" [attr.aria-selected]="vm.indiceSugerencia()===i" [class.destacada]="vm.indiceSugerencia()===i" (click)="vm.seleccionar(x.id)">
+                      <strong>{{x.cliente}} · {{vm.numeroFM(x.numeroCliente)}}</strong>
+                      <span>{{x.modelo}} · {{x.vin}}</span><small>{{x.telefono||'Sin teléfono'}}</small>
+                    </button>
+                  }@empty{<p class="sin-coincidencias">No se encontraron coincidencias.</p>}
+                </div>
+              }
+            </div>
+            @if(vm.motoSeleccionada();as x){
+              <div class="moto-elegida"><span class="etiqueta">MOTOCICLETA SELECCIONADA</span><strong>{{x.cliente}} · {{vm.numeroFM(x.numeroCliente)}}</strong><span>{{x.modelo}} · {{x.vin}}</span><small>{{x.telefono||'Sin teléfono'}}</small><button type="button" (click)="vm.limpiarMoto()">Cambiar motocicleta</button></div>
+            }@else{<p class="ayuda-busqueda">Selecciona una coincidencia. Si no encuentras la CFMOTO, <a routerLink="/registro">regístrala primero.</a></p>}
+          }
+          @else{<div class="dos"><label>Marca<input required maxlength="100" name="marca" [(ngModel)]="vm.marca"></label><label>Modelo<input required maxlength="150" name="modelo" [(ngModel)]="vm.modelo"></label></div><label>Nombre de contacto<input required maxlength="150" name="contacto" [(ngModel)]="vm.contacto"></label><label>Teléfono<input required type="tel" maxlength="25" name="tel" [(ngModel)]="vm.telefono"></label><p class="nota">Solo se crea una cita de taller, sin cuenta de cliente ni expediente de garantía.</p>}
+        }
+        @if(!vm.reprogramando()){@if(vm.motoSeleccionada();as moto){<p class="nota">{{moto.etapaAgendada?'Ya tiene una cita de garantía abierta. Puedes agendar otros trabajos.':moto.proximaEtapa?'Siguiente etapa disponible: '+vm.nombreServicio(vm.tipoEtapa(moto.proximaEtapa)):'Sin etapa de garantía vigente pendiente. Puedes agendar otros trabajos.'}}</p>}}
+        <label>Tipo de servicio<select name="tipoServicio" required [(ngModel)]="vm.tipoServicio">
+          @for(t of vm.tiposDisponibles();track t.codigo){<option [value]="t.codigo">{{t.nombre}} · {{t.puntos}} {{t.puntos===1?'punto':'puntos'}}</option>}
+        </select></label>
+        <p class="nota carga-formulario">Carga estimada: <strong>{{vm.puntosServicio(vm.tipoServicio)}} {{vm.puntosServicio(vm.tipoServicio)===1?'punto':'puntos'}}</strong>. La duración se captura por separado.</p>
+        <div class="dos"><label>Fecha<input required type="date" name="fecha" [min]="vm.hoy" [(ngModel)]="vm.fecha"></label><label>Hora local<input required type="time" name="hora" [(ngModel)]="vm.hora"></label></div>
+        <label>Duración (minutos)<input required type="number" min="15" max="480" step="1" name="duracion" [(ngModel)]="vm.duracion"></label>
+        <label>Motivo de la cita<textarea required maxlength="400" name="motivo" [(ngModel)]="vm.motivo" placeholder="Describe el servicio, reparación o revisión…"></textarea></label><div class="acciones"><button class="primario" type="submit" [disabled]="form.invalid||vm.guardando()||(!vm.reprogramando()&&vm.tipo()==='CFMOTO'&&!vm.motoSeleccionada())">{{vm.guardando()?'Guardando…':vm.reprogramando()?'Guardar reprogramación':'Agendar cita'}}</button><button class="peligro" type="button" (click)="vm.limpiar()">{{vm.reprogramando()?'Cancelar edición':'Limpiar'}}</button></div><p class="nota">Agendar o confirmar no registra un servicio realizado ni modifica garantías.</p>
+      </fieldset></form></section>
+    }
+    <div class="columna-agenda">
+      <section class="panel calendario-panel" aria-label="Calendario del taller">
+        <div class="fila"><div><span class="etiqueta">PLANIFICACIÓN MENSUAL</span><h2>Calendario del taller</h2><p>Selecciona un día para revisar sus citas o usarlo en el formulario.</p></div></div>
+        <div class="controles-mes">
+          <button type="button" aria-label="Mes anterior" [disabled]="vm.guardando()" (click)="vm.moverMes(-1)">‹</button>
+          <input type="month" aria-label="Mes del calendario" min="1950-01" max="2100-12" [ngModel]="vm.mes()" (ngModelChange)="vm.cambiarMes($event)" [disabled]="vm.guardando()">
+          <button type="button" aria-label="Mes siguiente" [disabled]="vm.guardando()" (click)="vm.moverMes(1)">›</button>
+          <button type="button" [disabled]="vm.guardando()" (click)="vm.cambiarMes(vm.hoy.slice(0,7))">Hoy</button>
+        </div>
+        <div class="leyenda-carga"><span data-nivel="libre">0 · Libre</span><span data-nivel="tranquilo">1–3 · Tranquilo</span><span data-nivel="moderado">4–5 · Moderado</span><span data-nivel="saturado">6+ · Saturado</span></div>
+        @if(vm.cargandoMes()){<p role="status">Consultando carga mensual…</p>}
+        @else if(vm.errorMes()){<p class="aviso error" role="alert">No se pudo cargar el calendario: {{vm.errorMes()}}</p><button (click)="vm.cargarCalendario()">Reintentar</button>}
+        @else{
+          <div class="calendario-semana" aria-hidden="true"><span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span></div>
+          <div class="calendario-grid">
+            @for(h of vm.calendario().huecos;track h){<div aria-hidden="true"></div>}
+            @for(d of vm.calendario().dias;track d.fecha){
+              <button type="button" class="dia-calendario" [attr.data-nivel]="d.nivel" [class.seleccionado]="vm.diaSeleccionado()===d.fecha" [class.hoy]="vm.hoy===d.fecha" [attr.aria-pressed]="vm.diaSeleccionado()===d.fecha" [attr.aria-current]="vm.hoy===d.fecha?'date':null" [attr.aria-label]="d.fecha+': '+d.cantidad+' citas, '+d.puntos+' puntos, '+d.nivel" [disabled]="vm.guardando()" (click)="vm.elegirDia(d.fecha)">
+                <strong>{{d.numero}}</strong><span>{{d.puntos}} pts</span><small>{{d.cantidad}} {{d.cantidad===1?'cita':'citas'}}</small>
+              </button>
+            }
+          </div>
+        }
+        <p class="nota nota-calendario">Primer servicio: 1 punto · Segundo: 2 · Tercero: 3. Otras citas: 1. Las canceladas no suman; las realizadas conservan su carga histórica.</p>
+      </section>
+    <section class="panel lista"><div class="fila"><div><h2>Agenda del taller</h2><p>{{vm.diaSeleccionado()?'Citas del día: '+vm.diaSeleccionado():'Citas agrupadas por día y ordenadas por hora.'}}</p></div><button [disabled]="vm.cargando()||vm.guardando()" (click)="vm.actualizar()">Actualizar</button></div><form (ngSubmit)="vm.cargar()"><div class="dos"><label>Desde<input required type="date" name="desde" [ngModel]="vm.desde()" (ngModelChange)="vm.desde.set($event)"></label><label>Hasta<input required type="date" name="hasta" [ngModel]="vm.hasta()" (ngModelChange)="vm.hasta.set($event)"></label></div><div class="acciones"><button type="submit" [disabled]="vm.cargando()||vm.guardando()">Consultar intervalo</button><button type="button" [disabled]="vm.guardando()" (click)="vm.verMesCompleto()">Ver mes completo</button></div></form><div class="dos filtros-lista"><label>Estado<select [ngModel]="vm.filtro()" (ngModelChange)="vm.filtro.set($event)"><option value="">Todos</option><option>PROGRAMADA</option><option>CONFIRMADA</option><option>CANCELADA</option><option>REALIZADA</option></select></label><label>Buscar cita<input type="search" [ngModel]="vm.terminoAgenda()" (ngModelChange)="vm.terminoAgenda.set($event)" placeholder="Cliente, modelo o VIN"></label></div>
+      @if(vm.error()){<p class="aviso error" role="alert">{{vm.error()}}</p>}@if(vm.cargando()){<p>Consultando agenda…</p>}@else{@for(grupo of vm.grupos();track grupo.fecha){<div class="dia"><h3>{{grupo.fecha}} <small>{{grupo.citas.length}} cita(s)</small></h3>@for(c of grupo.citas;track c.id){<article class="cita"><div class="hora"><strong>{{vm.horarioLocal(c.inicioLocal)}}</strong><small>{{c.duracionMinutos}} min</small></div><div class="datos-cita"><div class="fila"><strong>{{c.cliente}}</strong><span class="estado" [attr.data-estado]="c.estado">{{c.estado}}</span></div><p>{{c.marca}} {{c.modelo}} · {{c.vin||'Unidad externa'}}</p><p class="tipo-cita"><strong>{{vm.nombreServicio(c.tipoServicio)}}</strong> · {{c.puntosCarga}} {{c.puntosCarga===1?'punto':'puntos'}}</p><p>{{c.motivo}} · {{c.telefono||'Sin teléfono'}}</p>@if(c.trabajo){<p class="nota">Trabajo: {{c.trabajo.estado==='PENDIENTE'?'Pendiente de validación':c.trabajo.estado==='APROBADO'?'Aprobado':'Devuelto al mecánico'}} · {{c.trabajo.mecanico}} @if(c.trabajo.entregadaUtc){ · Unidad entregada}@else if(c.trabajo.estado==='APROBADO'){ · Entrega pendiente}</p>}<div class="acciones">@if(vm.puedeCambiarCita(c)&&vm.puedeModificar()){@if(c.estado==='PROGRAMADA'){<button [disabled]="vm.guardando()||!!vm.reprogramando()" (click)="vm.cambiarEstado(c,'CONFIRMAR')">Confirmar</button>}<button [disabled]="vm.guardando()||!!vm.reprogramando()" (click)="vm.reprogramar(c)">Reprogramar</button><button class="peligro" [disabled]="vm.guardando()||!!vm.reprogramando()" (click)="vm.cambiarEstado(c,'CANCELAR')">Cancelar</button>}@if(c.estado==='CONFIRMADA'&&c.trabajo?.estado==='RECHAZADO'&&vm.puedeModificar()){<button class="peligro" [disabled]="vm.guardando()||!!vm.reprogramando()" (click)="vm.cambiarEstado(c,'CANCELAR')">Cancelar cita devuelta</button>}@if(vm.whatsapp(c);as url){<a class="btn whatsapp" [href]="url" target="_blank" rel="noopener noreferrer">WhatsApp</a>}</div></div></article>}</div>}@empty{<p class="nota">No hay citas en el intervalo seleccionado.</p>}}
+    </section>
+    </div>
+  </div></main>

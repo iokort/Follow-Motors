@@ -1,0 +1,47 @@
+<div class="aplicacion">
+  <header class="barra-movil">
+    <ion-button type="button" class="abrir" (click)="vm.alternarMenu()" aria-label="Mostrar u ocultar menu" [attr.aria-expanded]="vm.menuAbierto()">☰</ion-button>
+    <img src="/images/logoFollowMotors.png" alt="Follow Motors" />
+    <strong>Follow Motors</strong>
+  </header>
+
+  @if (vm.menuAbierto()) {
+    <button class="sombra-movil" type="button" aria-label="Cerrar menu" (click)="vm.cerrarMenu()"></button>
+  }
+
+  <aside class="menu" [class.abierto]="vm.menuAbierto()">
+    <div class="identidad">
+      <img src="/images/logoFollowMotors.png" alt="Follow Motors" />
+      <p>AGENDA Y CONTROL DE SERVICIOS</p>
+    </div>
+    <p class="etiqueta">NAVEGACION</p>
+    <nav aria-label="Navegacion principal">
+      @if (vm.muestraInicio()) {
+      <a routerLink="/inicio" routerLinkActive="activo" (click)="vm.cerrarMenu()">
+        <svg class="icono" aria-hidden="true"><use href="/icons/menu-icons.svg#inicio" /></svg> Inicio <span class="texto-menu">/ Dashboard</span>
+      </a>
+      }
+      @if (vm.tienePanelCliente()) {
+        <a routerLink="/cliente" (click)="vm.cerrarMenu()"><svg class="icono" aria-hidden="true"><use href="/icons/menu-icons.svg#moto" /></svg> Mis motocicletas</a>
+      }
+      @if(vm.tieneAcceso('GERENTE', ['clientes.editar', 'motocicletas.ver'])){<a routerLink="/clientes" routerLinkActive="activo" (click)="vm.cerrarMenu()"><svg class="icono" aria-hidden="true"><use href="/icons/menu-icons.svg#clientes" /></svg> Clientes y cuentas</a>}
+      @if (vm.tieneAcceso(null, ['clientes.registrar', 'motocicletas.registrar'])) {
+        <a routerLink="/registro" routerLinkActive="activo" (click)="vm.cerrarMenu()">
+          <svg class="icono" aria-hidden="true"><use href="/icons/menu-icons.svg#moto" /></svg> Registrar cliente / moto
+        </a>
+      }
+      @if(vm.tieneAcceso('GERENTE', ['agenda.ver'])){<a routerLink="/agenda" routerLinkActive="activo" (click)="vm.cerrarMenu()"><svg class="icono" aria-hidden="true"><use href="/icons/menu-icons.svg#agenda" /></svg> Agenda de Taller</a>}
+      @if(vm.tieneAcceso('GERENTE', ['trabajos.validar', 'trabajos.evaluar_atraso', 'trabajos.ver'])){<a routerLink="/validaciones" routerLinkActive="activo" (click)="vm.cerrarMenu()"><svg class="icono" aria-hidden="true"><use href="/icons/menu-icons.svg#servicio" /></svg> Validar trabajos</a>}
+      @if(vm.tieneAcceso('MECANICO', ['agenda.ver', 'trabajos.registrar', 'trabajos.ver'])){<a routerLink="/mecanico" routerLinkActive="activo" (click)="vm.cerrarMenu()"><svg class="icono" aria-hidden="true"><use href="/icons/menu-icons.svg#agenda" /></svg> Mi agenda de taller</a>}
+      @if(vm.tieneAcceso('MECANICO', ['agenda.ver', 'trabajos.registrar', 'trabajos.ver'])){<a routerLink="/mis-estadisticas" routerLinkActive="activo" (click)="vm.cerrarMenu()"><svg class="icono" aria-hidden="true"><use href="/icons/menu-icons.svg#inicio" /></svg> Mis estadísticas</a>}
+      @if(vm.tieneAcceso('GERENTE', ['reportes.ver'])){<a routerLink="/estadisticas" routerLinkActive="activo" (click)="vm.cerrarMenu()"><svg class="icono" aria-hidden="true"><use href="/icons/menu-icons.svg#inicio" /></svg> Estadísticas generales</a>}
+      @if(vm.tieneAcceso('DIRECTOR', ['reportes.ver'])){<a routerLink="/director" routerLinkActive="activo" (click)="vm.cerrarMenu()"><svg class="icono" aria-hidden="true"><use href="/icons/menu-icons.svg#inicio" /></svg> Panel del director</a>}
+    </nav>
+    <footer class="pie-menu">
+      @if (vm.sesion(); as usuario) { <span class="usuario">{{ usuario.nombre }}</span> }
+      <button type="button" (click)="vm.cerrarSesion()" [disabled]="vm.saliendo()">{{ vm.saliendo() ? 'Saliendo...' : 'Cerrar sesion' }}</button>
+      @if (vm.errorSalida()) { <p role="alert">{{ vm.errorSalida() }}</p> }
+    </footer>
+  </aside>
+  <main class="area-principal"><router-outlet /></main>
+</div>

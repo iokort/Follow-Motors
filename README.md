@@ -1,62 +1,62 @@
-# FollowMotors · Demostración funcional
+# Follow Motors — V9.2 Ionic y SOLID
 
-Proyecto académico con Angular y ASP.NET Core (.NET 10). Incluye el backend parcial por capas, interfaces, CQRS, MediatR, FluentValidation y JWT, acompañado por una interfaz Angular para los flujos implementados.
+Limpieza incremental sobre V9 y centrado de la foto del cliente. Lee [AUDITORIA_V9_1_PULIDA.md](documentacion/AUDITORIA_V9_1_PULIDA.md). Conserva evidencias, entregas y estadísticas de los cuatro perfiles. Si V9 ya funciona, no necesitas ejecutar nuevas migraciones.
 
-## Ejecución en Windows
+## Base existente (recomendado)
 
-Requisitos: **SDK de .NET 10**, **Node.js 22.12 o posterior**, npm y conexión a internet para descargar paquetes la primera vez. No requiere MySQL.
+1. Haz un respaldo de `follow_motors_v4_dev` en MySQL Workbench (Server → Data Export, Dump Structure and Data, Export to Self-Contained File).
+2. Ejecuta `database/sql/17_verificar_v8.sql` (solo diagnóstico). Si falta `citas.tipo_servicio`, ejecuta `database/sql/16_actualizar_v7_1.sql`. Añade `citas.tipo_servicio` si falta, sin eliminar citas ni modificar garantías. Las citas antiguas quedan como GENERAL (1 punto). Puedes clasificarlas al reprogramarlas, lo que vuelve la cita a PROGRAMADA.
+3. Ejecuta `database/sql/18_actualizar_v9.sql` después del respaldo. Añade columnas de evidencia y entrega, sin eliminar registros.
+4. Si faltaba alguna corrección anterior, consulta `15_verificar_v7.sql` y `14_actualizar_v6.sql`. No ejecutes `INSTALAR_TODO.sql` sobre la base existente. Si vas a crear una base nueva, el instalador actualizado ya contiene `tipo_servicio`; después puedes cargar el catálogo opcional `11_catalogo_fotos_opcional.sql`.
 
-1. Descomprimir el ZIP completo en una carpeta local.
-2. Ejecutar **`iniciar.bat`** desde la carpeta raíz.
-3. El script comprueba .NET y Node/npm, instala dependencias Angular si faltan, abre la API en `http://127.0.0.1:5148` y Angular en `http://localhost:4200`.
-4. En la pantalla de acceso, elegir una cuenta ficticia y pulsar «Entrar al sistema».
-5. Para lanzar una prueba secuencial de los casos de uso, ejecutar **`probar-flujos.bat`** con la API encendida.
+## Ejecutar en Windows
 
-Cerrar la ventana de API detiene el servidor; los registros ficticios se reinician al iniciarlo de nuevo. Los cambios durante una misma ejecución sí se conservan.
+Requisitos: SDK .NET 10, Node.js 22.16 o posterior (24 recomendado), MySQL 8.x. Se mantienen versiones de dependencias y cookie de sesión de la base V5 Pulida. No se incluyen contraseñas ni archivos de configuración con secretos.
 
-## Modo de datos en memoria
+En PowerShell, desde la carpeta raíz:
 
-Toda la información inicial ficticia y las implementaciones temporales de los repositorios están en:
+```powershell
+# Si ya tenías user-secrets, comprueba la configuración sin compartir tu contraseña.
+dotnet restore .\backend\src\FollowMotors.Api\FollowMotors.Api.csproj
+dotnet build .\backend\src\FollowMotors.Api\FollowMotors.Api.csproj
+dotnet run --project .\backend\src\FollowMotors.Api\FollowMotors.Api.csproj --launch-profile http
+```
 
-`Backend/Infrastructure/Demo/DemoDatosEnMemoria.cs`
+Si falta la conexión, configúrala localmente sustituyendo los valores de ejemplo por tus datos (no envíes las credenciales a terceros):
 
-Los demás archivos C# conservan sus responsabilidades; Angular se conecta a los endpoints reales y no contiene una base de datos simulada propia. La estructura sigue organizada en **Domain**, **Application**, **Infrastructure** y **Presentation**. Cuando se active MySQL posteriormente, las implementaciones existentes están en `Backend/Infrastructure/Repositories`, y `Backend/Infrastructure/DependencyInjectionInfrastructure.cs` mantiene su registro.
+```powershell
+dotnet user-secrets set "ConnectionStrings:FollowMotors" "Server=localhost;Port=3306;Database=follow_motors_v4_dev;User ID=TU_USUARIO;Password=TU_CONTRASENA;" --project .\backend\src\FollowMotors.Api\FollowMotors.Api.csproj
+```
 
-`Backend/Presentation/appsettings.Development.json` activa `Demo:Activado`. `Backend/Presentation/Main.cs` utiliza la memoria **solo en el entorno Development**. En un entorno no demo, la API seguirá necesitando `ConnectionStrings:MySql`, configuración de JWT y las variables de inicialización gerencial correspondientes.
+Segunda terminal (la primera instalación actualiza package-lock.json con Ionic; después se puede usar npm ci):
 
-### Accesos ficticios
+```powershell
+cd frontend
+npm install
+npm test
+npm run build
+npm start
+```
 
-Las cuatro cuentas se muestran automáticamente en Angular al consultar `GET /api/demo/accesos` (disponible exclusivamente en modo demo). Incluyen gerente, asesor, mecánico y cliente. Las contraseñas ficticias residen en el archivo de datos C# y se almacenan en memoria como hashes PBKDF2, no en texto claro durante la autenticación.
+Entra a `http://localhost:4200/login` con tu cuenta de gerente existente. El gerente con permisos entra directamente a **Clientes y cuentas** (`/clientes`). En el menú lateral abre **Agenda de Taller** (`/agenda`). El panel privado conserva `/cliente`. El gerente puede crear una cuenta de mecánico y aprobar trabajos desde `/validaciones`; el mecánico entra a `/mecanico`.
 
-**Nunca utilices estas cuentas para producción ni actives los endpoints demo con información real.** El JWT se firma con una clave aleatoria nueva cada vez que se inicia el servidor.
+Pruebas adicionales (requieren SDK .NET y Python respectivamente):
 
-## Flujos que se pueden demostrar
+```powershell
+dotnet run --project .\backend\tests\FollowMotors.UnitTests\FollowMotors.UnitTests.csproj
+python .\scripts\verificar_arquitectura.py
+```
 
-| Acción | Endpoint | Restricción |
-| --- | --- | --- |
-| Inicio de sesión | `POST /api/autenticacion/iniciar-sesion` | Cuenta activa |
-| Perfil del gerente | `GET /api/gerencia/mi-perfil` | GERENTE |
-| Crear cliente presencial | `POST /api/clientes` | GERENTE, EMPLEADO |
-| Desactivar cliente | `DELETE /api/clientes/{id}` | GERENTE |
-| Registrar personal | `POST /api/personal` | GERENTE |
-| Listar personal | `GET /api/personal` | GERENTE |
-| Registrar motocicleta | `POST /api/motocicletas` | GERENTE, EMPLEADO |
-| Ver motocicletas propias | `GET /api/motocicletas/mis-motocicletas` | CLIENTE |
-| Ver expediente propio | `GET /api/clientes/mi-expediente` | CLIENTE |
-| Recibir motocicleta | `POST /api/atenciones` | GERENTE, EMPLEADO |
-| Registrar diagnóstico | `POST /api/atenciones/{id}/diagnostico` | Gerente o mecánico asignado |
-| Cobrar revisión | `POST /api/atenciones/{id}/cobro` | GERENTE, EMPLEADO |
-| Consultar atención | `GET /api/atenciones/{id}` | Rol o propiedad autorizada |
-| Consultar auditoría | `GET /api/auditoria` | GERENTE |
+## Reportes y director
 
-El endpoint temporal `GET /api/demo/catalogos` ayuda a llenar los formularios con IDs reales de la demostración. Se usa el mismo backend para mostrar cambios tras cada operación.
+El mecánico tiene `/mis-estadisticas`, el gerente `/estadisticas`, y el director `/director`. Para crear el primer director localmente:
 
-En Angular, al realizar una operación, el panel inferior «Recorrido del caso de uso» muestra los archivos que intervienen. Es una guía de lectura de código, no una traza automática instrumentada.
+```powershell
+dotnet run --project .\backend\src\FollowMotors.Api\FollowMotors.Api.csproj --launch-profile http -- --crear-director director@followmotors.local
+```
 
-## Pendiente de esta entrega
+La consola solicita nombre y contraseña oculta. Ver instrucciones en el documento V9.
 
-**No se implementaron los módulos de presupuestos, anticipos, garantías, reparación, refacciones, citas ni cancelaciones.** Sus archivos originales permanecen como base documental donde existían; no se agregaron flujos ficticios para simular su cumplimiento.
+## Estado de verificación
 
-## Comprobación de la entrega
-
-El ZIP incluye el código fuente C# y Angular y los scripts de inicio y pruebas. La estructura del proyecto, las rutas, el JSON y las referencias estáticas se revisaron. **No se afirma compilación ni ejecución real de extremo a extremo sin ejecutar `dotnet` y `npm` en el equipo de destino.** `probar-flujos.bat` está incluido para verificar los endpoints una vez iniciado el sistema.
+28 pruebas Node aprobadas y comprobación estática de arquitectura aprobada. Ionic está integrado en el código fuente; la resolución de paquetes y actualización del lock requieren npm install con acceso al registro. No se compiló .NET ni Angular ni se ejecutó MySQL en el entorno de revisión. El caché de npm no contiene todas las dependencias. Ejecuta las pruebas locales detalladas en la auditoría antes de usar datos reales.

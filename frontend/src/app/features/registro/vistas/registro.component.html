@@ -1,0 +1,247 @@
+<div class="pagina-registro">
+  <main class="contenido">
+    <header class="cabecera">
+      <div>
+        <span class="etiqueta">ALTA DE CLIENTE Y MOTOCICLETA</span>
+        <h1>Registrar cliente / moto</h1>
+        <p>Registra clientes nuevos o agrega otra moto a un cliente existente. El seguimiento se calcula únicamente por tiempo.</p>
+      </div>
+      <a routerLink="/inicio" class="volver">Volver al panel</a>
+    </header>
+
+    <section class="tarjeta flujo">
+      <h2>Flujo recomendado</h2>
+      <div class="pasos">
+        <div><strong>1</strong><span>Busca o registra al cliente.</span></div>
+        <div><strong>2</strong><span>Captura fecha de compra y VIN/NIV.</span></div>
+        <div><strong>3</strong><span>Elige familia, modelo y color.</span></div>
+        <div><strong>4</strong><span>Revisa el plan y las fechas.</span></div>
+        <div><strong>5</strong><span>Comprueba la foto y guarda.</span></div>
+      </div>
+    </section>
+
+    @if (vm.error()) { <div class="mensaje error" role="alert">{{ vm.error() }}</div> }
+    @if (vm.exito()) { <div class="mensaje exito" role="status">{{ vm.exito() }}</div> }
+    @if (!vm.cargando() && (!vm.catalogo().modelos.length || !vm.catalogo().planes.length)) {
+      <div class="mensaje aviso">Puedes explorar las 24 referencias CFMOTO y sus fotografias, pero para guardar deben existir modelos, variantes y un plan activos en MySQL. Revisa <code>database/sql/11_catalogo_fotos_opcional.sql</code> y la guia del proyecto.</div>
+    }
+
+    <div class="layout-registro">
+      <form id="formRegistroMoto" class="tarjeta formulario" (ngSubmit)="vm.guardar()" autocomplete="off">
+        <section class="bloque">
+          <h2>Datos del cliente</h2>
+          <p>Un cliente nuevo siempre se registra con su primera motocicleta. Un cliente existente puede tener varias.</p>
+          <div class="selector-modo" role="group" aria-label="Tipo de cliente">
+            <button type="button" [disabled]="vm.activando() || vm.guardando() || vm.buscando()" [class.activo]="vm.modo() === 'nuevo'" (click)="vm.cambiarModo('nuevo')">Cliente nuevo</button>
+            <button type="button" [disabled]="vm.activando() || vm.guardando() || vm.buscando()" [class.activo]="vm.modo() === 'existente'" (click)="vm.cambiarModo('existente')">Cliente existente</button>
+          </div>
+
+          @if (vm.modo() === 'nuevo') {
+            <div class="dos-columnas">
+              <label>Nombre(s)<input type="text" [value]="vm.nombre()" (input)="vm.nombre.set($any($event.target).value)" maxlength="90" required /></label>
+              <label>Apellidos<input type="text" [value]="vm.apellidos()" (input)="vm.apellidos.set($any($event.target).value)" maxlength="90" required /></label>
+              <label>Telefono<input type="tel" [value]="vm.telefono()" (input)="vm.telefono.set($any($event.target).value)" placeholder="4421234567" maxlength="25" required /></label>
+              <label>Correo de contacto<input type="email" [value]="vm.correo()" (input)="vm.correo.set($any($event.target).value)" placeholder="cliente@correo.com" maxlength="254" required /></label>
+            </div>
+            <p class="aclaracion">Se generara un numero FM-0001, FM-0002, etc. No se puede guardar un cliente sin motocicleta.</p>
+            @if (vm.puedeCrearCuenta()) {
+              <div class="opcion-cuenta">
+                <label class="check"><input type="checkbox" [checked]="vm.crearCuenta()" (change)="vm.crearCuenta.set($any($event.target).checked)" /> Crear cuenta de acceso al panel del cliente</label>
+                @if (vm.crearCuenta()) {
+                  <p>El cliente podrá iniciar sesión con su correo y la contraseña privada que elija. Si aún no desea acceder al portal, desmarca esta opción. La contraseña se almacena como hash.</p>
+                  <div class="dos-columnas">
+                    <label>Contraseña inicial<input type="password" [value]="vm.contrasena()" (input)="vm.contrasena.set($any($event.target).value)" autocomplete="new-password" minlength="12" maxlength="128" required /></label>
+                    <label>Confirmar contraseña<input type="password" [value]="vm.confirmacion()" (input)="vm.confirmacion.set($any($event.target).value)" autocomplete="new-password" minlength="12" maxlength="128" required /></label>
+                  </div>
+                }
+              </div>
+            }
+          } @else {
+            <div class="busqueda">
+              <label>Correo o numero de cliente (FM-0001)
+                <input type="search" [value]="vm.termino()" (input)="vm.termino.set($any($event.target).value)" placeholder="cliente@correo.com o FM-0001" />
+              </label>
+              <button type="button" (click)="vm.buscar()" [disabled]="vm.buscando() || vm.activando() || vm.guardando()">{{ vm.buscando() ? 'Buscando...' : 'Buscar cliente' }}</button>
+            </div>
+            @if (!vm.buscando() && vm.clientes().length === 0) {
+              <p class="aclaracion">{{ vm.busquedaRealizada() ? 'No se encontro un cliente con ese correo o numero. Cambia a Cliente nuevo para registrarlo con su moto.' : 'Busca y selecciona una ficha existente. Distintos clientes pueden compartir correo.' }}</p>
+            }
+            @if (vm.clientes().length > 0) {
+              <div class="resultados" role="list" aria-label="Clientes encontrados">
+                @for (cliente of vm.clientes(); track cliente.id) {
+                  <button type="button" role="listitem" [disabled]="vm.activando() || vm.guardando()" [class.seleccionado]="vm.seleccionado()?.id === cliente.id" (click)="vm.seleccionarCliente(cliente)">
+                    <strong>FM-{{ vm.numeroVisible(cliente.numeroCliente) }} · {{ cliente.nombre }}</strong>
+                    <span>{{ cliente.correo || 'Sin correo' }} · {{ cliente.totalMotos }} moto(s) · {{ cliente.tieneCuenta ? 'Cuenta vinculada' : 'Sin acceso al portal' }}</span>
+                  </button>
+                }
+              </div>
+            }
+            @if (vm.seleccionado(); as cliente) {
+              <div class="cliente-activo">Cliente seleccionado: <strong>{{ cliente.nombre }}</strong>. La nueva motocicleta se asociará a su ficha FM-{{ vm.numeroVisible(cliente.numeroCliente) }}.</div>
+              @if (cliente.tieneCuenta) {
+                <div class="aclaracion">Cuenta de acceso vinculada. No se modificará su contraseña.</div>
+              } @else if (vm.puedeCrearCuenta()) {
+                <div class="opcion-cuenta">
+                  <h3>Habilitar acceso al portal</h3>
+                  <p>Esta ficha no tiene cuenta. Puedes crearla sin registrar una motocicleta adicional. Confirma que el correo pertenece al cliente.</p>
+                  <label>Correo de acceso<input type="email" [value]="vm.correoAcceso()" (input)="vm.correoAcceso.set($any($event.target).value)" (keydown.enter)="$event.preventDefault()" [disabled]="vm.activando()" maxlength="254" autocomplete="off" /></label>
+                  <div class="dos-columnas campos-cuenta">
+                    <label>Contraseña privada<input type="password" [value]="vm.claveAcceso()" (input)="vm.claveAcceso.set($any($event.target).value)" (keydown.enter)="$event.preventDefault()" [disabled]="vm.activando()" maxlength="128" autocomplete="new-password" /></label>
+                    <label>Confirmar contraseña<input type="password" [value]="vm.confirmarAcceso()" (input)="vm.confirmarAcceso.set($any($event.target).value)" (keydown.enter)="$event.preventDefault()" [disabled]="vm.activando()" maxlength="128" autocomplete="new-password" /></label>
+                  </div>
+                  <button class="activar-cuenta" type="button" (click)="vm.activarCuenta()" [disabled]="vm.activando() || vm.guardando()">{{ vm.activando() ? 'Habilitando…' : 'Habilitar cuenta' }}</button>
+                </div>
+              }
+              @if (vm.mensajeCuenta()) { <div class="mensaje exito" role="status">{{ vm.mensajeCuenta() }}</div> }
+            }
+          }
+        </section>
+
+        <section class="bloque separador">
+          <h2>Datos de la motocicleta CFMOTO</h2>
+          <p>El VIN es unico. Solo se pueden registrar modelos y variantes activos del catalogo MySQL.</p>
+          <div class="dos-columnas">
+            <label>Fecha de compra<input type="date" [value]="vm.fechaCompra()" (change)="vm.fechaCompra.set($any($event.target).value)" required /></label>
+            <label>Numero de serie / VIN / NIV<input type="text" [value]="vm.vin()" (input)="vm.vin.set($any($event.target).value.toUpperCase())" maxlength="32" placeholder="Ej. LCEPEWL1XP6001234" required /></label>
+            <label>Marca / tipo de unidad<input type="text" value="CFMOTO · MOTO" disabled /></label>
+            <label>Procedencia de la moto
+              <select [value]="vm.origen()" (change)="vm.origen.set($any($event.target).value)">
+                <option value="PRINCIPAL">Agencia CFMOTO SJR (San Juan del Rio)</option>
+                <option value="OTRA_AGENCIA">Otra agencia CFMOTO</option>
+              </select>
+            </label>
+            @if (vm.origen() === 'OTRA_AGENCIA') {
+              <label>Nombre de la otra agencia<input type="text" [value]="vm.agencia()" (input)="vm.agencia.set($any($event.target).value)" maxlength="150" required /></label>
+            }
+          </div>
+          <div class="selector-visual">
+            <h3>Seleccionar modelo CFMOTO</h3>
+            <p>Primero elige la familia. Despues selecciona un modelo mediante la lista o una miniatura y finalmente el color que corresponde a la moto.</p>
+            <div class="dos-columnas">
+              <label>Familia de motocicletas
+                <select [value]="vm.familiaSeleccionada()" (change)="vm.seleccionarFamilia($any($event.target).value)">
+                  <option value="">Selecciona una familia</option>
+                  @for (familia of vm.familias; track familia.nombre) {
+                    <option [value]="familia.nombre">{{ familia.nombre }}</option>
+                  }
+                </select>
+              </label>
+              <label>Modelo CFMOTO
+                <select [value]="vm.codigoModeloSeleccionado()" (change)="vm.seleccionarModeloPorCodigo($any($event.target).value)" [disabled]="!vm.familiaSeleccionada()">
+                  <option value="">Selecciona un modelo</option>
+                  @for (modelo of vm.modelosVisuales(); track modelo.codigo) {
+                    <option [value]="modelo.codigo">{{ modelo.nombre }}{{ modelo.disponible ? '' : ' (no activo en MySQL)' }}</option>
+                  }
+                </select>
+              </label>
+            </div>
+            @if (vm.familiaSeleccionada()) {
+              <h3>Modelos de {{ vm.familiaSeleccionada() }}</h3>
+              <div class="modelos-grid" aria-label="Seleccionar modelo mediante miniaturas">
+                @for (modelo of vm.modelosVisuales(); track modelo.codigo) {
+                  <button type="button" (click)="vm.seleccionarModeloPorCodigo(modelo.codigo)"
+                    [class.seleccionado]="vm.codigoModeloSeleccionado() === modelo.codigo"
+                    [attr.aria-pressed]="vm.codigoModeloSeleccionado() === modelo.codigo">
+                    <img [src]="modelo.foto || '/images/logoFollowMotors.png'" [alt]="modelo.nombre" loading="lazy" />
+                    <span>{{ modelo.nombre }}</span>
+                    @if (!modelo.disponible) { <small class="no-activo">Pendiente en MySQL</small> }
+                  </button>
+                }
+              </div>
+            }
+            @if (vm.codigoModeloSeleccionado()) {
+              <p class="aclaracion">Selecciona el color correspondiente en el panel Fotos del modelo.</p>
+            }
+          </div>
+        </section>
+
+        <section class="bloque separador">
+          <h2>Estado actual y seguimiento por tiempo</h2>
+          <p>Las fechas se calculan desde la compra. El historial solo reflejará servicios que hayan sido registrados y aprobados.</p>
+          <label><input type="checkbox" [checked]="vm.soloTaller()" (change)="vm.soloTaller.set($any($event.target).checked)" /> Solo taller (sin expediente de garantía)</label>
+          <label>Plan de mantenimiento vigente
+            <select [value]="vm.planId() ?? ''" (change)="vm.planId.set(+$any($event.target).value)" required>
+              <option value="">Selecciona un plan</option>
+              @for (plan of vm.catalogo().planes; track plan.id) {
+                <option [value]="plan.id">{{ plan.nombre }}</option>
+              }
+            </select>
+          </label>
+          <div class="vencimientos">
+            <strong>Estado inicial: {{ vm.soloTaller() ? 'SIN REGISTRO DE GARANTÍA' : (vm.origen() === 'PRINCIPAL' ? 'VIGENTE (inicial, sujeto a revision)' : 'PENDIENTE DE REVISION') }}</strong>
+            @for (etapa of (vm.soloTaller() ? [] : vm.vencimientos()); track etapa.numeroEtapa) {
+              <div><span>{{ etapa.nombre }} — {{ etapa.mesesDesdeCompra }} meses</span><b>{{ etapa.fecha }}</b></div>
+            }
+            <small>El kilometraje es informativo. Los servicios previos no se marcan como realizados desde este registro.</small>
+          </div>
+        </section>
+
+      </form>
+
+      <aside class="tarjeta panel-fotos">
+        <h2>Fotos del modelo</h2>
+        <p>Al elegir un modelo se muestran únicamente sus fotografías. Selecciona la que corresponde a la motocicleta.</p>
+        <div class="vista-previa">
+          <img [src]="vm.fotoActiva() || '/images/logoFollowMotors.png'" [alt]="vm.modeloSeleccionadoNombre() || 'Logo Follow Motors'" />
+          <span>{{ vm.modeloSeleccionadoNombre() || 'Elige una familia y un modelo para previsualizarlo' }}</span>
+        </div>
+        @if (vm.modeloSeleccionadoNombre()) {
+          <div class="detalle-foto">
+            <strong>{{ vm.modeloSeleccionadoNombre() }}</strong>
+            @if (vm.varianteActiva(); as variante) {
+              <span>Color: {{ variante.nombre }}</span>
+            } @else {
+              <span>{{ vm.modelo()?.variantes?.length ? 'Selecciona el color correspondiente a la moto antes de guardar.' : 'Sin variantes cargadas en el catalogo.' }}</span>
+            }
+          </div>
+        }
+            @if (vm.codigoModeloSeleccionado()) {
+              @if (!vm.modelo()) {
+                <p class="mensaje aviso modelo-aviso">Modelo disponible como referencia visual. Para registrarlo, primero debes activarlo en el catalogo MySQL.</p>
+              }
+              <h3>Selecciona el color o variante de {{ vm.modeloSeleccionadoNombre() }}</h3>
+              @if (vm.fotosDelModelo().length) {
+                <div class="fotos-grid" aria-label="Fotografias y variantes">
+                  @for (foto of vm.fotosDelModelo(); track foto.url) {
+                    <button type="button" (click)="vm.seleccionarFoto(foto.url, foto.codigoVariante)"
+                      [class.seleccionado]="vm.fotoSeleccionada() === foto.url"
+                      [attr.aria-pressed]="vm.fotoSeleccionada() === foto.url">
+                      <img [src]="foto.url" [alt]="foto.color" loading="lazy" />
+                      <span>{{ foto.color }}</span>
+                      @if (vm.modelo() && !vm.fotoRegistrable(foto.codigoVariante)) {
+                        <small class="no-activo">Color sin catalogar</small>
+                      }
+                    </button>
+                  }
+                </div>
+              } @else {
+                <p class="aclaracion">Este modelo no tiene fotografias en el ZIP original. Se mostraran las variantes activas del catalogo, si existen.</p>
+              }
+              @if (vm.variantesSinFotografia().length) {
+                <div class="variantes-sin-foto" aria-label="Variantes sin fotografia">
+                  @for (variante of vm.variantesSinFotografia(); track variante.id) {
+                    <button type="button" [class.seleccionado]="vm.varianteId() === variante.id" (click)="vm.seleccionarVariante(variante.id)">{{ variante.nombre }}</button>
+                  }
+                </div>
+              }
+              @if (vm.varianteActiva(); as variante) {
+                <p class="seleccion-confirmada">Variante seleccionada: <strong>{{ variante.nombre }}</strong></p>
+              } @else if (vm.modelo()?.variantes?.length) {
+                <p class="ayuda-variantes">Debes elegir un color que este activo en MySQL para poder guardar.</p>
+              }
+            }
+        <div class="proximamente"><strong>PROXIMAMENTE</strong><p>ATV, SSV, UTV y cuatrimotos. No se registran en este modulo.</p></div>
+      </aside>
+    </div>
+    <section class="tarjeta pie-registro" aria-label="Guardar registro">
+      <div><h2>Confirmar registro</h2><p>Verifica los datos del cliente, la motocicleta y su variante antes de guardar.</p></div>
+        <div class="acciones">
+          <button class="guardar" type="submit" form="formRegistroMoto" [disabled]="vm.guardando() || vm.activando() || vm.cargando() || !vm.listo()" [attr.aria-busy]="vm.guardando()">{{ vm.guardando() ? 'Guardando...' : vm.modo() === 'existente' ? 'Asignar nueva motocicleta' : 'Guardar cliente y moto' }}</button>
+          <button class="limpiar" type="button" (click)="vm.limpiar()" [disabled]="vm.guardando() || vm.activando()">Limpiar</button>
+        </div>
+        @if (!vm.listo() && !vm.guardando() && !vm.cargando()) {
+          <p class="ayuda-guardar" aria-live="polite">Para guardar: {{ vm.motivoBloqueo() }}</p>
+        }
+    </section>
+  </main>
+</div>
