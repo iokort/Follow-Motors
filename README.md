@@ -1,68 +1,120 @@
-# Follow Motors — V9.3 Ionic y SOLID
+# Follow Motors
 
-**Entrega final:** [Documentación técnica, estrategia de ramas y cronología del proyecto](documentacion/ENTREGA_FINAL.md) · [Seguimiento en Jira (SCRUM-35)](https://iokort.atlassian.net/browse/SCRUM-35) · [Sitio web](https://iokort.com/followmtrs/login).
+Proyecto integrador de la Universidad Tecnológica de San Juan del Río (UTSJR).
 
-Limpieza incremental sobre V9 y centrado de la foto del cliente. Lee [AUDITORIA_V9_1_PULIDA.md](documentacion/AUDITORIA_V9_1_PULIDA.md). Conserva evidencias, entregas y estadísticas de los cuatro perfiles. Si V9 ya funciona, no necesitas ejecutar nuevas migraciones.
+Follow Motors es una aplicación web para administrar los servicios de un taller de motocicletas. El objetivo del proyecto es llevar un control de las citas, los clientes, las motocicletas y los trabajos realizados, además de permitir que el cliente consulte el avance de su servicio sin tener que acudir al taller.
 
-## Base existente (recomendado)
+[Acceder a Follow Motors](https://iokort.com/followmtrs/login) | [Tablero de Jira](https://iokort.atlassian.net/jira/software/projects/SCRUM/boards/1)
 
-1. Haz un respaldo de `follow_motors_v4_dev` en MySQL Workbench (Server → Data Export, Dump Structure and Data, Export to Self-Contained File).
-2. Ejecuta `database/sql/17_verificar_v8.sql` (solo diagnóstico). Si falta `citas.tipo_servicio`, ejecuta `database/sql/16_actualizar_v7_1.sql`. Añade `citas.tipo_servicio` si falta, sin eliminar citas ni modificar garantías. Las citas antiguas quedan como GENERAL (1 punto). Puedes clasificarlas al reprogramarlas, lo que vuelve la cita a PROGRAMADA.
-3. Ejecuta `database/sql/18_actualizar_v9.sql` después del respaldo. Añade columnas de evidencia y entrega, sin eliminar registros.
-4. Si faltaba alguna corrección anterior, consulta `15_verificar_v7.sql` y `14_actualizar_v6.sql`. No ejecutes `INSTALAR_TODO.sql` sobre la base existente. Si vas a crear una base nueva, el instalador actualizado ya contiene `tipo_servicio`; después puedes cargar el catálogo opcional `11_catalogo_fotos_opcional.sql`.
+## Funcionamiento del sistema
 
-## Ejecutar en Windows
+El gerente registra al cliente y su motocicleta, crea su cuenta y administra la agenda del taller. Una vez que la motocicleta ingresa a servicio, el personal puede dar seguimiento al trabajo, registrar evidencias y controlar su entrega. El cliente puede consultar su expediente desde su teléfono.
 
-Requisitos: SDK .NET 10, Node.js 22.16 o posterior (24 recomendado), MySQL 8.x. Se mantienen versiones de dependencias y cookie de sesión de la base V5 Pulida. No se incluyen contraseñas ni archivos de configuración con secretos.
+| Perfil | Funciones |
+| --- | --- |
+| Director | Supervisión del taller, reportes y estadísticas generales. |
+| Gerente | Registro de clientes y motocicletas, administración de cuentas, citas, validación de trabajos y estadísticas. |
+| Mecánico | Consulta de trabajos asignados, registro de avances, evidencias, entregas y estadísticas propias. |
+| Cliente | Consulta de su expediente, motocicletas y seguimiento de servicios. |
 
-En PowerShell, desde la carpeta raíz:
+El sistema está enfocado en los servicios de taller, no en la venta de motocicletas. Las cuentas de clientes se generan desde el panel del gerente. La comunicación por WhatsApp se realiza mediante mensajes editables que el personal envía manualmente.
 
-```powershell
-# Si ya tenías user-secrets, comprueba la configuración sin compartir tu contraseña.
-dotnet restore .\backend\src\FollowMotors.Api\FollowMotors.Api.csproj
-dotnet build .\backend\src\FollowMotors.Api\FollowMotors.Api.csproj
-dotnet run --project .\backend\src\FollowMotors.Api\FollowMotors.Api.csproj --launch-profile http
+## Tecnologías
+
+- C# y ASP.NET Core con .NET 10 para la API.
+- Angular, Ionic y TypeScript para la interfaz web adaptable a dispositivos móviles.
+- MySQL para el almacenamiento de información.
+- MediatR para la comunicación entre las solicitudes de la API y sus handlers.
+- GitHub para el control de versiones y Jira para la administración del proyecto.
+
+## Arquitectura del proyecto
+
+El backend está dividido en cuatro capas:
+
+| Capa | Responsabilidad |
+| --- | --- |
+| API | Controllers, endpoints y recepción de solicitudes HTTP. |
+| Application | Casos de uso, comandos, consultas, handlers y validadores. |
+| Domain | Entidades, reglas de negocio y contratos del dominio. |
+| Infrastructure | Repositorios, conexión a MySQL y transacciones. |
+
+Utilizamos CQRS para separar las operaciones de consulta de las operaciones que modifican información. Los controllers reciben las solicitudes y las envían mediante MediatR; los handlers ejecutan los casos de uso y utilizan las interfaces de los repositorios para acceder a los datos.
+
+Aplicamos los principios SOLID mediante la separación de responsabilidades y la inyección de dependencias. De esta forma, los casos de uso no dependen directamente de la implementación de MySQL.
+
+En el frontend utilizamos MVVM para separar las vistas, el estado de la interfaz y la comunicación con la API. Los servicios de Angular realizan las solicitudes HTTP.
+
+## Estructura del repositorio
+
+```text
+backend/          API, Application, Domain, Infrastructure y pruebas
+frontend/         Aplicación Angular e Ionic
+database/         Esquema y scripts SQL
+documentacion/    Documentación técnica y del proyecto
+scripts/          Herramientas de verificación
+.github/          Flujos de integración continua
 ```
 
-Si falta la conexión, configúrala localmente sustituyendo los valores de ejemplo por tus datos (no envíes las credenciales a terceros):
+## Instalación y ejecución
+
+Requisitos: .NET SDK 10, Node.js 22.16 o superior y MySQL 8.
+
+### Base de datos
+
+Para una instalación nueva, ejecutar [INSTALAR_TODO.sql](database/sql/INSTALAR_TODO.sql) en MySQL Workbench. El esquema contiene 20 tablas.
+
+Si ya existe una base de datos del proyecto, realizar un respaldo y consultar las instrucciones de actualización en la [documentación técnica](documentacion/AUDITORIA_V9_1_PULIDA.md). No ejecutar el instalador completo sobre una base existente.
+
+### Backend
+
+Desde la raíz del repositorio, configurar la conexión con los datos locales de MySQL:
 
 ```powershell
-dotnet user-secrets set "ConnectionStrings:FollowMotors" "Server=localhost;Port=3306;Database=follow_motors_v4_dev;User ID=TU_USUARIO;Password=TU_CONTRASENA;" --project .\backend\src\FollowMotors.Api\FollowMotors.Api.csproj
+dotnet user-secrets set "ConnectionStrings:FollowMotors" "Server=localhost;Port=3306;Database=follow_motors_v4_dev;User ID=TU_USUARIO;Password=TU_CONTRASENA;" --project backend/src/FollowMotors.Api/FollowMotors.Api.csproj
+dotnet restore backend/src/FollowMotors.Api/FollowMotors.Api.csproj
+dotnet run --project backend/src/FollowMotors.Api/FollowMotors.Api.csproj --launch-profile http
 ```
 
-Segunda terminal (la primera instalación actualiza package-lock.json con Ionic; después se puede usar npm ci):
+### Frontend
+
+En otra terminal:
 
 ```powershell
 cd frontend
 npm install
-npm test
-npm run build
 npm start
 ```
 
-Entra a `http://localhost:4200/login` con tu cuenta de gerente existente. El gerente con permisos entra directamente a **Clientes y cuentas** (`/clientes`). En el menú lateral abre **Agenda de Taller** (`/agenda`). El panel privado conserva `/cliente`. El gerente puede crear una cuenta de mecánico y aprobar trabajos desde `/validaciones`; el mecánico entra a `/mecanico`.
+Abrir http://localhost:4200/login e iniciar sesión con una cuenta registrada.
 
-Pruebas adicionales (requieren SDK .NET y Python respectivamente):
-
-```powershell
-dotnet run --project .\backend\tests\FollowMotors.UnitTests\FollowMotors.UnitTests.csproj
-python .\scripts\verificar_arquitectura.py
-```
-
-## Reportes y director
-
-El mecánico tiene `/mis-estadisticas`, el gerente `/estadisticas`, y el director `/director`. Para crear el primer director localmente:
+## Pruebas
 
 ```powershell
-dotnet run --project .\backend\src\FollowMotors.Api\FollowMotors.Api.csproj --launch-profile http -- --crear-director director@followmotors.local
+dotnet run --project backend/tests/FollowMotors.UnitTests/FollowMotors.UnitTests.csproj
+python scripts/verificar_arquitectura.py
+cd frontend
+npm test
+npm run build
 ```
 
-La consola solicita nombre y contraseña oculta. Ver instrucciones en el documento V9.
+La [integración continua](https://github.com/iokort/Follow-Motors/actions/runs/46655479469) incluye pruebas del backend y frontend, compilación, verificación de arquitectura y comprobaciones de MySQL. Estas pruebas no sustituyen las pruebas de aceptación con usuarios.
 
-## Estado de verificación
+## Organización del equipo
 
-La versión V9.3 se integró en main mediante [PR #58](https://github.com/iokort/Follow-Motors/pull/58) y [PR #64](https://github.com/iokort/Follow-Motors/pull/64). La [ejecución 172 de GitHub Actions](https://github.com/iokort/Follow-Motors/actions/runs/46655479469) del 1 de diciembre de 2026 aprobó las compilaciones .NET 10 y Angular/Ionic, pruebas de dominio y aplicación, 28 pruebas Node, verificación de arquitectura, instalación del esquema MySQL de 20 tablas, prueba transaccional y comprobación HTTP. Alcance de la verificación: integración y pruebas automatizadas.
+| Integrante | Área de desarrollo |
+| --- | --- |
+| Kurt Cobain Vázquez Sánchez | Application, Domain e integración |
+| Gael Lora Hernández | API y controllers |
+| Aaron Trejo Hernández | Infrastructure y MySQL |
+| Víctor Fernando Olivares Heredia | Frontend Angular e Ionic |
 
-## Cierre de la entrega académica
+El proyecto se organizó mediante Scrum, con épicas, historias de usuario y tareas registradas en Jira. Utilizamos ramas por funcionalidad y Pull Requests para integrar los cambios en la rama principal.
 
-Al 1 de diciembre de 2026 las 40 incidencias de Jira están en Finalizado, con disposiciones documentadas según implementación, alcance limitado o cierre administrativo. Sprint 0 cerrado el 1 de diciembre; Sprint 1 y 2 permanecen como planificación. El [acceso web publicado](https://iokort.com/followmtrs/login) abre la pantalla de inicio de sesión. Alcance de la comprobación web: pantalla pública; validación autenticada no registrada. Los cuatro perfiles operativos son director, gerente, mecánico y cliente; la comunicación por WhatsApp se inicia manualmente desde la aplicación y no incluye envío automático. La versión se entrega como web adaptable, no como APK.
+## Documentación
+
+- [Documentación técnica y seguimiento del proyecto](documentacion/ENTREGA_FINAL.md)
+- [Backlog de Jira](https://iokort.atlassian.net/browse/SCRUM)
+- [Ramas del repositorio](https://github.com/iokort/Follow-Motors/branches)
+- [Pull Requests](https://github.com/iokort/Follow-Motors/pulls?q=is%3Apr)
+
+La entrega corresponde a una aplicación web responsiva; no incluye un APK nativo.
